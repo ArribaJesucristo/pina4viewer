@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/11/2026 15:42",
+    "updatedAt": "28/11/2026 15:52",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -210,7 +210,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_52"
   },
   {
     "title": "Samsunspor vs Genclerbirligi",
@@ -226,7 +226,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_53"
   },
   {
     "title": "Wuerzburg vs Fortuna",
@@ -242,23 +242,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
-  },
-  {
-    "title": "Simulcast",
-    "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_58"
+    "id": "pina_54"
   },
   {
     "title": "Saarbruecken vs Alemannia",
@@ -274,23 +258,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_59"
+    "id": "pina_55"
   },
   {
-    "title": "Vanspor vs Bursaspor",
+    "title": "Simulcast",
     "sport": "FUTBOL",
-    "competition": "Turkey. 1 Lig",
+    "competition": "Germany. 3 Bundesliga",
     "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "47c1b3a68d03bd190fed521d144ad08fa0f195f3",
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_56"
   },
   {
     "title": "RW Essen vs Hoffenheim II",
@@ -306,7 +290,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_57"
+  },
+  {
+    "title": "Vanspor vs Bursaspor",
+    "sport": "FUTBOL",
+    "competition": "Turkey. 1 Lig",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "47c1b3a68d03bd190fed521d144ad08fa0f195f3",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_58"
   },
   {
     "title": "Preussen Muenster vs Verl",
@@ -322,7 +322,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_59"
   },
   {
     "title": "Waldhof vs Stuttgart II",
@@ -338,7 +338,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_60"
   },
   {
     "title": "World Cup, Kontiolahti",
@@ -378,7 +378,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_61"
   },
   {
     "title": "Andalucia Costa Del Sol Open",
@@ -394,7 +394,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_65"
+    "id": "pina_62"
   },
   {
     "title": "Yanga vs MC Alger",
@@ -410,7 +410,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_66"
+    "id": "pina_63"
   },
   {
     "title": "CSKA vs Zenit",
@@ -438,7 +438,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_64"
   },
   {
     "title": "UK Championship",
@@ -472,7 +472,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_67"
+    "id": "pina_65"
   },
   {
     "title": "Widzew Lodz vs Zaglebie Lubin",
@@ -488,7 +488,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_66"
   },
   {
     "id": "pina_4",
@@ -547,22 +547,6 @@
     ]
   },
   {
-    "title": "Norwid Czestochowa vs Kedzierzyn-Kozle",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_48"
-  },
-  {
     "title": "Frosinone vs Parma",
     "sport": "FUTBOL",
     "competition": "Italy. Serie A",
@@ -606,7 +590,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_51"
   },
   {
     "title": "Spartak M vs Torpedo NN",
@@ -628,7 +612,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_67"
+  },
+  {
+    "title": "Norwid Czestochowa vs Kedzierzyn-Kozle",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_68"
   },
   {
     "title": "Spartak M vs Torpedo NN",
@@ -688,7 +688,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_50"
+    "id": "pina_47"
   },
   {
     "title": "Hamburg vs Bayern Munich",
@@ -722,7 +722,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
+    "id": "pina_48"
   },
   {
     "title": "Mainz 05 vs Union Berlin",
@@ -738,7 +738,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_49"
+  },
+  {
+    "title": "Cologne vs Elversberg",
+    "sport": "FUTBOL",
+    "competition": "Germany. Bundesliga",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_50"
   },
   {
     "title": "Qatar Grand Prix",
@@ -820,23 +836,7 @@
         "source": "RCP"
       }
     ],
-    "id": "pina_53"
-  },
-  {
-    "title": "Cologne vs Elversberg",
-    "sport": "FUTBOL",
-    "competition": "Germany. Bundesliga",
-    "time": "15:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "bc99becb2a74f8f455d6dbaa3bd85c6c7e938a6c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_54"
+    "id": "pina_69"
   },
   {
     "title": "Dubai Capitals vs Gulf Giants",
@@ -925,6 +925,18 @@
       {
         "name": "[LiveTV] Turkish Opción 6",
         "streamId": "ed81c333815247536edfcdb2755147e8c4144d62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
