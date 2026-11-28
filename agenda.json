@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/11/2026 15:02",
+    "updatedAt": "28/11/2026 15:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -67,22 +67,6 @@
     ]
   },
   {
-    "title": "Hertha Berlin vs Karlsruhe",
-    "sport": "FUTBOL",
-    "competition": "Germany. 2 Bundesliga",
-    "time": "13:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_52"
-  },
-  {
     "title": "Al-Hazem vs Al Nassr",
     "sport": "FUTBOL",
     "competition": "Saudi Arabia. Pro League",
@@ -102,7 +86,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_53"
+    "id": "pina_52"
   },
   {
     "title": "Preston vs Norwich City",
@@ -271,6 +255,12 @@
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -304,7 +294,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_53"
   },
   {
     "title": "Samsunspor vs Genclerbirligi",
@@ -320,23 +310,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
-  },
-  {
-    "title": "Saarbruecken vs Alemannia",
-    "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_56"
+    "id": "pina_54"
   },
   {
     "title": "Simulcast",
@@ -352,7 +326,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_55"
+  },
+  {
+    "title": "Wuerzburg vs Fortuna",
+    "sport": "FUTBOL",
+    "competition": "Germany. 3 Bundesliga",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_56"
   },
   {
     "title": "Vanspor vs Bursaspor",
@@ -368,10 +358,10 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_57"
   },
   {
-    "title": "Wuerzburg vs Fortuna",
+    "title": "RW Essen vs Hoffenheim II",
     "sport": "FUTBOL",
     "competition": "Germany. 3 Bundesliga",
     "time": "14:00",
@@ -379,7 +369,23 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_58"
+  },
+  {
+    "title": "Saarbruecken vs Alemannia",
+    "sport": "FUTBOL",
+    "competition": "Germany. 3 Bundesliga",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -419,15 +425,15 @@
     "id": "pina_61"
   },
   {
-    "title": "RW Essen vs Hoffenheim II",
-    "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
+    "title": "World Cup, Altenberg",
+    "sport": "OTROS",
+    "competition": "Bobsleigh",
     "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -608,6 +614,18 @@
     "date": "Hoy",
     "channels": [
       {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese Opción 2",
+        "streamId": "0891665b3d5b40b58129a021314286b96e1910c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
         "name": "[LiveTV] Polish 8000kbps",
         "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
         "type": "ACESTREAM",
@@ -620,13 +638,13 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Azerbaijani Opción 3",
+        "name": "[LiveTV] Azerbaijani Opción 5",
         "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Dutch Opción 4",
+        "name": "[LiveTV] Dutch Opción 6",
         "streamId": "868a6187d6aeec65ded84bd777814c9f7b7a9027",
         "type": "ACESTREAM",
         "source": "LiveTV"
@@ -673,6 +691,40 @@
     "id": "pina_67"
   },
   {
+    "title": "World Cup, Kontiolahti",
+    "sport": "OTROS",
+    "competition": "Biathlon",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_68"
+  },
+  {
     "title": "Spartak M vs Torpedo NN",
     "sport": "KHL",
     "competition": "KHL",
@@ -692,7 +744,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_69"
   },
   {
     "title": "Dubai Capitals vs Gulf Giants",
@@ -708,7 +760,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_70"
   },
   {
     "title": "Qatar Grand Prix",
@@ -788,22 +840,6 @@
         "streamId": "a52bf7c28df63995ad427c32ebf1e517445720bb",
         "type": "ACESTREAM",
         "source": "RCP"
-      }
-    ],
-    "id": "pina_70"
-  },
-  {
-    "title": "World Cup, Killington",
-    "sport": "ALPINE SKIING",
-    "competition": "Alpine Skiing",
-    "time": "15:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "5f966c123759de46dff29c379266b7a403452033",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
       }
     ],
     "id": "pina_71"
