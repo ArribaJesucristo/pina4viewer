@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/11/2026 22:01",
+    "updatedAt": "28/11/2026 22:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -125,22 +125,6 @@
     "id": "pina_45"
   },
   {
-    "title": "Talmassons (W) vs Vero Volley Milan (W)",
-    "sport": "FUTBOL",
-    "competition": "Italy. Women. Serie A",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_46"
-  },
-  {
     "title": "Wisla Krakow vs Motor",
     "sport": "FUTBOL",
     "competition": "Poland. Ekstraklasa",
@@ -154,7 +138,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_46"
   },
   {
     "title": "Barkom-Kazhany vs LKPS Lublin",
@@ -170,73 +154,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
-  },
-  {
-    "title": "Nice vs Troyes",
-    "sport": "FUTBOL",
-    "competition": "France. Ligue 1",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Spanish Opción 1",
-        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_39"
-  },
-  {
-    "title": "Le Mans vs Lille",
-    "sport": "FUTBOL",
-    "competition": "France. Ligue 1",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Turkish Opción 2",
-        "streamId": "ed81c333815247536edfcdb2755147e8c4144d62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_41"
-  },
-  {
-    "title": "PSG vs Lorient",
-    "sport": "FUTBOL",
-    "competition": "France. Ligue 1",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Turkish Opción 3",
-        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_42"
   },
   {
     "title": "Inter vs Genoa",
@@ -264,11 +182,61 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_40"
+  },
+  {
+    "title": "PSG vs Lorient",
+    "sport": "FUTBOL",
+    "competition": "France. Ligue 1",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 3",
+        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_41"
+  },
+  {
+    "title": "Le Mans vs Lille",
+    "sport": "FUTBOL",
+    "competition": "France. Ligue 1",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 2",
+        "streamId": "ed81c333815247536edfcdb2755147e8c4144d62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_42"
   },
   {
     "title": "Nice vs Troyes",
-    "sport": "FRANCE. LIGUE 1",
+    "sport": "FUTBOL",
     "competition": "France. Ligue 1",
     "time": "20:45",
     "date": "Hoy",
@@ -280,7 +248,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_50"
+    "id": "pina_43"
   },
   {
     "title": "PSG vs Lorient",
@@ -308,7 +276,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
+    "id": "pina_49"
+  },
+  {
+    "title": "Nice vs Troyes",
+    "sport": "FRANCE. LIGUE 1",
+    "competition": "France. Ligue 1",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Spanish Opción 1",
+        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_50"
   },
   {
     "title": "Le Mans vs Lille",
@@ -330,7 +314,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_51"
   },
   {
     "id": "pina_3",
@@ -628,7 +612,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_47"
   },
   {
     "title": "Guarulhos vs Renata",
@@ -645,6 +629,22 @@
       }
     ],
     "id": "pina_55"
+  },
+  {
+    "title": "New Zealand vs India",
+    "sport": "ODI",
+    "competition": "ODI",
+    "time": "23:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_52"
   },
   {
     "title": "Washington vs Orlando",
