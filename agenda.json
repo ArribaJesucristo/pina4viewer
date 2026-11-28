@@ -1,64 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/11/2026 19:51",
+    "updatedAt": "28/11/2026 20:02",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Trophies of Northern Palmyra",
-    "sport": "TENIS",
-    "competition": "Tennis",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_48"
-  },
-  {
-    "title": "Torino vs Lazio",
-    "sport": "FUTBOL",
-    "competition": "Italy. Serie A",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Azerbaijani Opción 4",
-        "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch Opción 5",
-        "streamId": "868a6187d6aeec65ded84bd777814c9f7b7a9027",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_50"
   },
   {
     "title": "Lulea vs Rogle",
@@ -74,23 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
-  },
-  {
-    "title": "Wybrzeze Gdansk vs Ostrovia",
-    "sport": "BALONMANO",
-    "competition": "Poland. Superliga",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_52"
+    "id": "pina_49"
   },
   {
     "title": "Lulea vs Rogle",
@@ -102,22 +30,6 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_61"
-  },
-  {
-    "title": "Wybrzeze Gdansk vs Ostrovia",
-    "sport": "POLAND. SUPERLIGA",
-    "competition": "Poland. Superliga",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -352,7 +264,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_45"
   },
   {
     "title": "PSV vs Go Ahead Eagles",
@@ -374,7 +286,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_46"
   },
   {
     "title": "Motherwell vs Hibernian",
@@ -396,7 +308,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_53"
+    "id": "pina_50"
   },
   {
     "id": "pina_5",
@@ -568,7 +480,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_48"
   },
   {
     "title": "Nimes vs Nantes",
@@ -584,7 +496,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_61"
   },
   {
     "id": "pina_7",
@@ -658,7 +570,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_51"
   },
   {
     "id": "pina_8",
@@ -720,11 +632,11 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_52"
   },
   {
     "title": "Trailfinders (W) vs Harlequins (W)",
-    "sport": "FUTBOL",
+    "sport": "RUGBY",
     "competition": "Women. England. Premier League",
     "time": "20:00",
     "date": "Hoy",
@@ -736,7 +648,39 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_59"
+    "id": "pina_53"
+  },
+  {
+    "title": "Talmassons (W) vs Vero Volley Milan (W)",
+    "sport": "FUTBOL",
+    "competition": "Italy. Women. Serie A",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_54"
+  },
+  {
+    "title": "Wisla Krakow vs Motor",
+    "sport": "FUTBOL",
+    "competition": "Poland. Ekstraklasa",
+    "time": "20:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "3e87464ed8c42ed14464461ea08860a3040a8944",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_55"
   },
   {
     "title": "Barkom-Kazhany vs LKPS Lublin",
@@ -846,7 +790,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_59"
   },
   {
     "id": "pina_9",
@@ -957,6 +901,54 @@
         "streamId": "e3249feb41ca1e68f38cf9bd9a196d6b3f873032",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 6",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 7",
+        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 8",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -995,8 +987,70 @@
         "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
         "type": "ACESTREAM",
         "source": "New Era"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch 8000kbps",
+        "streamId": "3e0ba6867173f345d482d80c771f1a5dc3b37e63",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Ukrainian Opción 3",
+        "streamId": "40f9a0993165b3c0f5bce84f69a0a0f2e205ac9d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 6",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "Cambuur vs Sparta Rotterdam",
+    "sport": "OTROS",
+    "competition": "Netherlands. Eredivisie",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Dutch Opción 1",
+        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_60"
+  },
+  {
+    "title": "Lyon vs Toulouse",
+    "sport": "FRANCE. TOP 14",
+    "competition": "France. Top 14",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "cc7b8c39f70aa342248d02c8ab55bafdb4116ed7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_63"
   },
   {
     "id": "pina_12",
