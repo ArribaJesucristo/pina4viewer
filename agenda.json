@@ -1,42 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 12:41",
+    "updatedAt": "29/11/2026 12:51",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Valencian Grand Prix",
-    "sport": "MOTOR",
-    "competition": "Moto GP",
-    "time": "09:40",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch Opción 2",
-        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "DAZN MotoGP - Opción 1 [New Era]",
-        "streamId": "30bfcdcc472367415184132bf9d8f46a0a4e8b32",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "DAZN MotoGP - Opción 2 [New Era]",
-        "streamId": "2a05a020dfe97aaa0665bb7551022868b2a88b36",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ],
-    "id": "pina_36"
   },
   {
     "id": "pina_1",
@@ -411,6 +377,28 @@
         "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "Swansea City vs Cardiff City",
+    "sport": "FUTBOL",
+    "competition": "England. Championship",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_36"
   },
   {
     "title": "Formula 2, Lusail",
