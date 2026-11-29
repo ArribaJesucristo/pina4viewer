@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 07:21",
+    "updatedAt": "29/11/2026 07:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -43,18 +43,12 @@
     "id": "pina_36"
   },
   {
-    "title": "World Cup, Zhangjiakou",
+    "title": "Commonwealth Cup",
     "sport": "OTROS",
-    "competition": "Snowboarding",
-    "time": "06:00",
+    "competition": "Biathlon",
+    "time": "06:30",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
@@ -64,6 +58,12 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
