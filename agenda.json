@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 22:21",
+    "updatedAt": "29/11/2026 22:24",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -57,24 +57,28 @@
     ]
   },
   {
-    "title": "World Championships",
-    "sport": "OTROS",
-    "competition": "BDO World Championship",
-    "time": "19:30",
+    "title": "Chicago vs Minnesota",
+    "sport": "HOCKEY",
+    "competition": "NHL",
+    "time": "20:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
+      }
+    ],
+    "id": "pina_12"
+  },
+  {
+    "title": "UK Championship",
+    "sport": "SNOOKER",
+    "competition": "Snooker",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "5f966c123759de46dff29c379266b7a403452033",
@@ -98,20 +102,16 @@
         "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      }
-    ],
-    "id": "pina_18"
-  },
-  {
-    "title": "Chicago vs Minnesota",
-    "sport": "HOCKEY",
-    "competition": "NHL",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
+      },
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -133,34 +133,6 @@
       }
     ],
     "id": "pina_20"
-  },
-  {
-    "title": "Como vs Juventus",
-    "sport": "FUTBOL",
-    "competition": "Italy. Serie A",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_12"
   },
   {
     "title": "Lyon vs AS Monaco",
@@ -188,7 +160,35 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_13"
+    "id": "pina_10"
+  },
+  {
+    "title": "Como vs Juventus",
+    "sport": "FUTBOL",
+    "competition": "Italy. Serie A",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_14"
   },
   {
     "title": "Lyon vs AS Monaco",
@@ -355,22 +355,6 @@
     "id": "pina_25"
   },
   {
-    "title": "Cleveland vs Miami",
-    "sport": "BALONCESTO",
-    "competition": "NBA",
-    "time": "21:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_10"
-  },
-  {
     "title": "Porto vs Sporting",
     "sport": "FUTBOL",
     "competition": "Portugal. Primeira Liga",
@@ -417,6 +401,22 @@
     "id": "pina_11"
   },
   {
+    "title": "Cleveland vs Miami",
+    "sport": "BALONCESTO",
+    "competition": "NBA",
+    "time": "21:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_13"
+  },
+  {
     "title": "Motor Siti vs Atlanta Drive GC",
     "sport": "GOLF",
     "competition": "TGL",
@@ -452,7 +452,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_14"
+    "id": "pina_15"
   },
   {
     "title": "Los Angeles Chargers vs New England Patriots",
@@ -468,7 +468,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_15"
+    "id": "pina_17"
   },
   {
     "id": "pina_4",
@@ -524,7 +524,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_17"
+    "id": "pina_16"
   },
   {
     "title": "Corinthians vs Gremio-RS",
@@ -540,7 +540,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_16"
+    "id": "pina_18"
   },
   {
     "title": "Boston vs Vancouver",
