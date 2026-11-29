@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 14:41",
+    "updatedAt": "29/11/2026 14:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -122,7 +122,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_33"
   },
   {
     "title": "CSKA Moscow vs Permskie Medvedi",
@@ -138,7 +138,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_36"
   },
   {
     "title": "Formula 2, Lusail",
@@ -208,7 +208,7 @@
         "source": "RCP"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_37"
   },
   {
     "title": "CSKA Moscow vs Permskie Medvedi",
@@ -240,7 +240,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
+    "id": "pina_38"
   },
   {
     "id": "pina_3",
@@ -284,7 +284,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_39"
   },
   {
     "id": "pina_4",
@@ -426,7 +426,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_40"
   },
   {
     "title": "Antalyaspor vs Fatih Karagumruk",
@@ -442,7 +442,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_41"
   },
   {
     "title": "UK Championship",
@@ -476,7 +476,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_42"
   },
   {
     "title": "Eisbaeren Berlin vs Fischtown Pinguins",
@@ -492,7 +492,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_43"
   },
   {
     "title": "Andalucia Costa Del Sol Open",
@@ -508,7 +508,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_44"
   },
   {
     "title": "Eisbaeren Berlin vs Fischtown Pinguins",
@@ -524,7 +524,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_50"
+    "id": "pina_51"
   },
   {
     "title": "Scotland vs Argentina",
@@ -540,7 +540,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_45"
   },
   {
     "title": "Scotland vs Argentina",
@@ -556,7 +556,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_50"
   },
   {
     "title": "Feyenoord vs Ajax",
@@ -590,7 +590,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_33"
+    "id": "pina_32"
   },
   {
     "title": "World Cup, Ruka",
@@ -618,7 +618,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_46"
   },
   {
     "title": "LKS Lodz vs Lechia Gdansk",
@@ -634,7 +634,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_47"
   },
   {
     "title": "Lech Poznan vs Pogon Szczecin",
@@ -656,7 +656,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_48"
   },
   {
     "id": "pina_7",
@@ -907,36 +907,58 @@
         "streamId": "3afe1af18f8ff78e9946856911b00c67477052b5",
         "type": "ACESTREAM",
         "source": "Comunidad"
-      }
-    ]
-  },
-  {
-    "title": "Italy vs Spain",
-    "sport": "DAVIS CUP",
-    "competition": "Davis Cup",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Ukrainian Opción 1",
-        "streamId": "40f9a0993165b3c0f5bce84f69a0a0f2e205ac9d",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] French Opción 2",
-        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
       },
       {
         "name": "[LiveTV] Polish 8000kbps",
         "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Ukrainian Opción 2",
+        "streamId": "40f9a0993165b3c0f5bce84f69a0a0f2e205ac9d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French Opción 3",
+        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ]
+  },
+  {
+    "title": "Auxerre vs Marseille",
+    "sport": "FUTBOL",
+    "competition": "France. Ligue 1",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_34"
+  },
+  {
+    "title": "CHKS Chelm vs Warta Zawiercie",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
   },
   {
     "title": "Severstal vs Lokomotiv",
@@ -954,22 +976,6 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_51"
-  },
-  {
-    "title": "CHKS Chelm vs Warta Zawiercie",
-    "sport": "POLAND. PLUSLIGA",
-    "competition": "Poland. PlusLiga",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -1018,7 +1024,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_49"
   },
   {
     "title": "World Cup, Altenberg",
