@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 14:02",
+    "updatedAt": "29/11/2026 14:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -24,7 +24,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_35"
   },
   {
     "title": "Zeren Spor (W) vs Afyon Bld (W)",
@@ -40,7 +40,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_36"
   },
   {
     "title": "Romania (W) vs Poland (W)",
@@ -56,7 +56,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
   },
   {
     "title": "Neftekhimik vs Barys",
@@ -122,7 +122,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_33"
+    "id": "pina_38"
   },
   {
     "title": "Udinese vs Fiorentina",
@@ -156,7 +156,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_34"
   },
   {
     "title": "World Cup, Ostrava",
@@ -192,18 +192,6 @@
       {
         "name": "[LiveTV] German Opción 3",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -300,7 +288,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_33"
   },
   {
     "title": "CSKA Moscow vs Permskie Medvedi",
@@ -591,22 +579,6 @@
     ]
   },
   {
-    "title": "Eyupspor vs Basaksehir",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Super League",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_43"
-  },
-  {
     "title": "Antalyaspor vs Fatih Karagumruk",
     "sport": "FUTBOL",
     "competition": "Turkey. 1 Lig",
@@ -616,6 +588,22 @@
       {
         "name": "[LiveTV] Turkish Opción 1",
         "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_43"
+  },
+  {
+    "title": "Eyupspor vs Basaksehir",
+    "sport": "FUTBOL",
+    "competition": "Turkey. Super League",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -762,7 +750,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_53"
+    "id": "pina_55"
   },
   {
     "id": "pina_7",
@@ -789,6 +777,12 @@
         "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -823,6 +817,18 @@
         "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -851,6 +857,24 @@
         "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "cc7b8c39f70aa342248d02c8ab55bafdb4116ed7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 4",
+        "streamId": "ed81c333815247536edfcdb2755147e8c4144d62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -879,6 +903,12 @@
         "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -923,6 +953,12 @@
       {
         "name": "[LiveTV] German Opción 3",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -1004,7 +1040,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_53"
   },
   {
     "id": "pina_13",
