@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 12:01",
+    "updatedAt": "29/11/2026 12:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -37,34 +37,6 @@
       }
     ],
     "id": "pina_35"
-  },
-  {
-    "title": "World Cup, Hinzenbach",
-    "sport": "OTROS",
-    "competition": "Ski Jumping",
-    "time": "10:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_36"
   },
   {
     "id": "pina_1",
@@ -145,34 +117,6 @@
     "id": "pina_33"
   },
   {
-    "title": "World Cup, Ruka",
-    "sport": "OTROS",
-    "competition": "Nordic Combined",
-    "time": "11:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 3",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
     "title": "Merkuriy vs Borisov-900",
     "sport": "FUTBOL",
     "competition": "Belarus. Premier League",
@@ -186,7 +130,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_36"
   },
   {
     "title": "Corum vs Kocaelispor",
@@ -202,7 +146,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_37"
   },
   {
     "title": "Pendikspor vs Igdir",
@@ -218,7 +162,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_38"
   },
   {
     "title": "Neftekhimik vs Barys",
@@ -240,7 +184,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_39"
   },
   {
     "title": "Zeren Spor (W) vs Afyon Bld (W)",
@@ -256,7 +200,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_40"
   },
   {
     "title": "Abu Dhabi Grand Prix",
@@ -272,7 +216,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_41"
   },
   {
     "title": "Romania (W) vs Poland (W)",
@@ -288,7 +232,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_42"
   },
   {
     "title": "Neftekhimik vs Barys",
@@ -310,7 +254,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_47"
   },
   {
     "title": "Den Haag vs Utrecht",
@@ -354,6 +298,34 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_44"
+  },
+  {
+    "title": "World Cup, Ruka",
+    "sport": "SKI JUMPING",
+    "competition": "Ski Jumping",
+    "time": "12:40",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_45"
   },
   {
@@ -376,7 +348,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_50"
   },
   {
     "id": "pina_3",
@@ -462,7 +434,51 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_43"
+  },
+  {
+    "title": "World Cup, Kontiolahti",
+    "sport": "BIATHLON",
+    "competition": "Biathlon",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 3",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_46"
+  },
+  {
+    "title": "CSKA Moscow vs Permskie Medvedi",
+    "sport": "RUSSIA. SUPER LEAGUE",
+    "competition": "Russia. Super League",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_48"
   },
   {
     "title": "Formula 2, Lusail",
@@ -532,23 +548,7 @@
         "source": "RCP"
       }
     ],
-    "id": "pina_47"
-  },
-  {
-    "title": "CSKA Moscow vs Permskie Medvedi",
-    "sport": "RUSSIA. SUPER LEAGUE",
-    "competition": "Russia. Super League",
-    "time": "13:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_50"
+    "id": "pina_49"
   },
   {
     "id": "pina_4",
