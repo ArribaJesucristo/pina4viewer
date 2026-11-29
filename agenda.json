@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 22:24",
+    "updatedAt": "29/11/2026 22:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -57,28 +57,24 @@
     ]
   },
   {
-    "title": "Chicago vs Minnesota",
-    "sport": "HOCKEY",
-    "competition": "NHL",
-    "time": "20:00",
+    "title": "World Championships",
+    "sport": "OTROS",
+    "competition": "BDO World Championship",
+    "time": "19:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      }
-    ],
-    "id": "pina_12"
-  },
-  {
-    "title": "UK Championship",
-    "sport": "SNOOKER",
-    "competition": "Snooker",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "5f966c123759de46dff29c379266b7a403452033",
@@ -102,21 +98,25 @@
         "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      },
+      }
+    ],
+    "id": "pina_15"
+  },
+  {
+    "title": "Chicago vs Minnesota",
+    "sport": "HOCKEY",
+    "competition": "NHL",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_19"
+    "id": "pina_23"
   },
   {
     "title": "Rzeszow (W) vs Bydgoszcz (W)",
@@ -132,7 +132,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_20"
+    "id": "pina_19"
   },
   {
     "title": "Lyon vs AS Monaco",
@@ -160,7 +160,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_10"
+    "id": "pina_11"
   },
   {
     "title": "Como vs Juventus",
@@ -216,7 +216,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_23"
+    "id": "pina_22"
   },
   {
     "id": "pina_2",
@@ -336,7 +336,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_22"
+    "id": "pina_21"
   },
   {
     "title": "Clermont vs Toulon",
@@ -353,6 +353,22 @@
       }
     ],
     "id": "pina_25"
+  },
+  {
+    "title": "Cleveland vs Miami",
+    "sport": "BALONCESTO",
+    "competition": "NBA",
+    "time": "21:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_10"
   },
   {
     "title": "Porto vs Sporting",
@@ -398,22 +414,6 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_11"
-  },
-  {
-    "title": "Cleveland vs Miami",
-    "sport": "BALONCESTO",
-    "competition": "NBA",
-    "time": "21:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_13"
   },
   {
@@ -430,7 +430,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_21"
+    "id": "pina_20"
   },
   {
     "title": "San Antonio vs Boston",
@@ -452,7 +452,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_15"
+    "id": "pina_12"
   },
   {
     "title": "Los Angeles Chargers vs New England Patriots",
@@ -468,7 +468,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_17"
+    "id": "pina_16"
   },
   {
     "id": "pina_4",
@@ -524,7 +524,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_16"
+    "id": "pina_17"
   },
   {
     "title": "Corinthians vs Gremio-RS",
