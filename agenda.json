@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 12:31",
+    "updatedAt": "29/11/2026 12:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -133,22 +133,6 @@
     "id": "pina_37"
   },
   {
-    "title": "Corum vs Kocaelispor",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Super League",
-    "time": "11:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_38"
-  },
-  {
     "title": "Pendikspor vs Igdir",
     "sport": "FUTBOL",
     "competition": "Turkey. 1 Lig",
@@ -158,6 +142,22 @@
       {
         "name": "[LiveTV] Turkish Opción 1",
         "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_38"
+  },
+  {
+    "title": "Corum vs Kocaelispor",
+    "sport": "FUTBOL",
+    "competition": "Turkey. Super League",
+    "time": "11:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -234,6 +234,12 @@
         "source": "LiveTV"
       },
       {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
         "type": "ACESTREAM",
@@ -248,12 +254,6 @@
       {
         "name": "[LiveTV] German Opción 3",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -312,7 +312,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_34"
   },
   {
     "title": "Udinese vs Fiorentina",
@@ -322,13 +322,7 @@
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
+        "name": "[LiveTV] English Opción 1",
         "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
         "type": "ACESTREAM",
         "source": "LiveTV"
@@ -344,9 +338,15 @@
         "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_35"
   },
   {
     "id": "pina_3",
