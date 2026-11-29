@@ -1,84 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 14:21",
+    "updatedAt": "29/11/2026 14:31",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Neftekhimik vs Barys",
-    "sport": "HOCKEY",
-    "competition": "KHL",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_36"
-  },
-  {
-    "title": "Zeren Spor (W) vs Afyon Bld (W)",
-    "sport": "OTROS",
-    "competition": "Turkey. Women. Sultanlar Ligi",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
-    "title": "Romania (W) vs Poland (W)",
-    "sport": "BALONMANO",
-    "competition": "Friendly Match. National Teams",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_38"
-  },
-  {
-    "title": "Neftekhimik vs Barys",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_50"
   },
   {
     "id": "pina_1",
@@ -140,7 +64,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_35"
   },
   {
     "title": "World Cup, Ostrava",
@@ -180,7 +104,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_36"
   },
   {
     "id": "pina_2",
@@ -288,7 +212,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_37"
   },
   {
     "title": "Formula 2, Lusail",
@@ -358,7 +282,7 @@
         "source": "RCP"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_38"
   },
   {
     "title": "CSKA Moscow vs Permskie Medvedi",
@@ -374,7 +298,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_54"
   },
   {
     "title": "Rostov vs Krasnodar",
@@ -434,7 +358,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_39"
   },
   {
     "id": "pina_4",
@@ -563,22 +487,6 @@
     ]
   },
   {
-    "title": "Antalyaspor vs Fatih Karagumruk",
-    "sport": "FUTBOL",
-    "competition": "Turkey. 1 Lig",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_43"
-  },
-  {
     "title": "Eyupspor vs Basaksehir",
     "sport": "FUTBOL",
     "competition": "Turkey. Super League",
@@ -592,7 +500,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_40"
+  },
+  {
+    "title": "Antalyaspor vs Fatih Karagumruk",
+    "sport": "FUTBOL",
+    "competition": "Turkey. 1 Lig",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_41"
   },
   {
     "title": "UK Championship",
@@ -626,7 +550,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_42"
   },
   {
     "title": "Eisbaeren Berlin vs Fischtown Pinguins",
@@ -642,7 +566,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_43"
   },
   {
     "title": "Andalucia Costa Del Sol Open",
@@ -658,7 +582,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_44"
   },
   {
     "title": "Eisbaeren Berlin vs Fischtown Pinguins",
@@ -690,7 +614,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_45"
   },
   {
     "title": "Scotland vs Argentina",
@@ -706,7 +630,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_50"
   },
   {
     "title": "Feyenoord vs Ajax",
@@ -740,35 +664,45 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_34"
   },
   {
-    "title": "World Cup, Ruka",
-    "sport": "SKI JUMPING",
-    "competition": "Ski Jumping",
+    "title": "LKS Lodz vs Lechia Gdansk",
+    "sport": "FUTBOL",
+    "competition": "Poland. I Liga",
     "time": "14:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 3",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_46"
+  },
+  {
+    "title": "Lech Poznan vs Pogon Szczecin",
+    "sport": "FUTBOL",
+    "competition": "Poland. Ekstraklasa",
+    "time": "14:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "3e87464ed8c42ed14464461ea08860a3040a8944",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Spanish Opción 2",
+        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_47"
   },
   {
     "id": "pina_7",
@@ -1023,6 +957,28 @@
     ]
   },
   {
+    "title": "Italy vs Spain",
+    "sport": "DAVIS CUP",
+    "competition": "Davis Cup",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French Opción 2",
+        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_49"
+  },
+  {
     "title": "Severstal vs Lokomotiv",
     "sport": "KHL",
     "competition": "KHL",
@@ -1074,7 +1030,51 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_55"
+  },
+  {
+    "title": "Freiburg vs RB Leipzig",
+    "sport": "FUTBOL",
+    "competition": "Germany. Bundesliga",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_48"
+  },
+  {
+    "title": "World Cup, Altenberg",
+    "sport": "BOBSLEIGH",
+    "competition": "Bobsleigh",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_56"
   },
   {
     "id": "pina_13",
