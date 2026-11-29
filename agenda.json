@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 17:41",
+    "updatedAt": "29/11/2026 17:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -300,7 +300,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_32"
   },
   {
     "id": "pina_7",
@@ -408,7 +408,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
+    "id": "pina_33"
   },
   {
     "title": "World Cup, Killington",
@@ -424,7 +424,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_33"
+    "id": "pina_34"
   },
   {
     "title": "RB Munich vs Straubing Tigers",
@@ -456,7 +456,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_28"
+    "id": "pina_27"
   },
   {
     "title": "Roda JC vs De Graafschap",
@@ -472,7 +472,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_35"
   },
   {
     "id": "pina_9",
@@ -564,7 +564,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_26"
+    "id": "pina_28"
   },
   {
     "title": "Fenerbahce vs BB Erzurumspor",
@@ -586,7 +586,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_36"
   },
   {
     "title": "Keciorengucu vs Kayserispor",
@@ -602,7 +602,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_37"
   },
   {
     "title": "Novara (W) vs Vallefoglia (W)",
@@ -618,7 +618,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_38"
   },
   {
     "title": "Saran vs Caen",
@@ -634,7 +634,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_44"
   },
   {
     "title": "Toulouse vs Rennes",
@@ -650,7 +650,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_27"
+    "id": "pina_26"
   },
   {
     "title": "Toulouse vs Rennes",
@@ -666,7 +666,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_41"
   },
   {
     "id": "pina_10",
@@ -792,7 +792,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_39"
   },
   {
     "title": "South Africa vs France",
@@ -808,7 +808,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_40"
   },
   {
     "title": "South Africa vs France",
@@ -824,7 +824,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_45"
   },
   {
     "id": "pina_11",
@@ -889,40 +889,6 @@
     "id": "pina_30"
   },
   {
-    "title": "World Cup, Copper Mountain",
-    "sport": "ALPINE SKIING",
-    "competition": "Alpine Skiing",
-    "time": "17:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 4",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_44"
-  },
-  {
     "id": "pina_12",
     "title": "España - Grecia",
     "sport": "BALONCESTO",
@@ -970,7 +936,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_31"
+  },
+  {
+    "title": "Radomka Radom (W) vs UNI Opole (W)",
+    "sport": "POLAND. WOMEN. MP",
+    "competition": "Poland. Women. MP",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_42"
   },
   {
     "id": "pina_13",
