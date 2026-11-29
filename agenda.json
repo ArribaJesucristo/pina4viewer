@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/11/2026 08:31",
+    "updatedAt": "29/11/2026 08:41",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Adelaide (W) vs Hobart (W)",
-    "sport": "OTROS",
-    "competition": "Australia. Women. WBBL",
-    "time": "05:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_34"
   },
   {
     "id": "pina_1",
@@ -56,7 +40,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_35"
   },
   {
     "title": "Commonwealth Cup",
@@ -78,7 +62,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_36"
   },
   {
     "title": "World Cup, Ruka",
@@ -112,7 +96,41 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
+  },
+  {
+    "title": "Valencian Grand Prix",
+    "sport": "MOTOR",
+    "competition": "Moto GP",
+    "time": "09:40",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 2",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "DAZN MotoGP - Opción 1 [New Era]",
+        "streamId": "30bfcdcc472367415184132bf9d8f46a0a4e8b32",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "DAZN MotoGP - Opción 2 [New Era]",
+        "streamId": "2a05a020dfe97aaa0665bb7551022868b2a88b36",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ],
+    "id": "pina_39"
   },
   {
     "id": "pina_2",
@@ -1064,7 +1082,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_34"
   },
   {
     "title": "New Zealand vs India",
@@ -1080,7 +1098,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_38"
   },
   {
     "id": "pina_29",
