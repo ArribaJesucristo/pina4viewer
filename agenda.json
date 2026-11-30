@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 18:31",
+    "updatedAt": "30/11/2026 18:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -117,22 +117,6 @@
     "id": "pina_8"
   },
   {
-    "title": "Resovia Rzeszow vs Katowice",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_4"
-  },
-  {
     "title": "Fakel vs Spartak M",
     "sport": "FUTBOL",
     "competition": "Russia. Premier League",
@@ -152,23 +136,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_6"
+    "id": "pina_4"
   },
   {
-    "title": "CSKA vs Shanghai Dragons",
-    "sport": "HOCKEY",
-    "competition": "KHL",
+    "title": "Resovia Rzeszow vs Katowice",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
     "time": "17:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_9"
+    "id": "pina_5"
   },
   {
     "title": "Dynamo Msk vs Torpedo NN",
@@ -192,6 +176,22 @@
       {
         "name": "[LiveTV] Russian Opción 3",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_9"
+  },
+  {
+    "title": "CSKA vs Shanghai Dragons",
+    "sport": "HOCKEY",
+    "competition": "KHL",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -224,7 +224,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_15"
+    "id": "pina_16"
   },
   {
     "title": "CSKA vs Shanghai Dragons",
@@ -240,7 +240,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_16"
+    "id": "pina_17"
   },
   {
     "title": "Lecce vs Atalanta",
@@ -250,26 +250,14 @@
     "date": "Hoy",
     "channels": [
       {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "aca05dc506242324c1727525d0535ceda24f8dea",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese Opción 3",
-        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 4",
-        "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
@@ -287,13 +275,25 @@
       },
       {
         "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "aca05dc506242324c1727525d0535ceda24f8dea",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
         "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Azerbaijani Opción 8",
+        "name": "[LiveTV] Azerbaijani Opción 7",
         "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese Opción 8",
+        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
@@ -304,7 +304,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_5"
+    "id": "pina_6"
   },
   {
     "title": "Korona Kielce vs Cracovia",
@@ -391,22 +391,6 @@
     "id": "pina_14"
   },
   {
-    "title": "World Championships",
-    "sport": "WDF",
-    "competition": "WDF",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_17"
-  },
-  {
     "title": "Ultimate Pool",
     "sport": "SNOOKER",
     "competition": "Pool",
@@ -420,7 +404,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_19"
+    "id": "pina_15"
+  },
+  {
+    "title": "World Championships",
+    "sport": "WDF",
+    "competition": "WDF",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_18"
   },
   {
     "title": "Germany vs Poland",
@@ -436,7 +436,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_18"
+    "id": "pina_19"
   },
   {
     "id": "pina_2",
