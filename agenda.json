@@ -1,72 +1,52 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 20:31",
+    "updatedAt": "30/11/2026 20:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
-    "title": "Lecce vs Atalanta",
+    "title": "Korona Kielce vs Cracovia",
     "sport": "FUTBOL",
-    "competition": "Italy. Serie A",
-    "time": "18:30",
+    "competition": "Poland. Ekstraklasa",
+    "time": "19:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "3e87464ed8c42ed14464461ea08860a3040a8944",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc",
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "aca05dc506242324c1727525d0535ceda24f8dea",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Azerbaijani Opción 7",
-        "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese Opción 8",
-        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch Opción 9",
-        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "name": "[LiveTV] Spanish Opción 3",
+        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_24"
+    "id": "pina_26"
+  },
+  {
+    "title": "Ultimate Pool",
+    "sport": "SNOOKER",
+    "competition": "Pool",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_27"
   },
   {
     "title": "Besiktas vs Galatasaray",
@@ -96,50 +76,6 @@
       {
         "name": "[LiveTV] Turkish Opción 4",
         "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_26"
-  },
-  {
-    "title": "Korona Kielce vs Cracovia",
-    "sport": "FUTBOL",
-    "competition": "Poland. Ekstraklasa",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "3e87464ed8c42ed14464461ea08860a3040a8944",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Spanish Opción 3",
-        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_27"
-  },
-  {
-    "title": "Ultimate Pool",
-    "sport": "SNOOKER",
-    "competition": "Pool",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -344,7 +280,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_25"
+    "id": "pina_24"
   },
   {
     "title": "France vs Sweden",
@@ -370,7 +306,19 @@
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English Opción 1",
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese Opción 2",
+        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 3",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
@@ -388,13 +336,13 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] German Opción 4",
+        "name": "[LiveTV] German Opción 6",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Azerbaijani Opción 5",
+        "name": "[LiveTV] Azerbaijani Opción 7",
         "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
         "type": "ACESTREAM",
         "source": "LiveTV"
@@ -406,7 +354,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_23"
+    "id": "pina_25"
   },
   {
     "id": "pina_2",
@@ -1164,6 +1112,28 @@
   },
   {
     "id": "pina_19",
+    "title": "Chelsea - Crystal Palace",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "20:30",
+    "date": "02/12/2026",
+    "channels": [
+      {
+        "name": "DAZN 4 - Opción 1 [New Loop]",
+        "streamId": "7e90956539f4e1318a63f3960e4f75c7c7c5a3b8",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 4 - Opción 2 [RCP]",
+        "streamId": "149a38e333de920753f1388c43247283bdb05f5b",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_20",
     "title": "Sestao River Club - Villarreal CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -1185,7 +1155,7 @@
     ]
   },
   {
-    "id": "pina_20",
+    "id": "pina_21",
     "title": "Arosa SC - RC Celta de Vigo",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -1207,7 +1177,7 @@
     ]
   },
   {
-    "id": "pina_21",
+    "id": "pina_22",
     "title": "Brentford - Arsenal",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1229,7 +1199,7 @@
     ]
   },
   {
-    "id": "pina_22",
+    "id": "pina_23",
     "title": "Barcelona - Atlético de Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
