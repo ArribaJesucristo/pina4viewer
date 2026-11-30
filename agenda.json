@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/12/2026 00:10",
+    "updatedAt": "01/12/2026 00:20",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -528,7 +528,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_78"
   },
   {
     "title": "New Zealand vs India",
@@ -544,7 +544,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_79"
   },
   {
     "title": "New Zealand vs India",
@@ -1266,22 +1266,6 @@
   },
   {
     "id": "pina_68",
-    "title": "RC Celta Fortuna - RCD Mallorca",
-    "sport": "FUTBOL",
-    "competition": "LALIGA HYPERMOTION",
-    "time": "14:00",
-    "date": "06/12/2026",
-    "channels": [
-      {
-        "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
-        "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_69",
     "title": "Yas Marina",
     "sport": "MOTOR",
     "competition": "G.P. ABU DABI",
@@ -1551,7 +1535,7 @@
     ]
   },
   {
-    "id": "pina_70",
+    "id": "pina_69",
     "title": "Athletic Club - Real Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1663,7 +1647,7 @@
     ]
   },
   {
-    "id": "pina_71",
+    "id": "pina_70",
     "title": "CD Castellón - UD Almería",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1731,6 +1715,46 @@
         "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
         "type": "DIRECT",
         "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_71",
+    "title": "Beaver Creek (Eslalon Gigante)",
+    "sport": "ESQUÍ",
+    "competition": "COPA DEL MUNDO",
+    "time": "17:45",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "Eurosport 1 - Opción 1 [New Era]",
+        "streamId": "62a5750be4d2218b1064f83afaac4770fd92350d",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Eurosport 1 - Opción 2 [Comunidad]",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 3 [Comunidad]",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 4 [Comunidad]",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 5 [RCP]",
+        "streamId": "c9ee7c95e7a2e9cd0e848b1f70848453652bebc2",
+        "type": "ACESTREAM",
+        "source": "RCP"
       }
     ]
   },
