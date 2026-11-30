@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 18:11",
+    "updatedAt": "30/11/2026 18:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -74,7 +74,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_7"
+    "id": "pina_8"
   },
   {
     "title": "Goztepe vs Trabzonspor",
@@ -102,7 +102,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_11"
+    "id": "pina_12"
   },
   {
     "title": "Miedz Legnica vs Polonia Bytom",
@@ -118,23 +118,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_8"
-  },
-  {
-    "title": "Resovia Rzeszow vs Katowice",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_5"
+    "id": "pina_9"
   },
   {
     "title": "Fakel vs Spartak M",
@@ -151,6 +135,22 @@
       }
     ],
     "id": "pina_6"
+  },
+  {
+    "title": "Resovia Rzeszow vs Katowice",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_7"
   },
   {
     "title": "Dynamo Msk vs Torpedo NN",
@@ -178,7 +178,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_9"
+    "id": "pina_10"
   },
   {
     "title": "CSKA vs Shanghai Dragons",
@@ -194,7 +194,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_10"
+    "id": "pina_11"
   },
   {
     "title": "Dynamo Msk vs Torpedo NN",
@@ -284,7 +284,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_12"
+    "id": "pina_5"
   },
   {
     "title": "Korona Kielce vs Cracovia",
@@ -343,22 +343,6 @@
     "id": "pina_14"
   },
   {
-    "title": "Ultimate Pool",
-    "sport": "SNOOKER",
-    "competition": "Pool",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_17"
-  },
-  {
     "title": "World Championships",
     "sport": "WDF",
     "competition": "WDF",
@@ -368,6 +352,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_17"
+  },
+  {
+    "title": "Ultimate Pool",
+    "sport": "SNOOKER",
+    "competition": "Pool",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
