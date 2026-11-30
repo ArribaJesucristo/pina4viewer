@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 01:21",
+    "updatedAt": "30/11/2026 01:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -179,22 +179,6 @@
     "id": "pina_6"
   },
   {
-    "title": "Boston vs Vancouver",
-    "sport": "HOCKEY",
-    "competition": "NHL",
-    "time": "23:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_7"
-  },
-  {
     "title": "New Zealand vs India",
     "sport": "CRICKET. ODI",
     "competition": "ODI",
@@ -204,6 +188,22 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_7"
+  },
+  {
+    "title": "Boston vs Vancouver",
+    "sport": "HOCKEY",
+    "competition": "NHL",
+    "time": "23:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
