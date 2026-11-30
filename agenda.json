@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 20:41",
+    "updatedAt": "30/11/2026 20:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -33,22 +33,6 @@
     "id": "pina_26"
   },
   {
-    "title": "Ultimate Pool",
-    "sport": "SNOOKER",
-    "competition": "Pool",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_27"
-  },
-  {
     "title": "Besiktas vs Galatasaray",
     "sport": "FUTBOL",
     "competition": "Turkey. Super League",
@@ -76,6 +60,22 @@
       {
         "name": "[LiveTV] Turkish Opción 4",
         "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_27"
+  },
+  {
+    "title": "Ultimate Pool",
+    "sport": "SNOOKER",
+    "competition": "Pool",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -306,19 +306,7 @@
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese Opción 2",
-        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 3",
+        "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
@@ -331,19 +319,31 @@
       },
       {
         "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] German Opción 6",
+        "name": "[LiveTV] German Opción 5",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Azerbaijani Opción 7",
+        "name": "[LiveTV] Azerbaijani Opción 6",
         "streamId": "367f1bb1d5e85bbffcc14bd8b7297da7f4fa2e51",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese Opción 7",
+        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
@@ -445,6 +445,12 @@
       {
         "name": "[LiveTV] Russian Opción 6",
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "016d48fb89bb9505ab3f883db1bfb3a7c0a3eccc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
