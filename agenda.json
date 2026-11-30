@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/11/2026 23:20",
+    "updatedAt": "30/11/2026 23:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -143,40 +143,6 @@
         "source": "LiveTV"
       }
     ]
-  },
-  {
-    "title": "Casa Pia vs Braga",
-    "sport": "FUTBOL",
-    "competition": "Portugal. Primeira Liga",
-    "time": "21:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "af3e4e9fcc5a69848b7f84d3fcf2c4de72bf1b4b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] French Opción 3",
-        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Turkish Opción 4",
-        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_63"
   },
   {
     "title": "Fluminense (W) vs Pinheiros (W)",
@@ -1249,6 +1215,34 @@
     ]
   },
   {
+    "id": "pina_52",
+    "title": "España - Grecia",
+    "sport": "BALONMANO",
+    "competition": "EUROPEO FEMENINO",
+    "time": "16:30",
+    "date": "05/12/2026",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
     "id": "pina_26",
     "title": "España - Irlanda",
     "sport": "FUTBOL",
@@ -1299,7 +1293,7 @@
     ]
   },
   {
-    "id": "pina_52",
+    "id": "pina_53",
     "title": "Frosinone - Inter",
     "sport": "FUTBOL",
     "competition": "SERIE A",
@@ -1333,7 +1327,7 @@
     ]
   },
   {
-    "id": "pina_53",
+    "id": "pina_54",
     "title": "Ademar León - Puente Genil",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -1373,7 +1367,7 @@
     ]
   },
   {
-    "id": "pina_54",
+    "id": "pina_55",
     "title": "Beaver Creek (Supergigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -1435,7 +1429,7 @@
     ]
   },
   {
-    "id": "pina_55",
+    "id": "pina_56",
     "title": "Villarreal CF - Real Sociedad",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1463,7 +1457,7 @@
     ]
   },
   {
-    "id": "pina_56",
+    "id": "pina_57",
     "title": "FC Andorra - Real Oviedo",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1479,7 +1473,7 @@
     ]
   },
   {
-    "id": "pina_57",
+    "id": "pina_58",
     "title": "Nottingham Forest - Brighton & Hove Albion",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1759,7 +1753,7 @@
     ]
   },
   {
-    "id": "pina_58",
+    "id": "pina_59",
     "title": "La Rioja - Bidasoa",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -2273,7 +2267,7 @@
     ]
   },
   {
-    "id": "pina_59",
+    "id": "pina_60",
     "title": "FC Barcelona - RC Celta",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2307,7 +2301,7 @@
     ]
   },
   {
-    "id": "pina_60",
+    "id": "pina_61",
     "title": "CD Tenerife - CD Eldense",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2323,7 +2317,7 @@
     ]
   },
   {
-    "id": "pina_61",
+    "id": "pina_62",
     "title": "Brentford - Manchester City",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -2351,7 +2345,7 @@
     ]
   },
   {
-    "id": "pina_62",
+    "id": "pina_63",
     "title": "Basket Zaragoza - Breogán",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
