@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/12/2026 10:31",
+    "updatedAt": "01/12/2026 10:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -43,22 +43,6 @@
     "id": "pina_79"
   },
   {
-    "title": "Gemlik Sumerbey vs Rizespor",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Cup",
-    "time": "11:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "b2de6896bde31180ac213fce395c437fa3b2a892",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_80"
-  },
-  {
     "title": "Kashiwa Reysol vs Cong An",
     "sport": "FUTBOL",
     "competition": "AFC Champions League Elite",
@@ -68,6 +52,22 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_80"
+  },
+  {
+    "title": "Gemlik Sumerbey vs Rizespor",
+    "sport": "FUTBOL",
+    "competition": "Turkey. Cup",
+    "time": "11:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "b2de6896bde31180ac213fce395c437fa3b2a892",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
