@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/12/2026 11:31",
+    "updatedAt": "01/12/2026 11:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -27,22 +27,6 @@
     "id": "pina_78"
   },
   {
-    "title": "Vissel Kobe vs Newcastle Jets",
-    "sport": "FUTBOL",
-    "competition": "AFC Champions League Elite",
-    "time": "11:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_79"
-  },
-  {
     "title": "Kashiwa Reysol vs Cong An",
     "sport": "FUTBOL",
     "competition": "AFC Champions League Elite",
@@ -52,6 +36,22 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_79"
+  },
+  {
+    "title": "Vissel Kobe vs Newcastle Jets",
+    "sport": "FUTBOL",
+    "competition": "AFC Champions League Elite",
+    "time": "11:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
