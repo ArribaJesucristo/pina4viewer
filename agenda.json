@@ -1,36 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/12/2026 14:51",
+    "updatedAt": "01/12/2026 15:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "id": "pina_1",
-    "title": "Sesión Vespertina (Pekín)",
-    "sport": "NATACIÓN",
-    "competition": "CAMPEONATO DEL MUNDO PISCINA CORTA",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
   },
   {
     "title": "South Africa vs Bangladesh",
@@ -52,7 +24,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_78"
   },
   {
     "title": "South Africa vs Bangladesh",
@@ -90,7 +62,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_77"
   },
   {
     "title": "Gaziantep vs Aliaga",
@@ -106,7 +78,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
+    "id": "pina_79"
   },
   {
     "title": "UK Championship",
@@ -146,6 +118,22 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_80"
+  },
+  {
+    "title": "Avtomobilist vs Barys",
+    "sport": "HOCKEY",
+    "competition": "KHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_81"
   },
   {
@@ -181,7 +169,7 @@
     "id": "pina_83"
   },
   {
-    "id": "pina_2",
+    "id": "pina_1",
     "title": "Francia - Uganda",
     "sport": "FUTBOL",
     "competition": "MUNDIAL SUB-17",
@@ -209,7 +197,7 @@
     ]
   },
   {
-    "id": "pina_3",
+    "id": "pina_2",
     "title": "Reus - Racing de Santander",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -327,7 +315,7 @@
     ]
   },
   {
-    "id": "pina_4",
+    "id": "pina_3",
     "title": "Antequera CF - Levante UD",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -361,7 +349,7 @@
     ]
   },
   {
-    "id": "pina_5",
+    "id": "pina_4",
     "title": "Extremadura - Real Betis",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -395,7 +383,7 @@
     ]
   },
   {
-    "id": "pina_6",
+    "id": "pina_5",
     "title": "Numancia - Athletic Club",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -507,7 +495,7 @@
     ]
   },
   {
-    "id": "pina_7",
+    "id": "pina_6",
     "title": "CE Europa - Rayo",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -541,7 +529,7 @@
     ]
   },
   {
-    "id": "pina_8",
+    "id": "pina_7",
     "title": "FC Cartagena - Elche CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -563,7 +551,7 @@
     ]
   },
   {
-    "id": "pina_9",
+    "id": "pina_8",
     "title": "Gimnástica Torrelavega - Alavés",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -585,7 +573,7 @@
     ]
   },
   {
-    "id": "pina_10",
+    "id": "pina_9",
     "title": "Coventry City - Ipswich Town",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -625,7 +613,7 @@
     ]
   },
   {
-    "id": "pina_11",
+    "id": "pina_10",
     "title": "Inter - Génova",
     "sport": "FUTBOL",
     "competition": "COPA DE ITALIA",
@@ -659,7 +647,7 @@
     ]
   },
   {
-    "id": "pina_12",
+    "id": "pina_11",
     "title": "Kibirkstis - Casademont Zaragoza",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA FEMENINA",
@@ -681,7 +669,7 @@
     ]
   },
   {
-    "id": "pina_13",
+    "id": "pina_12",
     "title": "Real Sociedad - Real Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -715,7 +703,7 @@
     ]
   },
   {
-    "id": "pina_14",
+    "id": "pina_13",
     "title": "Club Portugalete - RC Deportivo",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -743,7 +731,7 @@
     ]
   },
   {
-    "id": "pina_15",
+    "id": "pina_14",
     "title": "Liverpool - Sunderland",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -765,7 +753,7 @@
     ]
   },
   {
-    "id": "pina_16",
+    "id": "pina_15",
     "title": "Chelsea - Crystal Palace",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -787,7 +775,7 @@
     ]
   },
   {
-    "id": "pina_17",
+    "id": "pina_16",
     "title": "Sestao River Club - Villarreal CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -809,7 +797,7 @@
     ]
   },
   {
-    "id": "pina_18",
+    "id": "pina_17",
     "title": "Arosa SC - RC Celta de Vigo",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -831,7 +819,7 @@
     ]
   },
   {
-    "id": "pina_19",
+    "id": "pina_18",
     "title": "Brentford - Arsenal",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -853,7 +841,7 @@
     ]
   },
   {
-    "id": "pina_20",
+    "id": "pina_19",
     "title": "Barcelona - Atlético de Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -899,7 +887,7 @@
     ]
   },
   {
-    "id": "pina_21",
+    "id": "pina_20",
     "title": "Cruzeiro - Internacional",
     "sport": "FUTBOL",
     "competition": "BRASILEIRAO",
@@ -921,7 +909,7 @@
     ]
   },
   {
-    "id": "pina_34",
+    "id": "pina_33",
     "title": "Kansas City Chiefs - Los Angeles Rams",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 12",
@@ -949,7 +937,7 @@
     ]
   },
   {
-    "id": "pina_63",
+    "id": "pina_62",
     "title": "Trinidad Alfonso",
     "sport": "FUTBOL",
     "competition": "MARATÓN VALENCIA",
@@ -971,7 +959,7 @@
     ]
   },
   {
-    "id": "pina_22",
+    "id": "pina_21",
     "title": "Tarragona (Octavos de Final)",
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
@@ -1005,7 +993,7 @@
     ]
   },
   {
-    "id": "pina_40",
+    "id": "pina_39",
     "title": "Ciudad del Cabo",
     "sport": "RUGBY",
     "competition": "SEVENS SERIES",
@@ -1027,7 +1015,7 @@
     ]
   },
   {
-    "id": "pina_64",
+    "id": "pina_63",
     "title": "Ciudad del Cabo",
     "sport": "RUGBY",
     "competition": "SEVENS SERIES",
@@ -1049,7 +1037,7 @@
     ]
   },
   {
-    "id": "pina_35",
+    "id": "pina_34",
     "title": "Tarragona (Cuartos de Final)",
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
@@ -1071,7 +1059,7 @@
     ]
   },
   {
-    "id": "pina_41",
+    "id": "pina_40",
     "title": "Nueces de Ronda Atlético Torcal - LBTL Futsal Alcantarilla",
     "sport": "FUTBOL",
     "competition": "PRIMERA IBERDROLA",
@@ -1099,7 +1087,7 @@
     ]
   },
   {
-    "id": "pina_42",
+    "id": "pina_41",
     "title": "Tarragona (Semifinales)",
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
@@ -1121,7 +1109,7 @@
     ]
   },
   {
-    "id": "pina_65",
+    "id": "pina_64",
     "title": "Tarragona (Finales)",
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
@@ -1143,7 +1131,7 @@
     ]
   },
   {
-    "id": "pina_36",
+    "id": "pina_35",
     "title": "Sorteo Dieciseisavos de Final",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -1171,7 +1159,7 @@
     ]
   },
   {
-    "id": "pina_43",
+    "id": "pina_42",
     "title": "Chelsea - Liverpool",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1205,7 +1193,7 @@
     ]
   },
   {
-    "id": "pina_44",
+    "id": "pina_43",
     "title": "R. Racing Club - RC Deportivo",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1317,7 +1305,7 @@
     ]
   },
   {
-    "id": "pina_45",
+    "id": "pina_44",
     "title": "Real Sociedad B - CD Leganés",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1333,7 +1321,7 @@
     ]
   },
   {
-    "id": "pina_66",
+    "id": "pina_65",
     "title": "CA Osasuna - Elche CF",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1361,7 +1349,7 @@
     ]
   },
   {
-    "id": "pina_67",
+    "id": "pina_66",
     "title": "Yas Marina",
     "sport": "MOTOR",
     "competition": "G.P. ABU DABI",
@@ -1413,7 +1401,7 @@
     ]
   },
   {
-    "id": "pina_46",
+    "id": "pina_45",
     "title": "Noia Portus Apostoli - Quesos El Hidalgo Manzanares",
     "sport": "FUTBOL",
     "competition": "LIGA PRIME FUTSAL",
@@ -1441,7 +1429,7 @@
     ]
   },
   {
-    "id": "pina_47",
+    "id": "pina_46",
     "title": "Manchester United - Coventry City",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1481,7 +1469,7 @@
     ]
   },
   {
-    "id": "pina_48",
+    "id": "pina_47",
     "title": "Harlequins - Leciester Tigers",
     "sport": "RUGBY",
     "competition": "PREMIERSHIP",
@@ -1503,7 +1491,7 @@
     ]
   },
   {
-    "id": "pina_49",
+    "id": "pina_48",
     "title": "Rayo Vallecano - Levante UD",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1615,7 +1603,7 @@
     ]
   },
   {
-    "id": "pina_50",
+    "id": "pina_49",
     "title": "CE Sabadell - SD Eibar",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1631,7 +1619,7 @@
     ]
   },
   {
-    "id": "pina_68",
+    "id": "pina_67",
     "title": "Athletic Club - Real Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1743,7 +1731,7 @@
     ]
   },
   {
-    "id": "pina_69",
+    "id": "pina_68",
     "title": "CD Castellón - UD Almería",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1759,7 +1747,7 @@
     ]
   },
   {
-    "id": "pina_51",
+    "id": "pina_50",
     "title": "España - Grecia",
     "sport": "BALONMANO",
     "competition": "EUROPEO FEMENINO",
@@ -1787,7 +1775,7 @@
     ]
   },
   {
-    "id": "pina_23",
+    "id": "pina_22",
     "title": "España - Irlanda",
     "sport": "FUTBOL",
     "competition": "MUNDIAL SUB-17",
@@ -1815,7 +1803,7 @@
     ]
   },
   {
-    "id": "pina_70",
+    "id": "pina_69",
     "title": "Beaver Creek (Eslalon Gigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -1855,7 +1843,7 @@
     ]
   },
   {
-    "id": "pina_52",
+    "id": "pina_51",
     "title": "Frosinone - Inter",
     "sport": "FUTBOL",
     "competition": "SERIE A",
@@ -1889,7 +1877,7 @@
     ]
   },
   {
-    "id": "pina_53",
+    "id": "pina_52",
     "title": "Ademar León - Puente Genil",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -1929,7 +1917,7 @@
     ]
   },
   {
-    "id": "pina_54",
+    "id": "pina_53",
     "title": "Beaver Creek (Supergigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -1969,7 +1957,7 @@
     ]
   },
   {
-    "id": "pina_37",
+    "id": "pina_36",
     "title": "Al Nasser - Al Qadsiyah",
     "sport": "FUTBOL",
     "competition": "LIGA SAUDÍ",
@@ -1991,7 +1979,7 @@
     ]
   },
   {
-    "id": "pina_55",
+    "id": "pina_54",
     "title": "Villarreal CF - Real Sociedad",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2019,7 +2007,7 @@
     ]
   },
   {
-    "id": "pina_56",
+    "id": "pina_55",
     "title": "FC Andorra - Real Oviedo",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2035,7 +2023,7 @@
     ]
   },
   {
-    "id": "pina_57",
+    "id": "pina_56",
     "title": "Nottingham Forest - Brighton & Hove Albion",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -2063,7 +2051,7 @@
     ]
   },
   {
-    "id": "pina_71",
+    "id": "pina_70",
     "title": "Getafe CF - Valencia CF",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2091,7 +2079,7 @@
     ]
   },
   {
-    "id": "pina_72",
+    "id": "pina_71",
     "title": "Real Sporting - Granada CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2107,7 +2095,7 @@
     ]
   },
   {
-    "id": "pina_24",
+    "id": "pina_23",
     "title": "Atlético Paso - Sevilla",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2129,7 +2117,7 @@
     ]
   },
   {
-    "id": "pina_25",
+    "id": "pina_24",
     "title": "Real Ávila CF - Getafe CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2241,7 +2229,7 @@
     ]
   },
   {
-    "id": "pina_26",
+    "id": "pina_25",
     "title": "Dinamarca - España",
     "sport": "BALONMANO",
     "competition": "EUROPEO FEMENINO",
@@ -2269,7 +2257,7 @@
     ]
   },
   {
-    "id": "pina_73",
+    "id": "pina_72",
     "title": "Unicaja - Valencia Basket",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -2303,7 +2291,7 @@
     ]
   },
   {
-    "id": "pina_74",
+    "id": "pina_73",
     "title": "Cincinnati Bengals - Cleveland Browns",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -2325,7 +2313,7 @@
     ]
   },
   {
-    "id": "pina_38",
+    "id": "pina_37",
     "title": "Adam Azim vs Gabriel Valenzuela",
     "sport": "BOXEO",
     "competition": "PESO SUPERLIGERO",
@@ -2353,7 +2341,7 @@
     ]
   },
   {
-    "id": "pina_58",
+    "id": "pina_57",
     "title": "La Rioja - Bidasoa",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -2393,7 +2381,7 @@
     ]
   },
   {
-    "id": "pina_27",
+    "id": "pina_26",
     "title": "Real Madrid - FC Barcelona",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
@@ -2427,7 +2415,7 @@
     ]
   },
   {
-    "id": "pina_28",
+    "id": "pina_27",
     "title": "Real Jaén CF - Valencia CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2539,7 +2527,7 @@
     ]
   },
   {
-    "id": "pina_29",
+    "id": "pina_28",
     "title": "SD Amorebieta - CA Osasuna",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2567,7 +2555,7 @@
     ]
   },
   {
-    "id": "pina_30",
+    "id": "pina_29",
     "title": "CD Coria - Málaga CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2589,7 +2577,7 @@
     ]
   },
   {
-    "id": "pina_31",
+    "id": "pina_30",
     "title": "Real Zaragoza - Burgos CF",
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
@@ -2611,7 +2599,7 @@
     ]
   },
   {
-    "id": "pina_32",
+    "id": "pina_31",
     "title": "Tottenham - Fulham",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -2639,7 +2627,7 @@
     ]
   },
   {
-    "id": "pina_33",
+    "id": "pina_32",
     "title": "Juventus - Sassuolo",
     "sport": "FUTBOL",
     "competition": "COPA DE ITALIA",
@@ -2667,7 +2655,7 @@
     ]
   },
   {
-    "id": "pina_39",
+    "id": "pina_38",
     "title": "Deportivo Alavés - RCD Espanyol",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2779,7 +2767,7 @@
     ]
   },
   {
-    "id": "pina_59",
+    "id": "pina_58",
     "title": "FC Barcelona - RC Celta",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2813,7 +2801,7 @@
     ]
   },
   {
-    "id": "pina_60",
+    "id": "pina_59",
     "title": "CD Tenerife - CD Eldense",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2829,7 +2817,7 @@
     ]
   },
   {
-    "id": "pina_61",
+    "id": "pina_60",
     "title": "Brentford - Manchester City",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -2857,7 +2845,7 @@
     ]
   },
   {
-    "id": "pina_62",
+    "id": "pina_61",
     "title": "Basket Zaragoza - Breogán",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -2879,7 +2867,7 @@
     ]
   },
   {
-    "id": "pina_75",
+    "id": "pina_74",
     "title": "Atlético de Madrid - Real Betis",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2991,7 +2979,7 @@
     ]
   },
   {
-    "id": "pina_76",
+    "id": "pina_75",
     "title": "Girona FC - Real Valladolid CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -3007,7 +2995,7 @@
     ]
   },
   {
-    "id": "pina_77",
+    "id": "pina_76",
     "title": "Toulon - Bordeaux-Bègles",
     "sport": "RUGBY",
     "competition": "TOP 14",
