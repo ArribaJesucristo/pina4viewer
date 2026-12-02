@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "02/12/2026 20:01",
+    "updatedAt": "02/12/2026 20:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -481,6 +481,22 @@
     "id": "pina_84"
   },
   {
+    "title": "Skra Belchatow vs Cuprum Gorzow",
+    "sport": "POLAND. PLUSLIGA",
+    "competition": "Poland. PlusLiga",
+    "time": "20:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_88"
+  },
+  {
     "title": "Novara (W) vs Rzeszow (W)",
     "sport": "FUTBOL",
     "competition": "Women. Champions League",
@@ -502,22 +518,6 @@
       {
         "name": "[LiveTV] Polish Opción 3",
         "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_88"
-  },
-  {
-    "title": "Skra Belchatow vs Cuprum Gorzow",
-    "sport": "POLAND. PLUSLIGA",
-    "competition": "Poland. PlusLiga",
-    "time": "20:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
