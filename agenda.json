@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "02/12/2026 21:41",
+    "updatedAt": "02/12/2026 21:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -164,7 +164,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_77"
   },
   {
     "title": "UK Championship",
@@ -204,7 +204,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_76"
   },
   {
     "id": "pina_3",
@@ -469,22 +469,6 @@
     ]
   },
   {
-    "title": "Fortuna Sittard vs Twente",
-    "sport": "FUTBOL",
-    "competition": "Netherlands. KNVB Cup",
-    "time": "21:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Dutch Opción 1",
-        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_83"
-  },
-  {
     "title": "Como vs Cremonese",
     "sport": "FUTBOL",
     "competition": "Italy. Cup",
@@ -508,6 +492,22 @@
         "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      }
+    ],
+    "id": "pina_83"
+  },
+  {
+    "title": "Fortuna Sittard vs Twente",
+    "sport": "FUTBOL",
+    "competition": "Netherlands. KNVB Cup",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Dutch Opción 1",
+        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ],
     "id": "pina_84"
@@ -621,6 +621,36 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 4",
+        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 5",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
