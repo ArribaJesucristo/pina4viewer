@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "02/12/2026 22:21",
+    "updatedAt": "02/12/2026 22:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -114,47 +114,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
-  },
-  {
-    "title": "Manchester City vs Leeds Utd",
-    "sport": "FUTBOL",
-    "competition": "England. Premier League",
-    "time": "20:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Manchester City vs Leeds Utd - Opción Directa 1 [Comunidad]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Manchester City vs Leeds Utd - Opción Directa 2 [Comunidad]",
-        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      }
-    ],
-    "id": "pina_74"
+    "id": "pina_75"
   },
   {
     "title": "Novara (W) vs Rzeszow (W)",
@@ -307,22 +267,6 @@
     ]
   },
   {
-    "title": "Fortuna Sittard vs Twente",
-    "sport": "FUTBOL",
-    "competition": "Netherlands. KNVB Cup",
-    "time": "21:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Dutch Opción 1",
-        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_75"
-  },
-  {
     "title": "Como vs Cremonese",
     "sport": "FUTBOL",
     "competition": "Italy. Cup",
@@ -348,7 +292,23 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_73"
+  },
+  {
+    "title": "Fortuna Sittard vs Twente",
+    "sport": "FUTBOL",
+    "competition": "Netherlands. KNVB Cup",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Dutch Opción 1",
+        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_74"
   },
   {
     "title": "Polonia Warsaw vs Rakow",
@@ -405,6 +365,40 @@
         "source": "Comunidad"
       }
     ]
+  },
+  {
+    "title": "Newcastle United vs Manchester Utd",
+    "sport": "FUTBOL",
+    "competition": "England. Premier League",
+    "time": "21:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "Newcastle United vs Manchester Utd - Opción Directa 1 [Comunidad]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Newcastle United vs Manchester Utd - Opción Directa 2 [Comunidad]",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      }
+    ],
+    "id": "pina_76"
   },
   {
     "id": "pina_6",
