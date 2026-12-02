@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "02/12/2026 12:11",
+    "updatedAt": "02/12/2026 12:21",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Australia vs England",
-    "sport": "CRICKET. TWENTY20",
-    "competition": "Twenty20",
-    "time": "09:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_71"
   },
   {
     "title": "Jeonbuk vs Gamba Osaka",
@@ -34,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_71"
   },
   {
     "title": "Kahramanmaras vs BB Erzurumspor",
@@ -50,7 +34,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_72"
   },
   {
     "title": "Abu Dhabi Knight Riders vs Desert Vipers",
@@ -66,7 +50,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_74"
   },
   {
     "title": "Kahramanmaras vs BB Erzurumspor",
@@ -82,7 +66,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_75"
   },
   {
     "title": "World Championships",
@@ -110,7 +94,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_73"
   },
   {
     "id": "pina_1",
@@ -150,6 +134,22 @@
       {
         "name": "[LiveTV] Polish 8000kbps",
         "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_76"
+  },
+  {
+    "title": "Port vs Kashima Antlers",
+    "sport": "FUTBOL",
+    "competition": "AFC Champions League Elite",
+    "time": "13:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
