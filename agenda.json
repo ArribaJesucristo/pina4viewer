@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "03/12/2026 19:01",
+    "updatedAt": "03/12/2026 19:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -118,7 +118,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_73"
   },
   {
     "title": "Anadolu Efes vs Valencia",
@@ -137,22 +137,6 @@
     "id": "pina_78"
   },
   {
-    "title": "Fenerbahce vs Crvena Zvezda",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
-    "time": "18:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_71"
-  },
-  {
     "title": "Fuechse Berlin vs PSG",
     "sport": "BALONMANO",
     "competition": "EHF Champions League",
@@ -166,7 +150,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_71"
+  },
+  {
+    "title": "Fenerbahce vs Crvena Zvezda",
+    "sport": "BALONCESTO",
+    "competition": "Euroleague",
+    "time": "18:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_72"
   },
   {
     "title": "Fuechse Berlin vs PSG",
