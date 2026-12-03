@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "03/12/2026 23:51",
+    "updatedAt": "04/12/2026 00:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "SESC RJ (W) vs Pinheiros (W)",
-    "sport": "OTROS",
-    "competition": "Brazil. Women. Superliga",
-    "time": "22:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_59"
   },
   {
     "id": "pina_1",
@@ -26,7 +10,7 @@
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 12",
     "time": "02:15",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "DAZN 2 - Opción 1 [New Loop]",
@@ -45,6 +29,12 @@
         "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Kansas City Chiefs - Los Angeles Rams - Opción Directa 1 [Comunidad]",
+        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -54,7 +44,7 @@
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
     "time": "10:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "M+ Vamos - Opción 1 [New Loop]",
@@ -76,7 +66,7 @@
     "sport": "NATACIÓN",
     "competition": "CAMPEONATO DEL MUNDO PISCINA CORTA",
     "time": "12:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -104,7 +94,7 @@
     "sport": "FUTBOL",
     "competition": "COPA DEL REY",
     "time": "13:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -132,7 +122,7 @@
     "sport": "BALONCESTO",
     "competition": "LIGA U",
     "time": "16:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -160,7 +150,7 @@
     "sport": "BALONMANO",
     "competition": "CAMPEONATO EUROPEO FEMENINO",
     "time": "18:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -188,7 +178,7 @@
     "sport": "FUTBOL",
     "competition": "LIGA SAUDÍ",
     "time": "18:30",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "M+ Vamos - Opción 1 [New Loop]",
@@ -210,7 +200,7 @@
     "sport": "GOLF",
     "competition": "HERO WORLD CHALLENGE",
     "time": "18:30",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "M+ Golf - Opción 1 [New Loop]",
@@ -232,7 +222,7 @@
     "sport": "FUTBOL",
     "competition": "AMISTOSO FEMENINO",
     "time": "21:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -260,7 +250,7 @@
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
     "time": "21:00",
-    "date": "Mañana",
+    "date": "Hoy",
     "channels": [
       {
         "name": "M+ LaLiga - Opción 1 [New Loop]",
@@ -367,26 +357,20 @@
     ]
   },
   {
-    "id": "pina_37",
-    "title": "Trinidad Alfonso",
-    "sport": "FUTBOL",
-    "competition": "MARATÓN VALENCIA",
-    "time": "08:00",
-    "date": "06/12/2026",
+    "title": "SESC RJ (W) vs Pinheiros (W)",
+    "sport": "OTROS",
+    "competition": "Brazil. Women. Superliga",
+    "time": "22:30",
+    "date": "Hoy",
     "channels": [
       {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
         "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
+        "source": "LiveTV"
       }
-    ]
+    ],
+    "id": "pina_59"
   },
   {
     "id": "pina_11",
@@ -394,29 +378,7 @@
     "sport": "RUGBY",
     "competition": "SEVENS SERIES",
     "time": "09:20",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "M+ Deportes 3 - Opción 1 [New Loop]",
-        "streamId": "39fefdecfc953dcf6e7c589739bf486c2e605ed0",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Deportes 3 - Opción 2 [RCP]",
-        "streamId": "ecf2096f9f612a70638d644fb621472a3ddaeb20",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_38",
-    "title": "Ciudad del Cabo",
-    "sport": "RUGBY",
-    "competition": "SEVENS SERIES",
-    "time": "09:20",
-    "date": "06/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "M+ Deportes 3 - Opción 1 [New Loop]",
@@ -438,7 +400,7 @@
     "sport": "FUTBOL",
     "competition": "PRIMERA IBERDROLA",
     "time": "10:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -466,29 +428,7 @@
     "sport": "PADEL",
     "competition": "CUPRA FIP FINALS",
     "time": "12:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_39",
-    "title": "Tarragona (Finales)",
-    "sport": "PADEL",
-    "competition": "CUPRA FIP FINALS",
-    "time": "12:00",
-    "date": "06/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "M+ Vamos - Opción 1 [New Loop]",
@@ -510,7 +450,7 @@
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
     "time": "13:30",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "Movistar Plus+ - Opción 1 [New Era]",
@@ -544,7 +484,7 @@
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
     "time": "14:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "M+ LaLiga - Opción 1 [New Loop]",
@@ -656,7 +596,7 @@
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
     "time": "14:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
@@ -667,92 +607,12 @@
     ]
   },
   {
-    "id": "pina_40",
-    "title": "CA Osasuna - Elche CF",
-    "sport": "FUTBOL",
-    "competition": "LALIGA EA SPORTS",
-    "time": "14:00",
-    "date": "06/12/2026",
-    "channels": [
-      {
-        "name": "M+ LaLiga 2 - Opción 1 [New Loop]",
-        "streamId": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ LaLiga 2 - Opción 2 [RCP]",
-        "streamId": "91cf24543ac5a3dcd4a3557ce52de3f50ee6cb18",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "M+ LaLiga 2 - Opción 3 [RCP]",
-        "streamId": "37d42d2b5d2278e6bb5810329a5f220867b3cf0c",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_41",
-    "title": "Yas Marina",
-    "sport": "MOTOR",
-    "competition": "G.P. ABU DABI",
-    "time": "14:00",
-    "date": "06/12/2026",
-    "channels": [
-      {
-        "name": "DAZN F1 - Opción 1 [New Loop]",
-        "streamId": "d65257bb934b73647374224fd62d836815804be2",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN F1 - Opción 2 [New Era]",
-        "streamId": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "DAZN F1 - Opción 3 [New Era]",
-        "streamId": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "DAZN F1 - Opción 4 [Comunidad]",
-        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "DAZN F1 - Opción 5 [RCP]",
-        "streamId": "60cf60019aeef9af6183dd05af1b89e25594ac14",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN F1 - Opción 6 [RCP]",
-        "streamId": "4fc3417ae1f5cfd8c7ab8e4ebdb9ba88d486caf2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN F1 - Opción 7 [RCP]",
-        "streamId": "a52bf7c28df63995ad427c32ebf1e517445720bb",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
     "id": "pina_17",
     "title": "Noia Portus Apostoli - Quesos El Hidalgo Manzanares",
     "sport": "FUTBOL",
     "competition": "LIGA PRIME FUTSAL",
     "time": "14:30",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "Teledeporte - Opción 1 [New Loop]",
@@ -775,68 +635,12 @@
     ]
   },
   {
-    "id": "pina_42",
-    "title": "Everton - Fulham",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "15:00",
-    "date": "06/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_43",
-    "title": "Newcastle United - Sunderland",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "15:00",
-    "date": "06/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
     "id": "pina_18",
     "title": "Manchester United - Coventry City",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
     "time": "16:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "DAZN 1 - Opción 1 [New Loop]",
@@ -888,7 +692,7 @@
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
     "time": "16:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "DAZN 2 - Opción 1 [New Loop]",
@@ -916,7 +720,7 @@
     "sport": "RUGBY",
     "competition": "PREMIERSHIP",
     "time": "16:00",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "M+ Deportes 2 - Opción 1 [New Loop]",
@@ -938,7 +742,7 @@
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
     "time": "16:15",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "M+ LaLiga - Opción 1 [New Loop]",
@@ -1050,13 +854,619 @@
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
     "time": "16:15",
-    "date": "05/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
         "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
         "type": "ACESTREAM",
         "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_23",
+    "title": "España - Grecia",
+    "sport": "BALONMANO",
+    "competition": "EUROPEO FEMENINO",
+    "time": "16:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_24",
+    "title": "Frosinone - Inter",
+    "sport": "FUTBOL",
+    "competition": "SERIE A",
+    "time": "18:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Movistar Plus+ - Opción 1 [New Era]",
+        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 2 [RCP]",
+        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 3 [RCP]",
+        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 4 [RCP]",
+        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_25",
+    "title": "Ademar León - Puente Genil",
+    "sport": "BALONMANO",
+    "competition": "LIGA ASOBAL",
+    "time": "18:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Eurosport 2 - Opción 1 [New Era]",
+        "streamId": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Eurosport 2 - Opción 2 [Comunidad]",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 3 [Comunidad]",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 4 [Comunidad]",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 5 [RCP]",
+        "streamId": "d6622ca93e54e493a6910248f8fe1f03aa85bf01",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_26",
+    "title": "Jornada 3",
+    "sport": "GOLF",
+    "competition": "HERO WORLD CHALLENGE",
+    "time": "18:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ Golf - Opción 1 [New Loop]",
+        "streamId": "872608e734992db636eb79426802cd08f4029afb",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Golf - Opción 2 [RCP]",
+        "streamId": "4f945b0ba4206fa2676b61e9eaa465ac3dcc8122",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_27",
+    "title": "Beaver Creek (Supergigante)",
+    "sport": "ESQUÍ",
+    "competition": "COPA DEL MUNDO",
+    "time": "18:15",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Eurosport 1 - Opción 1 [New Era]",
+        "streamId": "62a5750be4d2218b1064f83afaac4770fd92350d",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Eurosport 1 - Opción 2 [Comunidad]",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 3 [Comunidad]",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 4 [Comunidad]",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 5 [RCP]",
+        "streamId": "c9ee7c95e7a2e9cd0e848b1f70848453652bebc2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_28",
+    "title": "Villarreal CF - Real Sociedad",
+    "sport": "FUTBOL",
+    "competition": "LALIGA EA SPORTS",
+    "time": "18:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ LaLiga 2 - Opción 1 [New Loop]",
+        "streamId": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ LaLiga 2 - Opción 2 [RCP]",
+        "streamId": "91cf24543ac5a3dcd4a3557ce52de3f50ee6cb18",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "M+ LaLiga 2 - Opción 3 [RCP]",
+        "streamId": "37d42d2b5d2278e6bb5810329a5f220867b3cf0c",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_29",
+    "title": "FC Andorra - Real Oviedo",
+    "sport": "FUTBOL",
+    "competition": "LALIGA HYPERMOTION",
+    "time": "18:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
+        "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_30",
+    "title": "Nottingham Forest - Brighton & Hove Albion",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "18:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_31",
+    "title": "Conah Walker vs Alexis Rocha",
+    "sport": "BOXEO",
+    "competition": "PESO WELTER",
+    "time": "20:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_32",
+    "title": "La Rioja - Bidasoa",
+    "sport": "BALONMANO",
+    "competition": "LIGA ASOBAL",
+    "time": "20:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Eurosport 2 - Opción 1 [New Era]",
+        "streamId": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Eurosport 2 - Opción 2 [Comunidad]",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 3 [Comunidad]",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 4 [Comunidad]",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 5 [RCP]",
+        "streamId": "d6622ca93e54e493a6910248f8fe1f03aa85bf01",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_33",
+    "title": "FC Barcelona - RC Celta",
+    "sport": "FUTBOL",
+    "competition": "LALIGA EA SPORTS",
+    "time": "21:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Movistar Plus+ - Opción 1 [New Era]",
+        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 2 [RCP]",
+        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 3 [RCP]",
+        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 4 [RCP]",
+        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_34",
+    "title": "CD Tenerife - CD Eldense",
+    "sport": "FUTBOL",
+    "competition": "LALIGA HYPERMOTION",
+    "time": "21:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
+        "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_35",
+    "title": "Brentford - Manchester City",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "21:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_36",
+    "title": "Basket Zaragoza - Breogán",
+    "sport": "BALONCESTO",
+    "competition": "LIGA ENDESA",
+    "time": "21:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_37",
+    "title": "Trinidad Alfonso",
+    "sport": "FUTBOL",
+    "competition": "MARATÓN VALENCIA",
+    "time": "08:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_38",
+    "title": "Ciudad del Cabo",
+    "sport": "RUGBY",
+    "competition": "SEVENS SERIES",
+    "time": "09:20",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "M+ Deportes 3 - Opción 1 [New Loop]",
+        "streamId": "39fefdecfc953dcf6e7c589739bf486c2e605ed0",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Deportes 3 - Opción 2 [RCP]",
+        "streamId": "ecf2096f9f612a70638d644fb621472a3ddaeb20",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_39",
+    "title": "Tarragona (Finales)",
+    "sport": "PADEL",
+    "competition": "CUPRA FIP FINALS",
+    "time": "12:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_40",
+    "title": "CA Osasuna - Elche CF",
+    "sport": "FUTBOL",
+    "competition": "LALIGA EA SPORTS",
+    "time": "14:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "M+ LaLiga 2 - Opción 1 [New Loop]",
+        "streamId": "b8eb9c9868d487402569bba2d97a8af113d033fe",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ LaLiga 2 - Opción 2 [RCP]",
+        "streamId": "91cf24543ac5a3dcd4a3557ce52de3f50ee6cb18",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "M+ LaLiga 2 - Opción 3 [RCP]",
+        "streamId": "37d42d2b5d2278e6bb5810329a5f220867b3cf0c",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_41",
+    "title": "Yas Marina",
+    "sport": "MOTOR",
+    "competition": "G.P. ABU DABI",
+    "time": "14:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "DAZN F1 - Opción 1 [New Loop]",
+        "streamId": "d65257bb934b73647374224fd62d836815804be2",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN F1 - Opción 2 [New Era]",
+        "streamId": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "DAZN F1 - Opción 3 [New Era]",
+        "streamId": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "DAZN F1 - Opción 4 [Comunidad]",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "DAZN F1 - Opción 5 [RCP]",
+        "streamId": "60cf60019aeef9af6183dd05af1b89e25594ac14",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN F1 - Opción 6 [RCP]",
+        "streamId": "4fc3417ae1f5cfd8c7ab8e4ebdb9ba88d486caf2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN F1 - Opción 7 [RCP]",
+        "streamId": "a52bf7c28df63995ad427c32ebf1e517445720bb",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_42",
+    "title": "Everton - Fulham",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "15:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_43",
+    "title": "Newcastle United - Sunderland",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "15:00",
+    "date": "06/12/2026",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
       }
     ]
   },
@@ -1189,34 +1599,6 @@
     ]
   },
   {
-    "id": "pina_23",
-    "title": "España - Grecia",
-    "sport": "BALONMANO",
-    "competition": "EUROPEO FEMENINO",
-    "time": "16:30",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
     "id": "pina_46",
     "title": "Tottenham - Arsenal",
     "sport": "FUTBOL",
@@ -1301,214 +1683,6 @@
       {
         "name": "Eurosport 1 - Opción 5 [RCP]",
         "streamId": "c9ee7c95e7a2e9cd0e848b1f70848453652bebc2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_24",
-    "title": "Frosinone - Inter",
-    "sport": "FUTBOL",
-    "competition": "SERIE A",
-    "time": "18:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Movistar Plus+ - Opción 1 [New Era]",
-        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 2 [RCP]",
-        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 3 [RCP]",
-        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 4 [RCP]",
-        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_25",
-    "title": "Ademar León - Puente Genil",
-    "sport": "BALONMANO",
-    "competition": "LIGA ASOBAL",
-    "time": "18:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Eurosport 2 - Opción 1 [New Era]",
-        "streamId": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Eurosport 2 - Opción 2 [Comunidad]",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 3 [Comunidad]",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 4 [Comunidad]",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 5 [RCP]",
-        "streamId": "d6622ca93e54e493a6910248f8fe1f03aa85bf01",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_26",
-    "title": "Jornada 3",
-    "sport": "GOLF",
-    "competition": "HERO WORLD CHALLENGE",
-    "time": "18:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "M+ Golf - Opción 1 [New Loop]",
-        "streamId": "872608e734992db636eb79426802cd08f4029afb",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Golf - Opción 2 [RCP]",
-        "streamId": "4f945b0ba4206fa2676b61e9eaa465ac3dcc8122",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_27",
-    "title": "Beaver Creek (Supergigante)",
-    "sport": "ESQUÍ",
-    "competition": "COPA DEL MUNDO",
-    "time": "18:15",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Eurosport 1 - Opción 1 [New Era]",
-        "streamId": "62a5750be4d2218b1064f83afaac4770fd92350d",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Eurosport 1 - Opción 2 [Comunidad]",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 1 - Opción 3 [Comunidad]",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 1 - Opción 4 [Comunidad]",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 1 - Opción 5 [RCP]",
-        "streamId": "c9ee7c95e7a2e9cd0e848b1f70848453652bebc2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_28",
-    "title": "Villarreal CF - Real Sociedad",
-    "sport": "FUTBOL",
-    "competition": "LALIGA EA SPORTS",
-    "time": "18:30",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "M+ LaLiga 2 - Opción 1 [New Loop]",
-        "streamId": "b8eb9c9868d487402569bba2d97a8af113d033fe",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ LaLiga 2 - Opción 2 [RCP]",
-        "streamId": "91cf24543ac5a3dcd4a3557ce52de3f50ee6cb18",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "M+ LaLiga 2 - Opción 3 [RCP]",
-        "streamId": "37d42d2b5d2278e6bb5810329a5f220867b3cf0c",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_29",
-    "title": "FC Andorra - Real Oviedo",
-    "sport": "FUTBOL",
-    "competition": "LALIGA HYPERMOTION",
-    "time": "18:30",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
-        "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_30",
-    "title": "Nottingham Forest - Brighton & Hove Albion",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "18:30",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
       }
@@ -1639,174 +1813,6 @@
         "streamId": "bbbbc306280b2161e6c3cfa83cc9aef18f046c4a",
         "type": "ACESTREAM",
         "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_31",
-    "title": "Conah Walker vs Alexis Rocha",
-    "sport": "BOXEO",
-    "competition": "PESO WELTER",
-    "time": "20:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_32",
-    "title": "La Rioja - Bidasoa",
-    "sport": "BALONMANO",
-    "competition": "LIGA ASOBAL",
-    "time": "20:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Eurosport 2 - Opción 1 [New Era]",
-        "streamId": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Eurosport 2 - Opción 2 [Comunidad]",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 3 [Comunidad]",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 4 [Comunidad]",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Eurosport 2 - Opción 5 [RCP]",
-        "streamId": "d6622ca93e54e493a6910248f8fe1f03aa85bf01",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_33",
-    "title": "FC Barcelona - RC Celta",
-    "sport": "FUTBOL",
-    "competition": "LALIGA EA SPORTS",
-    "time": "21:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "Movistar Plus+ - Opción 1 [New Era]",
-        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 2 [RCP]",
-        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 3 [RCP]",
-        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 4 [RCP]",
-        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_34",
-    "title": "CD Tenerife - CD Eldense",
-    "sport": "FUTBOL",
-    "competition": "LALIGA HYPERMOTION",
-    "time": "21:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "LaLiga TV Hypermotion - Opción 1 [New Era]",
-        "streamId": "135c420f704d717b8913b2a66b2722fd6b2c127c",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_35",
-    "title": "Brentford - Manchester City",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "21:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_36",
-    "title": "Basket Zaragoza - Breogán",
-    "sport": "BALONCESTO",
-    "competition": "LIGA ENDESA",
-    "time": "21:00",
-    "date": "05/12/2026",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
       }
     ]
   },
