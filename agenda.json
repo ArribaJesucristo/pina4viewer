@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "03/12/2026 16:41",
+    "updatedAt": "03/12/2026 16:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -42,6 +42,22 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_67"
+  },
+  {
+    "title": "Metallurg Mg vs SKA",
+    "sport": "HOCKEY",
+    "competition": "KHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_68"
   },
   {
@@ -64,11 +80,11 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_67"
+    "id": "pina_70"
   },
   {
     "title": "Metallurg Mg vs SKA",
-    "sport": "HOCKEY",
+    "sport": "KHL",
     "competition": "KHL",
     "time": "15:00",
     "date": "Hoy",
@@ -80,7 +96,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_73"
   },
   {
     "title": "Avtomobilist vs Traktor",
@@ -102,23 +118,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
-  },
-  {
-    "title": "Metallurg Mg vs SKA",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_73"
+    "id": "pina_74"
   },
   {
     "title": "Abu Dhabi Knight Riders vs Gulf Giants",
@@ -134,7 +134,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "id": "pina_1",
@@ -166,7 +166,7 @@
   },
   {
     "title": "Olsztyn vs Slepsk Suwalki",
-    "sport": "POLAND. PLUSLIGA",
+    "sport": "OTROS",
     "competition": "Poland. PlusLiga",
     "time": "17:00",
     "date": "Hoy",
@@ -178,7 +178,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_69"
   },
   {
     "title": "Slovenia (W) vs Iceland (W)",
@@ -200,7 +200,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
     "id": "pina_2",
