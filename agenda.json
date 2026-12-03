@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "03/12/2026 21:11",
+    "updatedAt": "03/12/2026 21:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -258,7 +258,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
     "title": "Hapoel T-A vs Milan",
@@ -275,6 +275,22 @@
       }
     ],
     "id": "pina_82"
+  },
+  {
+    "title": "Bayern Munich vs Paris",
+    "sport": "BALONCESTO",
+    "competition": "Euroleague",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_71"
   },
   {
     "title": "Hungary (W) vs Montenegro (W)",
@@ -302,22 +318,6 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
-  },
-  {
-    "title": "Bayern Munich vs Paris",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_73"
   },
   {
@@ -334,7 +334,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_84"
   },
   {
     "title": "UK Championship",
@@ -436,7 +436,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_70"
   },
   {
     "title": "Sporting vs Barcelona",
@@ -468,7 +468,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_84"
+    "id": "pina_85"
   },
   {
     "id": "pina_6",
@@ -795,15 +795,15 @@
     ]
   },
   {
-    "title": "Baskonia vs Maccabi T-A",
+    "title": "Virtus Bologna vs Partizan",
     "sport": "BALONCESTO",
     "competition": "Euroleague",
     "time": "21:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -839,15 +839,15 @@
     "id": "pina_75"
   },
   {
-    "title": "Virtus Bologna vs Partizan",
+    "title": "Baskonia vs Maccabi T-A",
     "sport": "BALONCESTO",
     "competition": "Euroleague",
     "time": "21:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -926,7 +926,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_85"
+    "id": "pina_83"
   },
   {
     "title": "Virtus Bologna vs Partizan",
