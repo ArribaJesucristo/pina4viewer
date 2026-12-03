@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "03/12/2026 17:51",
+    "updatedAt": "03/12/2026 18:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -18,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_70"
   },
   {
     "id": "pina_1",
@@ -62,7 +62,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "title": "Slovenia (W) vs Iceland (W)",
@@ -84,7 +84,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
     "id": "pina_2",
@@ -333,6 +333,12 @@
         "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
         "type": "DIRECT",
         "source": "TDTChannels"
+      },
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "0dfa37340ca0300a41f7a78bd3a0f024c3296974",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
