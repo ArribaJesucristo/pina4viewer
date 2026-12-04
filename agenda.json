@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 16:11",
+    "updatedAt": "04/12/2026 16:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -111,22 +111,6 @@
     "id": "pina_63"
   },
   {
-    "title": "Spartak Kostroma vs SKA-Khabarovsk",
-    "sport": "FUTBOL",
-    "competition": "Russia. First League",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_64"
-  },
-  {
     "title": "Salavat Yulaev vs Amur",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -136,6 +120,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_64"
+  },
+  {
+    "title": "Spartak Kostroma vs SKA-Khabarovsk",
+    "sport": "FUTBOL",
+    "competition": "Russia. First League",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
