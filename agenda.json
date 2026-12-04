@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 18:02",
+    "updatedAt": "04/12/2026 18:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -89,15 +89,15 @@
     ]
   },
   {
-    "title": "World Cup, Wisla",
+    "title": "World Cup, Innsbruck",
     "sport": "OTROS",
-    "competition": "Ski Jumping",
+    "competition": "Skeleton",
     "time": "17:00",
     "date": "Hoy",
     "channels": [
       {
         "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
@@ -116,12 +116,6 @@
       {
         "name": "[LiveTV] German Opción 4",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -161,6 +155,22 @@
     "id": "pina_60"
   },
   {
+    "title": "LKPS Lublin vs CHKS Chelm",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_61"
+  },
+  {
     "title": "Dynamo Makhachkala vs Krylia Sovetov",
     "sport": "FUTBOL",
     "competition": "Russia. Premier League",
@@ -176,22 +186,6 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_61"
-  },
-  {
-    "title": "LKPS Lublin vs CHKS Chelm",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -256,7 +250,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_74"
   },
   {
     "title": "Dinamo Mn vs Dynamo Msk",
@@ -284,7 +278,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_75"
   },
   {
     "id": "pina_2",
@@ -454,7 +448,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_73"
   },
   {
     "title": "Zalgiris vs Dubai",
@@ -464,7 +458,7 @@
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
+        "name": "[LiveTV] English Opción 1",
         "streamId": "86495fe134ff065d5217497babe6be33f81d37d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
