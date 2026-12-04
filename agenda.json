@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 09:21",
+    "updatedAt": "04/12/2026 09:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -46,6 +46,12 @@
         "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ],
     "id": "pina_58"
@@ -66,6 +72,12 @@
       {
         "name": "[LiveTV] German 8000kbps",
         "streamId": "b04372b9543d763bd2dbd2a1842d9723fd080076",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
