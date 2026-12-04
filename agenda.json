@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 17:02",
+    "updatedAt": "04/12/2026 17:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -53,22 +53,6 @@
     "id": "pina_70"
   },
   {
-    "title": "Uralmash vs CSKA Moscow",
-    "sport": "BALONCESTO",
-    "competition": "VTB United League",
-    "time": "15:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_62"
-  },
-  {
     "title": "Sharjah Warriors vs Desert Vipers",
     "sport": "OTROS",
     "competition": "UAE. T20 League",
@@ -78,6 +62,22 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_62"
+  },
+  {
+    "title": "Uralmash vs CSKA Moscow",
+    "sport": "BALONCESTO",
+    "competition": "VTB United League",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
