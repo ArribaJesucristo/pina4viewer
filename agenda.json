@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 11:31",
+    "updatedAt": "04/12/2026 11:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -125,24 +125,12 @@
     "id": "pina_58"
   },
   {
-    "title": "World Championships",
+    "title": "World Cup, Hochfilzen",
     "sport": "OTROS",
-    "competition": "Swimming",
-    "time": "11:30",
+    "competition": "Biathlon",
+    "time": "11:15",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
@@ -164,6 +152,18 @@
       {
         "name": "[LiveTV] German Opción 4",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
