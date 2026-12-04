@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "04/12/2026 08:01",
+    "updatedAt": "04/12/2026 08:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -127,6 +127,18 @@
         "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
         "type": "ACESTREAM",
         "source": "New Era"
+      },
+      {
+        "name": "Tarragona (Cuartos de Final) - Opción Directa 1 [Comunidad]",
+        "streamId": "acb510858f34c3c6fd5f79395b031abd6885c2b3",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Tarragona (Cuartos de Final) - Opción Directa 2 [Comunidad]",
+        "streamId": "af393f93814d03160d48d2730759593b7bea5b47",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -183,6 +195,12 @@
         "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
         "type": "DIRECT",
         "source": "TDTChannels"
+      },
+      {
+        "name": "Sorteo Dieciseisavos de Final - Opción Directa 1 [Comunidad]",
+        "streamId": "fa931cbc87dc9d66fdd30a9644e054b403960056",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -261,6 +279,12 @@
         "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
         "type": "ACESTREAM",
         "source": "New Era"
+      },
+      {
+        "name": "Al Nasser - Al Qadsiyah - Opción Directa 1 [Comunidad]",
+        "streamId": "e572a5178ff72eed7d1d751a18b4b3419699f370",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -423,6 +447,24 @@
         "streamId": "e3249feb41ca1e68f38cf9bd9a196d6b3f873032",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Deportivo Alavés - RCD Espanyol - Opción Directa 1 [Comunidad]",
+        "streamId": "7108ad98920a87cc7dc857748e69a5d725890b98",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Deportivo Alavés - RCD Espanyol - Opción Directa 2 [Comunidad]",
+        "streamId": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Deportivo Alavés - RCD Espanyol - Opción Directa 3 [Comunidad]",
+        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
