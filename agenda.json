@@ -1,36 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 15:51",
+    "updatedAt": "05/12/2026 16:02",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "World Championships",
-    "sport": "DARTS. WDF",
-    "competition": "WDF",
-    "time": "13:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "5f966c123759de46dff29c379266b7a403452033",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
   },
   {
     "id": "pina_1",
@@ -95,6 +67,34 @@
         "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "World Cup, Innsbruck",
+    "sport": "OTROS",
+    "competition": "Monobob",
+    "time": "13:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_53"
   },
   {
     "id": "pina_2",
@@ -231,22 +231,6 @@
     ]
   },
   {
-    "title": "Dunkerque vs Red Star",
-    "sport": "FUTBOL",
-    "competition": "France. Ligue 2",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] French 8000kbps",
-        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_54"
-  },
-  {
     "title": "Wuerzburg vs Viktoria Cologne",
     "sport": "FUTBOL",
     "competition": "Germany. 3 Bundesliga",
@@ -260,23 +244,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
-  },
-  {
-    "title": "Simulcast",
-    "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_56"
+    "id": "pina_54"
   },
   {
     "title": "Avtodor vs Zenit",
@@ -292,7 +260,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_55"
   },
   {
     "title": "Borisfen vs Rubon",
@@ -308,7 +276,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_56"
   },
   {
     "title": "UK Championship",
@@ -342,7 +310,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_59"
+    "id": "pina_57"
   },
   {
     "id": "pina_4",
@@ -386,7 +354,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_58"
   },
   {
     "title": "Cracovia vs Widzew Lodz",
@@ -402,7 +370,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_59"
   },
   {
     "title": "Monza vs Como",
@@ -424,7 +392,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
+    "id": "pina_52"
   },
   {
     "title": "Abu Dhabi Grand Prix",
@@ -506,7 +474,7 @@
         "source": "RCP"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_60"
   },
   {
     "title": "Resovia Rzeszow vs Cuprum Gorzow",
@@ -522,7 +490,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_61"
   },
   {
     "title": "Ostrovia vs Gwardia Opole",
@@ -538,7 +506,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_62"
   },
   {
     "title": "Simulcast",
@@ -576,7 +544,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_51"
   },
   {
     "title": "Zenit vs Baltika",
@@ -604,7 +572,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_65"
+    "id": "pina_63"
   },
   {
     "title": "Zawisza vs Rekord Bielsko-Biala",
@@ -620,7 +588,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_66"
+    "id": "pina_64"
   },
   {
     "id": "pina_5",
@@ -683,6 +651,12 @@
         "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -717,6 +691,12 @@
         "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "aca05dc506242324c1727525d0535ceda24f8dea",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -739,8 +719,30 @@
         "streamId": "f4cbec08c5a2f3bdbb7a0b8693a3936cd93ae2b5",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "Cardiff vs Ulster",
+    "sport": "RUGBY",
+    "competition": "URC",
+    "time": "16:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_65"
   },
   {
     "title": "Cardiff vs Ulster",
@@ -941,6 +943,40 @@
         "source": "TDTChannels"
       }
     ]
+  },
+  {
+    "title": "Hero World Challenge",
+    "sport": "GOLF",
+    "competition": "PGA Tour",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 4",
+        "streamId": "9231f38e71a85ad24b4c11a5e360992e30c916ed",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_66"
   },
   {
     "id": "pina_11",
