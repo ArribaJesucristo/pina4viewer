@@ -1,12 +1,28 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 06:21",
+    "updatedAt": "05/12/2026 06:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
+    "title": "Grand Slam",
+    "sport": "COMBAT SPORT. JUDO",
+    "competition": "Judo",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_54"
+  },
+  {
     "title": "World Tour, Beijing",
-    "sport": "SHORT TRACK",
+    "sport": "OTROS",
     "competition": "Short track",
     "time": "07:00",
     "date": "Hoy",
@@ -20,22 +36,6 @@
       {
         "name": "[LiveTV] English Opción 2",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_54"
-  },
-  {
-    "title": "Grand Slam",
-    "sport": "JUDO",
-    "competition": "Judo",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
