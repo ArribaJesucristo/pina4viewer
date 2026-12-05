@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 19:46",
+    "updatedAt": "05/12/2026 19:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -36,7 +36,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_53"
   },
   {
     "title": "Arka Gdynia vs Dziki Warszawa",
@@ -48,22 +48,6 @@
       {
         "name": "[LiveTV] Polish Opción 1",
         "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
-  },
-  {
-    "title": "Akhmat vs Lokomotiv M",
-    "sport": "FUTBOL",
-    "competition": "Russia. Premier League",
-    "time": "17:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -430,7 +414,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
+    "id": "pina_50"
   },
   {
     "title": "Saracens vs Northampton Saints",
@@ -446,7 +430,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_62"
   },
   {
     "title": "Santa Clara vs Porto",
@@ -462,7 +446,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_50"
+    "id": "pina_51"
   },
   {
     "title": "Berne vs Davos",
@@ -547,6 +531,22 @@
         "source": "RCP"
       }
     ]
+  },
+  {
+    "title": "Saint-Raphael vs Nimes",
+    "sport": "BALONMANO",
+    "competition": "France. Star League",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] French Opción 1",
+        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_52"
   },
   {
     "title": "UK Championship",
@@ -650,7 +650,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_61"
   },
   {
     "title": "Glasgow Warriors vs Benetton",
