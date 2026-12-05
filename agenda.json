@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 23:01",
+    "updatedAt": "05/12/2026 23:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -21,22 +21,6 @@
     "id": "pina_34"
   },
   {
-    "title": "Barcelona vs Celta",
-    "sport": "FUTBOL",
-    "competition": "Spain. Primera Division",
-    "time": "21:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
-  },
-  {
     "title": "Israel Adesanya vs Roman Kopylov",
     "sport": "BOXEO",
     "competition": "UFC",
@@ -46,6 +30,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
+  },
+  {
+    "title": "Barrow vs Kidderminster",
+    "sport": "ENGLAND. FA CUP",
+    "competition": "England. FA Cup",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
