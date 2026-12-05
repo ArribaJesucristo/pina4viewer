@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 11:31",
+    "updatedAt": "05/12/2026 11:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -40,7 +40,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_57"
   },
   {
     "title": "World Cup, Innsbruck",
@@ -74,7 +74,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_56"
   },
   {
     "id": "pina_2",
@@ -219,36 +219,12 @@
     "id": "pina_55"
   },
   {
-    "title": "World Cup, Trondheim",
+    "title": "World Championships",
     "sport": "OTROS",
-    "competition": "Cross-Country Skiing",
+    "competition": "Swimming",
     "time": "11:30",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "5f966c123759de46dff29c379266b7a403452033",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 3",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 4",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
@@ -264,6 +240,18 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 2",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
