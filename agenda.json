@@ -1,30 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "05/12/2026 09:51",
+    "updatedAt": "05/12/2026 10:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "World Tour, Beijing",
-    "sport": "OTROS",
-    "competition": "Short track",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_54"
   },
   {
     "title": "Grand Slam",
@@ -40,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_54"
   },
   {
     "title": "World Cup, Trondheim",
@@ -118,7 +96,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_55"
   },
   {
     "id": "pina_2",
@@ -175,6 +153,22 @@
       }
     ],
     "id": "pina_58"
+  },
+  {
+    "title": "Akron vs Orenburg",
+    "sport": "FUTBOL",
+    "competition": "Russia. Premier League",
+    "time": "11:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b7c5f21b435d79c823e47572655a9c157a3ba12",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_57"
   },
   {
     "id": "pina_3",
