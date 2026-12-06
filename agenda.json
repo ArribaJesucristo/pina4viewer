@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 07:40",
+    "updatedAt": "06/12/2026 07:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -45,6 +45,22 @@
     "id": "pina_34"
   },
   {
+    "title": "Grand Slam",
+    "sport": "COMBAT SPORT. JUDO",
+    "competition": "Judo",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
+  },
+  {
     "title": "Sydney vs Melbourne Victory",
     "sport": "FUTBOL",
     "competition": "Australia. A-League",
@@ -60,22 +76,6 @@
       {
         "name": "[LiveTV] German Opción 2",
         "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
-  },
-  {
-    "title": "Grand Slam",
-    "sport": "COMBAT SPORT. JUDO",
-    "competition": "Judo",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
