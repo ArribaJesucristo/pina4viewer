@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 03:31",
+    "updatedAt": "06/12/2026 03:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -27,6 +27,22 @@
     "id": "pina_34"
   },
   {
+    "title": "Wellington Phoenix vs Adelaide United",
+    "sport": "FUTBOL",
+    "competition": "Australia. A-League",
+    "time": "03:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
+  },
+  {
     "title": "World Championships",
     "sport": "OTROS",
     "competition": "Swimming",
@@ -42,22 +58,6 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
-  },
-  {
-    "title": "Wellington Phoenix vs Adelaide United",
-    "sport": "FUTBOL",
-    "competition": "Australia. A-League",
-    "time": "03:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
