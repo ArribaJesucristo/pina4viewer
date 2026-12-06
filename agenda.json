@@ -1,56 +1,12 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 06:31",
+    "updatedAt": "06/12/2026 06:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
-    "title": "Sydney vs Melbourne Victory",
-    "sport": "AUSTRALIA. A-LEAGUE",
-    "competition": "Australia. A-League",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_34"
-  },
-  {
-    "title": "Sydney vs Melbourne Victory",
-    "sport": "FUTBOL",
-    "competition": "Australia. A-League",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
-  },
-  {
     "title": "Valencia Marathon",
-    "sport": "MARATHON",
+    "sport": "ATHLETICS. MARATHON",
     "competition": "Marathon",
     "time": "07:00",
     "date": "Hoy",
@@ -82,6 +38,50 @@
       {
         "name": "[LiveTV] Dutch Opción 5",
         "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_34"
+  },
+  {
+    "title": "Sydney vs Melbourne Victory",
+    "sport": "AUSTRALIA. A-LEAGUE",
+    "competition": "Australia. A-League",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 2",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
+  },
+  {
+    "title": "Sydney vs Melbourne Victory",
+    "sport": "FUTBOL",
+    "competition": "Australia. A-League",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 2",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
