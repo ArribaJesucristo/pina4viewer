@@ -1,8 +1,24 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 07:11",
+    "updatedAt": "06/12/2026 07:21",
     "timezone": "Madrid,Paris,Bruselas"
+  },
+  {
+    "title": "Grand Slam",
+    "sport": "COMBAT SPORT. JUDO",
+    "competition": "Judo",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_34"
   },
   {
     "title": "Valencia Marathon",
@@ -38,22 +54,6 @@
       {
         "name": "[LiveTV] Dutch Opción 5",
         "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_34"
-  },
-  {
-    "title": "Grand Slam",
-    "sport": "COMBAT SPORT. JUDO",
-    "competition": "Judo",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
