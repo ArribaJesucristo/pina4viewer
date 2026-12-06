@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 11:41",
+    "updatedAt": "06/12/2026 11:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -25,6 +25,22 @@
         "source": "RCP"
       }
     ]
+  },
+  {
+    "title": "World Cup, Innsbruck",
+    "sport": "OTROS",
+    "competition": "Bobsleigh",
+    "time": "10:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_33"
   },
   {
     "title": "Nedbank Golf Challenge",
@@ -56,22 +72,6 @@
         "streamId": "872608e734992db636eb79426802cd08f4029afb",
         "type": "ACESTREAM",
         "source": "Comunidad"
-      }
-    ],
-    "id": "pina_33"
-  },
-  {
-    "title": "World Cup, Innsbruck",
-    "sport": "OTROS",
-    "competition": "Bobsleigh",
-    "time": "10:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
       }
     ],
     "id": "pina_34"
@@ -230,6 +230,12 @@
       {
         "name": "[LiveTV] German Opción 4",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
