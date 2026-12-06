@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 08:01",
+    "updatedAt": "06/12/2026 08:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -45,6 +45,22 @@
     "id": "pina_34"
   },
   {
+    "title": "Grand Slam",
+    "sport": "COMBAT SPORT. JUDO",
+    "competition": "Judo",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
+  },
+  {
     "title": "Sydney vs Melbourne Victory",
     "sport": "FUTBOL",
     "competition": "Australia. A-League",
@@ -60,22 +76,6 @@
       {
         "name": "[LiveTV] German Opción 2",
         "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
-  },
-  {
-    "title": "Grand Slam",
-    "sport": "COMBAT SPORT. JUDO",
-    "competition": "Judo",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "822654b2c0db24d1de149cb21fdd44a3b968fbfa",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -377,6 +377,12 @@
         "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Everton - Fulham - Opción Directa 1 [Comunidad]",
+        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -405,6 +411,12 @@
         "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Newcastle United - Sunderland - Opción Directa 1 [Comunidad]",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -517,6 +529,18 @@
         "streamId": "e3249feb41ca1e68f38cf9bd9a196d6b3f873032",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Athletic Club - Real Madrid - Opción Directa 1 [Comunidad]",
+        "streamId": "7108ad98920a87cc7dc857748e69a5d725890b98",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Athletic Club - Real Madrid - Opción Directa 2 [Comunidad]",
+        "streamId": "571ce113b9d600a145766443d7417eccab2e1846",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -679,6 +703,12 @@
         "streamId": "37d42d2b5d2278e6bb5810329a5f220867b3cf0c",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Getafe CF - Valencia CF - Opción Directa 1 [Comunidad]",
+        "streamId": "36dfc36084b2138d3451c4700b462ac1094d693d",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -729,6 +759,12 @@
         "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Unicaja - Valencia Basket - Opción Directa 1 [Comunidad]",
+        "streamId": "fa931cbc87dc9d66fdd30a9644e054b403960056",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -991,6 +1027,12 @@
         "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
         "type": "ACESTREAM",
         "source": "New Era"
+      },
+      {
+        "name": "River Plate - Independiente - Opción Directa 1 [Comunidad]",
+        "streamId": "e572a5178ff72eed7d1d751a18b4b3419699f370",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
