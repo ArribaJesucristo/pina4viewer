@@ -1,40 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 15:11",
+    "updatedAt": "06/12/2026 15:21",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Salisbury vs Blackpool",
-    "sport": "FUTBOL",
-    "competition": "England. FA Cup",
-    "time": "13:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_30"
-  },
-  {
-    "title": "Salisbury vs Blackpool",
-    "sport": "ENGLAND. FA CUP",
-    "competition": "England. FA Cup",
-    "time": "13:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_46"
   },
   {
     "id": "pina_1",
@@ -78,7 +46,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_36"
   },
   {
     "title": "Regensburg vs Preussen Muenster",
@@ -94,7 +62,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_37"
   },
   {
     "id": "pina_2",
@@ -221,6 +189,30 @@
         "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "cc7b8c39f70aa342248d02c8ab55bafdb4116ed7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 5",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -244,7 +236,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_38"
   },
   {
     "title": "UK Championship",
@@ -278,7 +270,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_39"
+  },
+  {
+    "title": "Schwenninger vs Nuernberg",
+    "sport": "HOCKEY",
+    "competition": "Germany. DEL",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_40"
   },
   {
     "title": "Augsburg vs Ingolstadt",
@@ -300,23 +308,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
-  },
-  {
-    "title": "Schwenninger vs Nuernberg",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_40"
+    "id": "pina_41"
   },
   {
     "title": "World Championships",
@@ -350,7 +342,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_42"
+  },
+  {
+    "title": "Schwenninger vs Nuernberg",
+    "sport": "GERMANY. DEL",
+    "competition": "Germany. DEL",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_48"
   },
   {
     "title": "Augsburg vs Ingolstadt",
@@ -372,22 +380,6 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
-  },
-  {
-    "title": "Schwenninger vs Nuernberg",
-    "sport": "GERMANY. DEL",
-    "competition": "Germany. DEL",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_49"
   },
   {
@@ -404,7 +396,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_30"
   },
   {
     "title": "Pogon Szczecin vs Gornik Zabrze",
@@ -420,7 +412,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_43"
   },
   {
     "id": "pina_4",
@@ -522,23 +514,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
-  },
-  {
-    "title": "Kedzierzyn-Kozle vs Projekt Warszawa",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_33"
+    "id": "pina_31"
   },
   {
     "title": "Spartak M vs Dynamo M",
@@ -560,23 +536,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_32"
   },
   {
-    "title": "Shanghai Dragons vs Admiral",
-    "sport": "HOCKEY",
-    "competition": "KHL",
+    "title": "Kedzierzyn-Kozle vs Projekt Warszawa",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
     "time": "15:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_33"
   },
   {
     "title": "Ak Bars vs Dynamo Msk",
@@ -608,6 +584,22 @@
   },
   {
     "title": "Shanghai Dragons vs Admiral",
+    "sport": "HOCKEY",
+    "competition": "KHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_45"
+  },
+  {
+    "title": "Shanghai Dragons vs Admiral",
     "sport": "KHL",
     "competition": "KHL",
     "time": "15:00",
@@ -623,18 +615,12 @@
     "id": "pina_50"
   },
   {
-    "title": "Ak Bars vs Dynamo Msk",
+    "title": "Dinamo Mn vs Sochi",
     "sport": "KHL",
     "competition": "KHL",
-    "time": "15:00",
+    "time": "15:10",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
@@ -644,6 +630,12 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -664,7 +656,35 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_34"
+  },
+  {
+    "title": "Schalke 04 vs Dortmund",
+    "sport": "FUTBOL",
+    "competition": "Germany. Bundesliga",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_35"
   },
   {
     "title": "AFC Fylde vs Luton Town",
@@ -680,7 +700,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_46"
   },
   {
     "title": "Sale Sharks vs Exeter Chiefs",
@@ -837,6 +857,22 @@
         "source": "New Era"
       }
     ]
+  },
+  {
+    "title": "Crewe Alexandra vs Plymouth Argyle",
+    "sport": "ENGLAND. FA CUP",
+    "competition": "England. FA Cup",
+    "time": "16:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_47"
   },
   {
     "id": "pina_8",
