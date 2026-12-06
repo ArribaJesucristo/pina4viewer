@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 09:11",
+    "updatedAt": "06/12/2026 09:15",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -43,28 +43,6 @@
       }
     ],
     "id": "pina_34"
-  },
-  {
-    "title": "Sydney vs Melbourne Victory",
-    "sport": "FUTBOL",
-    "competition": "Australia. A-League",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_35"
   },
   {
     "id": "pina_1",
@@ -132,7 +110,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_35"
   },
   {
     "title": "Grand Slam",
@@ -148,7 +126,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_36"
   },
   {
     "id": "pina_2",
@@ -221,6 +199,70 @@
       }
     ],
     "id": "pina_39"
+  },
+  {
+    "title": "Formula 2, Yas Marina",
+    "sport": "MOTOR",
+    "competition": "Formula 2",
+    "time": "10:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German 8000kbps",
+        "streamId": "b04372b9543d763bd2dbd2a1842d9723fd080076",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "DAZN F1 - Opción 1 [New Loop]",
+        "streamId": "d65257bb934b73647374224fd62d836815804be2",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN F1 - Opción 2 [New Era]",
+        "streamId": "c21d60fa884b24f3cedcb1110b84ac2bcb0c2d19",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "DAZN F1 - Opción 3 [New Era]",
+        "streamId": "ee4646aae30d862e0d9d453998a344a60aaa7cde",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "DAZN F1 - Opción 4 [Comunidad]",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "DAZN F1 - Opción 5 [RCP]",
+        "streamId": "60cf60019aeef9af6183dd05af1b89e25594ac14",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN F1 - Opción 6 [RCP]",
+        "streamId": "4fc3417ae1f5cfd8c7ab8e4ebdb9ba88d486caf2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN F1 - Opción 7 [RCP]",
+        "streamId": "a52bf7c28df63995ad427c32ebf1e517445720bb",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ],
+    "id": "pina_37"
   },
   {
     "id": "pina_3",
