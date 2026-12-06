@@ -1,79 +1,11 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "06/12/2026 20:31",
+    "updatedAt": "06/12/2026 20:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
     "id": "pina_1",
-    "title": "Tottenham - Arsenal",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ]
-  },
-  {
-    "id": "pina_2",
-    "title": "Jornada 4",
-    "sport": "GOLF",
-    "competition": "HERO WORLD CHALLENGE",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "M+ Golf - Opción 1 [New Loop]",
-        "streamId": "872608e734992db636eb79426802cd08f4029afb",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Golf - Opción 2 [RCP]",
-        "streamId": "4f945b0ba4206fa2676b61e9eaa465ac3dcc8122",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_3",
     "title": "Beaver Creek (Eslalon Gigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -119,7 +51,7 @@
     ]
   },
   {
-    "id": "pina_4",
+    "id": "pina_2",
     "title": "Belfast",
     "sport": "FUTBOL",
     "competition": "SORTEO CLASIFICACIÓN EUROCOPA 2028",
@@ -147,7 +79,7 @@
     ]
   },
   {
-    "id": "pina_5",
+    "id": "pina_3",
     "title": "Getafe CF - Valencia CF",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -211,7 +143,7 @@
     ]
   },
   {
-    "id": "pina_6",
+    "id": "pina_4",
     "title": "Real Sporting - Granada CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -240,10 +172,26 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
   },
   {
-    "id": "pina_7",
+    "title": "Plymouth Parkway vs Barnet",
+    "sport": "ENGLAND. FA CUP",
+    "competition": "England. FA Cup",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_46"
+  },
+  {
+    "id": "pina_5",
     "title": "Unicaja - Valencia Basket",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -283,7 +231,7 @@
     ]
   },
   {
-    "id": "pina_8",
+    "id": "pina_6",
     "title": "San Francisco 49ers - New York Giants",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -311,7 +259,7 @@
     ]
   },
   {
-    "id": "pina_9",
+    "id": "pina_7",
     "title": "Cincinnati Bengals - Cleveland Browns",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -352,7 +300,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_36"
   },
   {
     "title": "Iserlohn Roosters vs Straubing Tigers",
@@ -416,7 +364,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_41"
   },
   {
     "title": "UK Championship",
@@ -466,7 +414,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_39"
   },
   {
     "title": "Netherlands (W) vs Austria (W)",
@@ -488,29 +436,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
-  },
-  {
-    "title": "Marseille vs Nice",
-    "sport": "FRANCE. LIGUE 1",
-    "competition": "France. Ligue 1",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_46"
+    "id": "pina_40"
   },
   {
     "title": "Milan vs Parma",
@@ -550,10 +476,54 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_38"
+  },
+  {
+    "title": "Marseille vs Nice",
+    "sport": "FUTBOL",
+    "competition": "France. Ligue 1",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_42"
+  },
+  {
+    "title": "Marseille vs Nice",
+    "sport": "FRANCE. LIGUE 1",
+    "competition": "France. Ligue 1",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_47"
   },
   {
-    "id": "pina_10",
+    "id": "pina_8",
     "title": "Atlético de Madrid - Real Betis",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -713,7 +683,7 @@
     ]
   },
   {
-    "id": "pina_11",
+    "id": "pina_9",
     "title": "Girona FC - Real Valladolid CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -729,7 +699,7 @@
     ]
   },
   {
-    "id": "pina_12",
+    "id": "pina_10",
     "title": "Toulon - Bordeaux-Bègles",
     "sport": "RUGBY",
     "competition": "TOP 14",
@@ -795,7 +765,7 @@
     "id": "pina_50"
   },
   {
-    "id": "pina_13",
+    "id": "pina_11",
     "title": "New England Patriots - Buffalo Bills",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -823,7 +793,7 @@
     ]
   },
   {
-    "id": "pina_14",
+    "id": "pina_12",
     "title": "River Plate - Independiente",
     "sport": "FUTBOL",
     "competition": "CLAUSURA",
@@ -851,7 +821,7 @@
     ]
   },
   {
-    "id": "pina_15",
+    "id": "pina_13",
     "title": "Rosario Central - Boca Juniors",
     "sport": "FUTBOL",
     "competition": "TORNEO CLAUSURA",
@@ -885,7 +855,7 @@
     ]
   },
   {
-    "id": "pina_16",
+    "id": "pina_14",
     "title": "Pittsburgh Steelers - Houston Texans",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -901,7 +871,7 @@
     ]
   },
   {
-    "id": "pina_17",
+    "id": "pina_15",
     "title": "Burgos - Cádiz CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -917,7 +887,7 @@
     ]
   },
   {
-    "id": "pina_18",
+    "id": "pina_16",
     "title": "Turquía - España",
     "sport": "BALONMANO",
     "competition": "EUROPEO FEMENINO",
@@ -945,7 +915,7 @@
     ]
   },
   {
-    "id": "pina_19",
+    "id": "pina_17",
     "title": "Córdoba CF - UD Las Palmas",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -961,7 +931,7 @@
     ]
   },
   {
-    "id": "pina_20",
+    "id": "pina_18",
     "title": "Joventut Badalona - Kids&Us Manresa",
     "sport": "BALONCESTO",
     "competition": "LIGA U",
@@ -989,7 +959,7 @@
     ]
   },
   {
-    "id": "pina_21",
+    "id": "pina_19",
     "title": "Sevilla FC - Málaga CF",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1101,7 +1071,7 @@
     ]
   },
   {
-    "id": "pina_22",
+    "id": "pina_20",
     "title": "Seattle Seahawks - Dallas Cowboys",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 13",
@@ -1129,7 +1099,7 @@
     ]
   },
   {
-    "id": "pina_23",
+    "id": "pina_21",
     "title": "Baskonia - Obradoiro",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -1151,7 +1121,7 @@
     ]
   },
   {
-    "id": "pina_24",
+    "id": "pina_22",
     "title": "Barcelona - Manchester City",
     "sport": "FUTBOL",
     "competition": "YOUTH LEAGUE",
@@ -1185,7 +1155,7 @@
     ]
   },
   {
-    "id": "pina_25",
+    "id": "pina_23",
     "title": "Badalona Women - Valencia",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1213,7 +1183,7 @@
     ]
   },
   {
-    "id": "pina_26",
+    "id": "pina_24",
     "title": "Atlético de Madrid - Costa Adeje Tenerife",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1235,7 +1205,7 @@
     ]
   },
   {
-    "id": "pina_27",
+    "id": "pina_25",
     "title": "Básquet Coruña - Real Madrid",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -1269,7 +1239,7 @@
     ]
   },
   {
-    "id": "pina_28",
+    "id": "pina_26",
     "title": "Barcelona - Espanyol",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1297,7 +1267,7 @@
     ]
   },
   {
-    "id": "pina_29",
+    "id": "pina_27",
     "title": "Villarreal - Sabah",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1325,7 +1295,7 @@
     ]
   },
   {
-    "id": "pina_30",
+    "id": "pina_28",
     "title": "Viking - Feyenoord",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1353,7 +1323,7 @@
     ]
   },
   {
-    "id": "pina_31",
+    "id": "pina_29",
     "title": "Real Madrid - Madrid CFF",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1375,7 +1345,7 @@
     ]
   },
   {
-    "id": "pina_32",
+    "id": "pina_30",
     "title": "Barcelona - Manchester City",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1421,7 +1391,7 @@
     ]
   },
   {
-    "id": "pina_33",
+    "id": "pina_31",
     "title": "Aston Villa - PSG",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1449,7 +1419,7 @@
     ]
   },
   {
-    "id": "pina_34",
+    "id": "pina_32",
     "title": "Bayern Múnich - Slavia Praga",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1471,7 +1441,7 @@
     ]
   },
   {
-    "id": "pina_35",
+    "id": "pina_33",
     "title": "Roma - Sporting Portugal",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1493,7 +1463,7 @@
     ]
   },
   {
-    "id": "pina_36",
+    "id": "pina_34",
     "title": "Nápoles - Brujas",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
@@ -1515,7 +1485,7 @@
     ]
   },
   {
-    "id": "pina_37",
+    "id": "pina_35",
     "title": "AEK Atenas - Galatasaray",
     "sport": "FUTBOL",
     "competition": "CHAMPIONS LEAGUE",
