@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "07/12/2026 18:21",
+    "updatedAt": "07/12/2026 18:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -112,7 +112,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_86"
+    "id": "pina_88"
   },
   {
     "title": "Slovenia (W) vs Montenegro (W)",
@@ -166,7 +166,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_88"
+    "id": "pina_86"
   },
   {
     "id": "pina_4",
@@ -193,6 +193,12 @@
         "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -203,18 +209,6 @@
     "time": "18:30",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese Opción 2",
-        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] Polish 8000kbps",
         "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
@@ -228,8 +222,20 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] German Opción 5",
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "e38b33c56332de27ff25df223cdf488b1ec6051f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese Opción 5",
+        "streamId": "d8adc12780ce2ec8a3f5afda63606382a480e85c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
