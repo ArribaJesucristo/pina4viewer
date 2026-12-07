@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "07/12/2026 01:11",
+    "updatedAt": "07/12/2026 01:20",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -57,6 +57,18 @@
         "streamId": "e8eec35f4662be1af96963245bfa88fb7d0242c4",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
