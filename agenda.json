@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 22:41",
+    "updatedAt": "08/12/2026 22:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -53,34 +53,6 @@
       }
     ],
     "id": "pina_73"
-  },
-  {
-    "title": "West Bromwich Albion vs Cardiff City",
-    "sport": "FUTBOL",
-    "competition": "England. Championship",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_74"
   },
   {
     "id": "pina_2",
@@ -338,6 +310,28 @@
       {
         "name": "[LiveTV] Polish Opción 1",
         "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_74"
+  },
+  {
+    "title": "West Ham United vs Middlesbrough",
+    "sport": "FUTBOL",
+    "competition": "England. Championship",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
