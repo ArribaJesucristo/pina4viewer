@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 10:51",
+    "updatedAt": "08/12/2026 11:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -85,6 +85,12 @@
         "streamId": "444b51b2606cba9efb1b4ff56bf652cbc02a5f47",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
