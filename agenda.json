@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 20:31",
+    "updatedAt": "08/12/2026 20:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -168,7 +168,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_81"
+    "id": "pina_82"
   },
   {
     "id": "pina_4",
@@ -193,22 +193,6 @@
     ]
   },
   {
-    "title": "Joventut vs Valencia",
-    "sport": "BALONCESTO",
-    "competition": "Spain. ACB League",
-    "time": "19:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "35575a31d76f6c5f5e9e6364dacfdeca3b85f2ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_77"
-  },
-  {
     "title": "Rasta Vechta vs Cholet",
     "sport": "BALONCESTO",
     "competition": "Champions League",
@@ -222,7 +206,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_77"
+  },
+  {
+    "title": "Joventut vs Valencia",
+    "sport": "BALONCESTO",
+    "competition": "Spain. ACB League",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "35575a31d76f6c5f5e9e6364dacfdeca3b85f2ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_79"
   },
   {
     "title": "Rasta Vechta vs Cholet",
@@ -260,7 +260,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_82"
+    "id": "pina_83"
   },
   {
     "title": "Simulcast",
@@ -276,7 +276,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_84"
   },
   {
     "title": "Koelner Haie vs Krefeld Pinguine",
@@ -294,28 +294,6 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_84"
-  },
-  {
-    "title": "Straubing Tigers vs Nuernberg",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -339,6 +317,44 @@
     "id": "pina_86"
   },
   {
+    "title": "Straubing Tigers vs Nuernberg",
+    "sport": "HOCKEY",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_87"
+  },
+  {
+    "title": "Ingolstadt vs Schwenninger",
+    "sport": "GERMANY. DEL",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_92"
+  },
+  {
     "title": "Koelner Haie vs Krefeld Pinguine",
     "sport": "GERMANY. DEL",
     "competition": "Germany. DEL",
@@ -354,22 +370,6 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_92"
-  },
-  {
-    "title": "Ingolstadt vs Schwenninger",
-    "sport": "GERMANY. DEL",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -440,7 +440,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_78"
   },
   {
     "title": "Igokea vs Alba Berlin",
@@ -472,7 +472,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_87"
+    "id": "pina_88"
   },
   {
     "title": "Lube vs Trentino",
@@ -494,7 +494,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_88"
+    "id": "pina_80"
   },
   {
     "title": "Serbia (W) vs Sweden (W)",
@@ -542,7 +542,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
+    "id": "pina_81"
   },
   {
     "id": "pina_6",
