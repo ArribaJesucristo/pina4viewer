@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 21:21",
+    "updatedAt": "08/12/2026 21:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -149,7 +149,7 @@
     ]
   },
   {
-    "title": "Koelner Haie vs Krefeld Pinguine",
+    "title": "Simulcast",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -157,13 +157,7 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -187,7 +181,7 @@
     "id": "pina_78"
   },
   {
-    "title": "Simulcast",
+    "title": "Koelner Haie vs Krefeld Pinguine",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -195,7 +189,13 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
+        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -342,7 +342,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_90"
+    "id": "pina_91"
   },
   {
     "title": "Klosterneuburg vs Oberwart Gunners",
@@ -358,7 +358,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_82"
   },
   {
     "title": "Klosterneuburg vs Oberwart Gunners",
@@ -374,7 +374,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_91"
+    "id": "pina_90"
   },
   {
     "title": "Lube vs Trentino",
@@ -396,7 +396,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_82"
+    "id": "pina_83"
   },
   {
     "title": "Serbia (W) vs Sweden (W)",
