@@ -50,4 +50,4 @@ Ejecuta el script de publicación:
 ```powershell
 python scripts/upload_release.py
 ```
-*Nota: Asegúrate de tener configurada la variable de entorno `GITHUB_TOKEN` o que git tenga permisos de push.*
+*Nota: `scripts/upload_release.py` resuelve automáticamente la autenticación de GitHub por orden: `GITHUB_TOKEN`/`GH_TOKEN`, `gh auth token` o el credential helper de Git (`git credential fill` para `github.com`). No hace falta guardar el token en texto plano en el repo.*
