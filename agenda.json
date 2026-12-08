@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 21:31",
+    "updatedAt": "08/12/2026 21:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -149,22 +149,6 @@
     ]
   },
   {
-    "title": "Simulcast",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_77"
-  },
-  {
     "title": "Ingolstadt vs Schwenninger",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
@@ -178,10 +162,10 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_77"
   },
   {
-    "title": "Koelner Haie vs Krefeld Pinguine",
+    "title": "Simulcast",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -189,13 +173,29 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
+        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_78"
+  },
+  {
+    "title": "Fischtown Pinguins vs Grizzlys Wolfsburg",
+    "sport": "HOCKEY",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -342,7 +342,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_91"
+    "id": "pina_90"
   },
   {
     "title": "Klosterneuburg vs Oberwart Gunners",
@@ -374,7 +374,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_90"
+    "id": "pina_91"
   },
   {
     "title": "Lube vs Trentino",
