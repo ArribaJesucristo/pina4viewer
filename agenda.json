@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "08/12/2026 18:11",
+    "updatedAt": "08/12/2026 18:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -18,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_84"
   },
   {
     "id": "pina_1",
@@ -182,7 +182,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_80"
   },
   {
     "id": "pina_3",
@@ -213,6 +213,22 @@
     ]
   },
   {
+    "title": "Neptunas vs Chemnitz",
+    "sport": "BALONCESTO",
+    "competition": "Eurocup",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_79"
+  },
+  {
     "title": "Warta Zawiercie vs Guaguas",
     "sport": "FUTBOL",
     "competition": "Champions League",
@@ -228,22 +244,6 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_80"
-  },
-  {
-    "title": "Neptunas vs Chemnitz",
-    "sport": "BALONCESTO",
-    "competition": "Eurocup",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -270,7 +270,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_84"
+    "id": "pina_83"
   },
   {
     "id": "pina_4",
