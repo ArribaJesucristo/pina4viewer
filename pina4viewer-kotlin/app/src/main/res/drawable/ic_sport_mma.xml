@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Boxing / MMA glove body -->
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M9.5,21.5L9.5,11.5C9.5,7.2 12.8,4.5 17.5,4.5C22.2,4.5 25.5,7.4 25.5,12.2L25.5,17.2C25.5,19.8 23.6,21.5 21.0,21.5Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9.5,21.5L9.5,11.5C9.5,7.2 12.8,4.5 17.5,4.5C22.2,4.5 25.5,7.4 25.5,12.2L25.5,17.2C25.5,19.8 23.6,21.5 21.0,21.5Z"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFD700"
+        android:strokeLineJoin="round" />
+    <!-- Thumb -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M9.5,13.0L7.8,13.0C6.2,13.0 5.2,14.2 5.2,15.8C5.2,17.5 6.4,18.8 8.2,18.8L11.2,18.8" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9.5,13.0L7.8,13.0C6.2,13.0 5.2,14.2 5.2,15.8C5.2,17.5 6.4,18.8 8.2,18.8L11.2,18.8"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+    <!-- Wrist cuff -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M10.2,21.8L22.2,21.8L21.4,27.5L11.0,27.5Z" />
+    <!-- Knuckle highlight -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.2,8.5C16.2,7.8 19.2,8.0 21.2,9.4"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFF3B0"
+        android:strokeLineCap="round" />
+</vector>

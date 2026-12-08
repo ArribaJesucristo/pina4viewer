@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Tilted NFL football body -->
+    <group
+        android:pivotX="16"
+        android:pivotY="16"
+        android:rotation="-35">
+        <path
+            android:fillColor="#26FFD700"
+            android:pathData="M3.5,16C7.5,9.2 12.5,8 16,8C19.5,8 24.5,9.2 28.5,16C24.5,22.8 19.5,24 16,24C12.5,24 7.5,22.8 3.5,16Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M3.5,16C7.5,9.2 12.5,8 16,8C19.5,8 24.5,9.2 28.5,16C24.5,22.8 19.5,24 16,24C12.5,24 7.5,22.8 3.5,16Z"
+            android:strokeWidth="2.0"
+            android:strokeColor="#FFD700"
+            android:strokeLineJoin="round" />
+        <!-- End stripes -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M8.8,10.5C7.8,13.5 7.8,18.5 8.8,21.5M23.2,10.5C24.2,13.5 24.2,18.5 23.2,21.5"
+            android:strokeWidth="1.8"
+            android:strokeColor="#FFA500"
+            android:strokeLineCap="round" />
+        <!-- Center lace spine + stitches -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M11.5,16L20.5,16M13.2,13.8L13.2,18.2M16,13.8L16,18.2M18.8,13.8L18.8,18.2"
+            android:strokeWidth="1.7"
+            android:strokeColor="#FFF3B0"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

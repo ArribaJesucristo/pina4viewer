@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Triathlon emblem: Runner + Bike wheel + Swim waves -->
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M21.0,5.2A2.2,2.2 0,1 1,20.99 5.2Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M9.5,10.5L15.0,8.5L19.2,11.8L24.5,10.0M15.0,8.5L13.0,15.2L17.5,17.2"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M22.5,14.5A3.8,3.8 0,1 1,22.49 14.5Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M22.5,14.5A3.8,3.8 0,1 1,22.49 14.5Z"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFA500" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M4.5,23.2C7.0,21.4 9.5,21.4 12.0,23.2C14.5,25.0 17.5,25.0 20.0,23.2C22.5,21.4 25.0,21.4 27.5,23.2"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6.5,27.0C9.0,25.4 11.5,25.4 14.0,27.0C16.5,28.6 19.0,28.6 21.5,27.0C23.5,25.7 25.0,25.7 26.2,26.5"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FFA500"
+        android:strokeLineCap="round" />
+</vector>

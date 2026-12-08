@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Top-down F1 race car silhouette -->
+    <!-- Front wing -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M10,4.2L22,4.2C22.6,4.2 23,4.6 23,5.2L23,6.6L9,6.6L9,5.2C9,4.6 9.4,4.2 10,4.2Z" />
+    <!-- Front wheels -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M7.2,8.2L10.4,8.2L10.4,13.6L7.2,13.6Z M21.6,8.2L24.8,8.2L24.8,13.6L21.6,13.6Z" />
+    <!-- Rear wheels -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M6.4,19.4L10.2,19.4L10.2,25.6L6.4,25.6Z M21.8,19.4L25.6,19.4L25.6,25.6L21.8,25.6Z" />
+    <!-- Suspension arms -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M10.4,10.9L21.6,10.9M10.2,22.5L21.8,22.5"
+        android:strokeWidth="1.6"
+        android:strokeColor="#FFD700" />
+    <!-- Chassis / Sidepods -->
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M14.3,6.5L17.7,6.5L18.4,12.5L20.5,14.5L19.6,23.5L17.5,25.5L14.5,25.5L12.4,23.5L11.5,14.5L13.6,12.5Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M14.3,6.5L17.7,6.5L18.4,12.5L20.5,14.5L19.6,23.5L17.5,25.5L14.5,25.5L12.4,23.5L11.5,14.5L13.6,12.5Z"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FFD700"
+        android:strokeLineJoin="round" />
+    <!-- Cockpit / Helmet -->
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M16,14.5A2.1,2.6 0,1 1,15.99 14.5Z" />
+    <!-- Rear wing -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M10.5,25.6L21.5,25.6L21.5,28.0L10.5,28.0Z" />
+</vector>

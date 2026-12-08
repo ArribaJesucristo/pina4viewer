@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Crossed hockey sticks -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M6.0,5.5L21.5,23.5C22.2,24.3 23.2,24.6 24.4,24.4L27.5,23.8"
+        android:strokeWidth="2.3"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M26.0,5.5L10.5,23.5C9.8,24.3 8.8,24.6 7.6,24.4L4.5,23.8"
+        android:strokeWidth="2.3"
+        android:strokeColor="#FFA500"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Hockey puck -->
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M12.2,24.8C12.2,23.6 13.9,22.8 16.0,22.8C18.1,22.8 19.8,23.6 19.8,24.8L19.8,26.8C19.8,28.0 18.1,28.8 16.0,28.8C13.9,28.8 12.2,28.0 12.2,26.8Z" />
+</vector>

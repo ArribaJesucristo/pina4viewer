@@ -161,24 +161,26 @@ object SportFilterMatcher {
     fun iconResForSport(sport: String): Int {
         val s = normalize(sport)
         return when {
-            isAmericanFootball(s) -> R.mipmap.futbol_americano
-            isSoccer(s) -> R.mipmap.futbol
-            isBasket(s) -> R.mipmap.baloncesto
-            isTennis(s) || isPadel(s) -> R.mipmap.tenis
-            s.contains("F1") || s.contains("FORMULA") -> R.mipmap.f1
-            s.contains("MOTO") || s.contains("SUPERBIKE") || s.contains("MOTOR") -> R.mipmap.motos
-            s.contains("CICLISMO") || s.contains("CYCLING") -> R.mipmap.ciclismo
-            s.contains("BALONMANO") || s.contains("HANDBALL") -> R.mipmap.balonmano
-            s.contains("BEISBOL") || s.contains("BASEBALL") || s.contains("MLB") -> R.mipmap.beisbol
-            s.contains("GOLF") -> R.mipmap.golf
-            s.contains("HOCKEY") || s.contains("NHL") -> R.mipmap.hockey
-            s.contains("BOX") || s.contains("MMA") || s.contains("UFC") -> R.mipmap.mma
-            s.contains("RUGBY") -> R.mipmap.rudby
-            s.contains("SNOOKER") || s.contains("BILLAR") -> R.mipmap.snooker
-            s.contains("VOLEIBOL") || s.contains("VOLLEY") -> R.mipmap.voleibol
-            s.contains("BADMINTON") -> R.mipmap.badminton
-            s.contains("DIRECTO 24/7") -> R.mipmap.evento
-            else -> R.mipmap.general
+            isAmericanFootball(s) -> R.drawable.ic_sport_futbol_americano
+            isSoccer(s) -> R.drawable.ic_sport_futbol
+            isBasket(s) -> R.drawable.ic_sport_baloncesto
+            isPadel(s) -> R.drawable.ic_sport_padel
+            isTennis(s) -> R.drawable.ic_sport_tenis
+            s.contains("F1") || s.contains("FORMULA") -> R.drawable.ic_sport_f1
+            s.contains("MOTO") || s.contains("SUPERBIKE") || s.contains("MOTOR") -> R.drawable.ic_sport_motos
+            s.contains("CICLISMO") || s.contains("CYCLING") -> R.drawable.ic_sport_ciclismo
+            s.contains("BALONMANO") || s.contains("HANDBALL") -> R.drawable.ic_sport_balonmano
+            s.contains("BEISBOL") || s.contains("BASEBALL") || s.contains("MLB") -> R.drawable.ic_sport_beisbol
+            s.contains("GOLF") -> R.drawable.ic_sport_golf
+            s.contains("HOCKEY") || s.contains("NHL") -> R.drawable.ic_sport_hockey
+            s.contains("BOX") || s.contains("MMA") || s.contains("UFC") -> R.drawable.ic_sport_mma
+            s.contains("RUGBY") -> R.drawable.ic_sport_rugby
+            s.contains("SNOOKER") || s.contains("BILLAR") -> R.drawable.ic_sport_snooker
+            s.contains("VOLEIBOL") || s.contains("VOLLEY") -> R.drawable.ic_sport_voleibol
+            s.contains("BADMINTON") -> R.drawable.ic_sport_badminton
+            s.contains("TRIATLON") || s.contains("TRIATHLON") -> R.drawable.ic_sport_triatlon
+            s.contains("DIRECTO 24/7") -> R.drawable.ic_sport_live247
+            else -> R.drawable.ic_sport_general
         }
     }
 }

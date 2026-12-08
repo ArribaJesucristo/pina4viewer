@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Padel racket tilted -->
+    <group
+        android:pivotX="15"
+        android:pivotY="16"
+        android:rotation="38">
+        <!-- Head duotone -->
+        <path
+            android:fillColor="#26FFD700"
+            android:pathData="M15,3.5C19.8,3.5 22.8,6.8 22.8,11.6C22.8,16.2 19.8,19.4 15,19.4C10.2,19.4 7.2,16.2 7.2,11.6C7.2,6.8 10.2,3.5 15,3.5Z" />
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M15,3.5C19.8,3.5 22.8,6.8 22.8,11.6C22.8,16.2 19.8,19.4 15,19.4C10.2,19.4 7.2,16.2 7.2,11.6C7.2,6.8 10.2,3.5 15,3.5Z"
+            android:strokeWidth="1.9"
+            android:strokeColor="#FFD700" />
+        <!-- Handle & throat -->
+        <path
+            android:fillColor="#FFD700"
+            android:pathData="M13.3,19.3L16.7,19.3L16.4,28.5L13.6,28.5Z" />
+        <!-- Padel perforation holes -->
+        <path
+            android:fillColor="#FFF3B0"
+            android:pathData="M12.2,8.5A1.1,1.1 0,1 1,12.19 8.5Z M15,8.5A1.1,1.1 0,1 1,14.99 8.5Z M17.8,8.5A1.1,1.1 0,1 1,17.79 8.5Z M12.2,11.8A1.1,1.1 0,1 1,12.19 11.8Z M15,11.8A1.1,1.1 0,1 1,14.99 11.8Z M17.8,11.8A1.1,1.1 0,1 1,17.79 11.8Z M13.6,15.0A1.1,1.1 0,1 1,13.59 15.0Z M16.4,15.0A1.1,1.1 0,1 1,16.39 15.0Z" />
+    </group>
+    <!-- Padel ball accent -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M24.2,21.5A3.0,3.0 0,1 1,24.19 21.5Z" />
+</vector>

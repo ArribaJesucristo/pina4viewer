@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Billiard / Snooker triangle rack of balls -->
+    <!-- Outer rack triangle -->
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M16,4.2L27.6,24.8C28.1,25.7 27.4,26.8 26.4,26.8L5.6,26.8C4.6,26.8 3.9,25.7 4.4,24.8Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M16,4.2L27.6,24.8C28.1,25.7 27.4,26.8 26.4,26.8L5.6,26.8C4.6,26.8 3.9,25.7 4.4,24.8Z"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FFD700"
+        android:strokeLineJoin="round" />
+    <!-- 6 racked balls (1-2-3) -->
+    <!-- Top row -->
+    <path
+        android:fillColor="#FFF3B0"
+        android:pathData="M16.0,10.2A2.2,2.2 0,1 1,15.99 10.2Z" />
+    <!-- Middle row -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M13.2,15.2A2.2,2.2 0,1 1,13.19 15.2Z M18.8,15.2A2.2,2.2 0,1 1,18.79 15.2Z" />
+    <!-- Bottom row -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M10.4,20.2A2.2,2.2 0,1 1,10.39 20.2Z M16.0,20.2A2.2,2.2 0,1 1,15.99 20.2Z M21.6,20.2A2.2,2.2 0,1 1,21.59 20.2Z" />
+</vector>

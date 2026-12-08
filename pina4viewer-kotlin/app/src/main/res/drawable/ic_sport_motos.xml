@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Racing motorcycle helmet -->
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M5.5,17.5C5.5,10.4 10.6,5.5 17.5,5.5C23.6,5.5 27.5,9.6 27.5,15.8L27.5,21.8C27.5,23.6 26.2,24.8 24.4,24.8L10.2,24.8C7.2,24.8 5.5,22.2 5.5,17.5Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M5.5,17.5C5.5,10.4 10.6,5.5 17.5,5.5C23.6,5.5 27.5,9.6 27.5,15.8L27.5,21.8C27.5,23.6 26.2,24.8 24.4,24.8L10.2,24.8C7.2,24.8 5.5,22.2 5.5,17.5Z"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFD700"
+        android:strokeLineJoin="round" />
+    <!-- Visor -->
+    <path
+        android:fillColor="#FFA500"
+        android:pathData="M15.8,11.4L26.8,12.8L26.8,17.6L16.6,17.2C15.1,17.1 14.3,15.8 14.5,14.2L14.7,12.6C14.8,11.9 15.2,11.4 15.8,11.4Z" />
+    <!-- Visor glint -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17.2,13.6L21.5,14.1"
+        android:strokeWidth="1.4"
+        android:strokeColor="#FFF3B0"
+        android:strokeLineCap="round" />
+    <!-- Aero stripe -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8.5,19.8L19.5,21.2"
+        android:strokeWidth="1.7"
+        android:strokeColor="#FFD700"
+        android:strokeLineCap="round" />
+</vector>

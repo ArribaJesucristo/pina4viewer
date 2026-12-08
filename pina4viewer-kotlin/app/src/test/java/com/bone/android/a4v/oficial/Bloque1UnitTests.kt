@@ -52,10 +52,13 @@ class Bloque1UnitTests {
             .first { it.label.contains("Boxeo") }.filterKey
         assertTrue(SportFilterMatcher.matchesFilter(mma, boxeoKey))
 
-        assertEquals(R.mipmap.futbol_americano, SportFilterMatcher.iconResForSport(nfl.sport))
-        assertEquals(R.mipmap.futbol, SportFilterMatcher.iconResForSport(soccer.sport))
-        assertNotEquals(R.mipmap.futbol, SportFilterMatcher.iconResForSport(nfl.sport))
-        assertEquals(R.mipmap.beisbol, SportFilterMatcher.iconResForSport(baseball.sport))
+        assertEquals(R.drawable.ic_sport_futbol_americano, SportFilterMatcher.iconResForSport(nfl.sport))
+        assertEquals(R.drawable.ic_sport_futbol, SportFilterMatcher.iconResForSport(soccer.sport))
+        assertNotEquals(R.drawable.ic_sport_futbol, SportFilterMatcher.iconResForSport(nfl.sport))
+        assertEquals(R.drawable.ic_sport_beisbol, SportFilterMatcher.iconResForSport(baseball.sport))
+        assertEquals(R.drawable.ic_sport_padel, SportFilterMatcher.iconResForSport("PÁDEL"))
+        assertEquals(R.drawable.ic_sport_triatlon, SportFilterMatcher.iconResForSport("TRIATLON"))
+        assertEquals(R.drawable.ic_sport_live247, SportFilterMatcher.iconResForSport("DIRECTO 24/7"))
     }
 
     @Test

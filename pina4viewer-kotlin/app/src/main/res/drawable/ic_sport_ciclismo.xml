@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Rear and front wheel fills -->
+    <path
+        android:fillColor="#26FFD700"
+        android:pathData="M8.5,16.5A5.0,5.0 0,1 1,8.49 16.5Z M23.5,16.5A5.0,5.0 0,1 1,23.49 16.5Z" />
+    <!-- Wheels -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8.5,16.5A5.0,5.0 0,1 1,8.49 16.5Z M23.5,16.5A5.0,5.0 0,1 1,23.49 16.5Z"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFD700" />
+    <!-- Road bike frame -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M8.5,21.5L15.2,21.5L21.0,12.5L12.6,12.5Z M15.2,21.5L12.6,12.5 M23.5,21.5L20.5,10.0L23.5,10.0"
+        android:strokeWidth="1.9"
+        android:strokeColor="#FFA500"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Saddle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M10.5,10.5L14.5,10.5"
+        android:strokeWidth="2.0"
+        android:strokeColor="#FFF3B0"
+        android:strokeLineCap="round" />
+    <!-- Drop handlebar -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M23.5,10.0C25.2,10.0 25.5,12.4 23.8,12.8"
+        android:strokeWidth="1.8"
+        android:strokeColor="#FFF3B0"
+        android:strokeLineCap="round" />
+</vector>

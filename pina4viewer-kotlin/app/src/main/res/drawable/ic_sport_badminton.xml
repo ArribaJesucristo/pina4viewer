@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <!-- Shuttlecock tilted 45 deg -->
+    <group
+        android:pivotX="16"
+        android:pivotY="16"
+        android:rotation="45">
+        <!-- Feathers skirt duotone -->
+        <path
+            android:fillColor="#26FFD700"
+            android:pathData="M9.0,6.0L23.0,6.0L19.2,20.5L12.8,20.5Z" />
+        <!-- Feather ribs -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M9.0,6.0L12.8,20.5M13.5,5.5L14.8,20.5M18.5,5.5L17.2,20.5M23.0,6.0L19.2,20.5"
+            android:strokeWidth="1.7"
+            android:strokeColor="#FFD700"
+            android:strokeLineCap="round" />
+        <!-- Top feather rim + mid band -->
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M9.0,6.0C13.5,4.6 18.5,4.6 23.0,6.0M11.6,15.5L20.4,15.5"
+            android:strokeWidth="1.6"
+            android:strokeColor="#FFA500"
+            android:strokeLineCap="round" />
+        <!-- Cork base -->
+        <path
+            android:fillColor="#FFF3B0"
+            android:pathData="M12.5,20.5L19.5,20.5L19.5,22.8C19.5,25.0 17.9,26.6 16.0,26.6C14.1,26.6 12.5,25.0 12.5,22.8Z" />
+    </group>
+</vector>
