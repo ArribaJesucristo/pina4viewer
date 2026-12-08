@@ -1,10 +1,10 @@
 {
-  "versionCode": 2060,
-  "versionName": "8.6.0",
-  "apkUrl": "https://github.com/ArribaJesucristo/pina4viewer/releases/download/v8.6.0/pina4viewer-v8.6.0.apk",
-  "apkSha256": "8c88725ad94818155e1d1830c543b8a8b75b9400b32997816e97771c2d08ba70",
+  "versionCode": 2061,
+  "versionName": "8.6.1",
+  "apkUrl": "https://github.com/ArribaJesucristo/pina4viewer/releases/download/v8.6.1/pina4viewer-v8.6.1.apk",
+  "apkSha256": "1708f349e5815419f0c3aa0fb3a6407c7b449ce9498d22b76c6d12d4d775b721",
   "acestreamAtvUrl": "https://android.acestream.net/download/apk",
   "acestreamMobileUrl": "https://android.acestream.net/download/apk",
   "psiphonUrl": "https://github.com/ArribaJesucristo/pina4viewer/releases/download/v8.4.3/psiphon-classic-tv.apk",
-  "changelog": "- Nuevo diseño Obsidian & Gold con barra superior unificada y grid de 2 columnas en Android TV / Fire TV\n- Indicador real EN DIRECTO, filtro rápido En Directo y contadores por deporte en los chips\n- Búsqueda insensible a tildes y multi-palabra con botón rápido para limpiar texto\n- Navegación D-Pad optimizada, foco dorado #FFD700 y corrección de recorte al hacer scroll\n- Mejoras internas: caché online sin bloqueo offline, agenda compartida, TTL en DNS y orden cronológico"
+  "changelog": "- Nuevos iconos vectoriales de deportes con estética Obsidian & Gold (20 iconos nítidos para móvil y Android TV / Fire TV)\n- Iconos dedicados nuevos para Pádel y Triatlón, además de nuevo emblema para Directo 24/7 y eventos generales\n- Contenedor de icono afinado con fondo obsidiana y borde dorado sutil\n- Eliminados los 21 iconos PNG heredados para reducir peso y mejorar la nitidez en pantallas 4K"
 }

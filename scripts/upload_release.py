@@ -20,6 +20,20 @@ def get_token():
             return token
     except Exception:
         pass
+    try:
+        cred = subprocess.check_output(
+            ["git", "credential", "fill"],
+            input="protocol=https\nhost=github.com\n\n",
+            text=True,
+            stderr=subprocess.DEVNULL
+        )
+        for line in cred.splitlines():
+            if line.startswith("password="):
+                token = line.split("=", 1)[1].strip()
+                if token:
+                    return token
+    except Exception:
+        pass
     return ""
 
 
