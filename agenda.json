@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "09/12/2026 19:11",
+    "updatedAt": "09/12/2026 19:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -339,7 +339,7 @@
     "id": "pina_76"
   },
   {
-    "title": "Loeven Frankfurt vs Augsburg",
+    "title": "Adler Mannheim vs RB Munich",
     "sport": "GERMANY. DEL",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -347,7 +347,13 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -371,7 +377,7 @@
     "id": "pina_78"
   },
   {
-    "title": "Adler Mannheim vs RB Munich",
+    "title": "Loeven Frankfurt vs Augsburg",
     "sport": "GERMANY. DEL",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -379,13 +385,7 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
+        "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
