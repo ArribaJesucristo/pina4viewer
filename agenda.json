@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "09/12/2026 17:01",
+    "updatedAt": "09/12/2026 17:11",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Sharjah Warriors vs Abu Dhabi Knight Riders",
-    "sport": "OTROS",
-    "competition": "UAE. T20 League",
-    "time": "15:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_69"
   },
   {
     "title": "Astrakhanochka (W) vs CSKA (W)",
@@ -36,6 +20,22 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_69"
+  },
+  {
+    "title": "Sharjah Warriors vs Abu Dhabi Knight Riders",
+    "sport": "OTROS",
+    "competition": "UAE. T20 League",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
