@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "09/12/2026 15:51",
+    "updatedAt": "09/12/2026 16:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -73,22 +73,6 @@
     "id": "pina_69"
   },
   {
-    "title": "Zapadnyi Bug vs Borisov",
-    "sport": "OTROS",
-    "competition": "Friendly Tournament",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_70"
-  },
-  {
     "title": "Vakifbank Istanbul (W) vs Al Ahly (W)",
     "sport": "OTROS",
     "competition": "Women. Club World Championship",
@@ -102,23 +86,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
-  },
-  {
-    "title": "Sharjah Warriors vs Abu Dhabi Knight Riders",
-    "sport": "OTROS",
-    "competition": "UAE. T20 League",
-    "time": "15:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_72"
+    "id": "pina_70"
   },
   {
     "title": "Astrakhanochka (W) vs CSKA (W)",
@@ -140,7 +108,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_71"
+  },
+  {
+    "title": "Sharjah Warriors vs Abu Dhabi Knight Riders",
+    "sport": "OTROS",
+    "competition": "UAE. T20 League",
+    "time": "15:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_72"
   },
   {
     "id": "pina_2",
@@ -173,8 +157,30 @@
         "streamId": "444b51b2606cba9efb1b4ff56bf652cbc02a5f47",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 1",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "Dynamo M vs Dynamo LO",
+    "sport": "RUSSIA. SUPER LEAGUE",
+    "competition": "Russia. Super League",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_73"
   },
   {
     "id": "pina_3",
