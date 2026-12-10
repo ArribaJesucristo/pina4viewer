@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "10/12/2026 17:31",
+    "updatedAt": "10/12/2026 17:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -143,6 +143,22 @@
     ]
   },
   {
+    "title": "SKA-1946 vs Krasnaya Armiya",
+    "sport": "HOCKEY",
+    "competition": "Russia. MHL",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_62"
+  },
+  {
     "title": "South Africa vs Bangladesh",
     "sport": "CRICKET. TWENTY20",
     "competition": "Twenty20",
@@ -164,22 +180,6 @@
       {
         "name": "[LiveTV] English Opción 3",
         "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_62"
-  },
-  {
-    "title": "SKA-1946 vs Krasnaya Armiya",
-    "sport": "HOCKEY",
-    "competition": "Russia. MHL",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
