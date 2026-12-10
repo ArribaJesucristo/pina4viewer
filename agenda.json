@@ -1,55 +1,11 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "10/12/2026 18:51",
+    "updatedAt": "10/12/2026 19:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
     "id": "pina_1",
-    "title": "Hungría - España",
-    "sport": "BALONMANO",
-    "competition": "CAMPEONATO DE EUROPA FEMENINO",
-    "time": "16:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "title": "Loko vs Taifun",
-    "sport": "HOCKEY",
-    "competition": "Russia. MHL",
-    "time": "16:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_65"
-  },
-  {
-    "id": "pina_2",
     "title": "Francia - Italia",
     "sport": "FUTBOL",
     "competition": "MUNDIAL SUB-17",
@@ -102,7 +58,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_66"
+    "id": "pina_64"
   },
   {
     "title": "SKA-1946 vs Krasnaya Armiya",
@@ -118,7 +74,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_67"
+    "id": "pina_65"
   },
   {
     "title": "SKA-1946 vs Krasnaya Armiya",
@@ -162,10 +118,10 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_75"
   },
   {
-    "id": "pina_3",
+    "id": "pina_2",
     "title": "Olympique de Marsella - Celta",
     "sport": "FUTBOL",
     "competition": "EUROPA LEAGUE",
@@ -223,7 +179,7 @@
     ]
   },
   {
-    "id": "pina_4",
+    "id": "pina_3",
     "title": "Getafe CF - Inter Club D'Escaldes",
     "sport": "FUTBOL",
     "competition": "CONFERENCE LEAGUE",
@@ -261,84 +217,6 @@
         "source": "Comunidad"
       }
     ]
-  },
-  {
-    "title": "Omonia vs Celtic",
-    "sport": "FUTBOL",
-    "competition": "Europa League",
-    "time": "18:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Omonia vs Celtic - Opción Directa 1 [Comunidad]",
-        "streamId": "9732997a3f8e243f8a4b2bb780892909b32f9990",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      }
-    ],
-    "id": "pina_60"
-  },
-  {
-    "title": "Hapoel Beer Sheva vs Juventus",
-    "sport": "FUTBOL",
-    "competition": "Europa League",
-    "time": "18:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Portuguese 8000kbps",
-        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Hapoel Beer Sheva vs Juventus - Opción Directa 1 [Comunidad]",
-        "streamId": "7bd9eb646507e01086eb535511f378a75b8bea63",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Hapoel Beer Sheva vs Juventus - Opción Directa 2 [Comunidad]",
-        "streamId": "7f50e06f715720e944cce35fa90b6b7a8db04b2e",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      }
-    ],
-    "id": "pina_61"
-  },
-  {
-    "title": "Anderlecht vs Hoffenheim",
-    "sport": "FUTBOL",
-    "competition": "Europa League",
-    "time": "18:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Anderlecht vs Hoffenheim - Opción Directa 1 [Comunidad]",
-        "streamId": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      }
-    ],
-    "id": "pina_62"
   },
   {
     "title": "Jagiellonia vs Crystal Palace",
@@ -384,7 +262,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_59"
   },
   {
     "title": "Rennes vs Dinamo Zagreb",
@@ -406,23 +284,85 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_60"
   },
   {
-    "title": "Fenerbahce vs Anadolu Efes",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
+    "title": "Omonia vs Celtic",
+    "sport": "FUTBOL",
+    "competition": "Europa League",
+    "time": "18:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "Omonia vs Celtic - Opción Directa 1 [Comunidad]",
+        "streamId": "9732997a3f8e243f8a4b2bb780892909b32f9990",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      }
+    ],
+    "id": "pina_61"
+  },
+  {
+    "title": "Anderlecht vs Hoffenheim",
+    "sport": "FUTBOL",
+    "competition": "Europa League",
     "time": "18:45",
     "date": "Hoy",
     "channels": [
       {
         "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "Anderlecht vs Hoffenheim - Opción Directa 1 [Comunidad]",
+        "streamId": "6fbab1d8d6bf93c4bc7552714aa3bb54ebf7b661",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_62"
+  },
+  {
+    "title": "Hapoel Beer Sheva vs Juventus",
+    "sport": "FUTBOL",
+    "competition": "Europa League",
+    "time": "18:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "Hapoel Beer Sheva vs Juventus - Opción Directa 1 [Comunidad]",
+        "streamId": "7bd9eb646507e01086eb535511f378a75b8bea63",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Hapoel Beer Sheva vs Juventus - Opción Directa 2 [Comunidad]",
+        "streamId": "7f50e06f715720e944cce35fa90b6b7a8db04b2e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      }
+    ],
+    "id": "pina_63"
   },
   {
     "title": "Wisla Plock vs Fuechse Berlin",
@@ -438,7 +378,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_66"
+  },
+  {
+    "title": "Fenerbahce vs Anadolu Efes",
+    "sport": "BALONCESTO",
+    "competition": "Euroleague",
+    "time": "18:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_67"
   },
   {
     "title": "Freiburg vs Panathinaikos",
@@ -454,7 +410,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_68"
   },
   {
     "title": "Wisla Plock vs Fuechse Berlin",
@@ -470,7 +426,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_69"
   },
   {
     "title": "Fenerbahce vs Anadolu Efes",
@@ -486,7 +442,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_73"
   },
   {
     "title": "Nuernberg vs Ingolstadt",
@@ -518,10 +474,44 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_74"
   },
   {
-    "id": "pina_5",
+    "title": "Shoot Out",
+    "sport": "SNOOKER",
+    "competition": "Snooker",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_70"
+  },
+  {
+    "id": "pina_4",
     "title": "Valencia Basket - Estrella Roja",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
@@ -543,7 +533,7 @@
     ]
   },
   {
-    "id": "pina_6",
+    "id": "pina_5",
     "title": "Real Sociedad - Torreense",
     "sport": "FUTBOL",
     "competition": "EUROPA LEAGUE",
@@ -577,7 +567,7 @@
     ]
   },
   {
-    "id": "pina_7",
+    "id": "pina_6",
     "title": "Landaluce - Blanch",
     "sport": "TENIS",
     "competition": "NEXT GEN ATP FINALS",
@@ -599,7 +589,7 @@
     ]
   },
   {
-    "id": "pina_8",
+    "id": "pina_7",
     "title": "Christopher Díaz vs Alan Chaves",
     "sport": "BOXEO",
     "competition": "PESO LIGERO",
@@ -621,7 +611,7 @@
     ]
   },
   {
-    "id": "pina_9",
+    "id": "pina_8",
     "title": "New England Patriots - Minnesota Vikings",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 14",
@@ -649,7 +639,7 @@
     ]
   },
   {
-    "id": "pina_10",
+    "id": "pina_9",
     "title": "Barcelona (Cuartos de Final)",
     "sport": "PADEL",
     "competition": "PREMIER PADEL",
@@ -683,7 +673,7 @@
     ]
   },
   {
-    "id": "pina_11",
+    "id": "pina_10",
     "title": "Prueba Femenina (Bad Gastein)",
     "sport": "ESQUÍ",
     "competition": "CAMPEONATO DEL MUNDO DE SKI CLASSICS",
@@ -711,7 +701,7 @@
     ]
   },
   {
-    "id": "pina_12",
+    "id": "pina_11",
     "title": "Río de Janeiro",
     "sport": "FUTBOL",
     "competition": "SORTEO MUNDIAL FEMENINO 2027",
@@ -739,7 +729,7 @@
     ]
   },
   {
-    "id": "pina_13",
+    "id": "pina_12",
     "title": "Atlético Valladolid - Ademar León",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -767,7 +757,7 @@
     ]
   },
   {
-    "id": "pina_14",
+    "id": "pina_13",
     "title": "UD Almería - Albacete BP",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -783,7 +773,7 @@
     ]
   },
   {
-    "id": "pina_15",
+    "id": "pina_14",
     "title": "Países Bajos - Francia",
     "sport": "BALONMANO",
     "competition": "CAMPEONATO EUROPEO FEMENINO",
@@ -811,7 +801,7 @@
     ]
   },
   {
-    "id": "pina_16",
+    "id": "pina_15",
     "title": "Partizan - FC Barcelona",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
@@ -845,7 +835,7 @@
     ]
   },
   {
-    "id": "pina_17",
+    "id": "pina_16",
     "title": "Elche - Sevilla",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -957,7 +947,7 @@
     ]
   },
   {
-    "id": "pina_18",
+    "id": "pina_17",
     "title": "Val d'Isere (Eslalon gigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -997,7 +987,7 @@
     ]
   },
   {
-    "id": "pina_40",
+    "id": "pina_39",
     "title": "Val d'Isere (Eslalon)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -1037,7 +1027,7 @@
     ]
   },
   {
-    "id": "pina_19",
+    "id": "pina_18",
     "title": "Barcelona (Semifinales)",
     "sport": "PADEL",
     "competition": "PREMIER PADEL",
@@ -1071,7 +1061,7 @@
     ]
   },
   {
-    "id": "pina_20",
+    "id": "pina_19",
     "title": "Ourense Ontime - FSF Castro Bloques Cando",
     "sport": "FUTBOL",
     "competition": "PRIMERA IBERDROLA",
@@ -1099,7 +1089,7 @@
     ]
   },
   {
-    "id": "pina_41",
+    "id": "pina_40",
     "title": "Real Sociedad - Atlético de Madrid",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1151,7 +1141,7 @@
     ]
   },
   {
-    "id": "pina_42",
+    "id": "pina_41",
     "title": "Básquet Coruña - Baskonia",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -1173,7 +1163,7 @@
     ]
   },
   {
-    "id": "pina_21",
+    "id": "pina_20",
     "title": "Illes Balears Palma Futsal - Barça",
     "sport": "FUTBOL",
     "competition": "LIGA PRIME APERTURA",
@@ -1201,7 +1191,7 @@
     ]
   },
   {
-    "id": "pina_22",
+    "id": "pina_21",
     "title": "Levante - Athletic",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1313,7 +1303,7 @@
     ]
   },
   {
-    "id": "pina_23",
+    "id": "pina_22",
     "title": "CD Leganés - Ceuta FC",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1329,7 +1319,7 @@
     ]
   },
   {
-    "id": "pina_43",
+    "id": "pina_42",
     "title": "Atlético de Madrid - Valencia",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1375,7 +1365,7 @@
     ]
   },
   {
-    "id": "pina_44",
+    "id": "pina_43",
     "title": "SD Eibar - Real Sporting",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1391,7 +1381,7 @@
     ]
   },
   {
-    "id": "pina_24",
+    "id": "pina_23",
     "title": "Montenegro - España",
     "sport": "BALONMANO",
     "competition": "EUROPEO FEMENINO",
@@ -1419,7 +1409,7 @@
     ]
   },
   {
-    "id": "pina_45",
+    "id": "pina_44",
     "title": "Brighton & Hove Albion - Everton",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1447,7 +1437,7 @@
     ]
   },
   {
-    "id": "pina_46",
+    "id": "pina_45",
     "title": "Sunderland - Nottingham Forest",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1469,7 +1459,7 @@
     ]
   },
   {
-    "id": "pina_25",
+    "id": "pina_24",
     "title": "Fulham - Brentford",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1491,7 +1481,7 @@
     ]
   },
   {
-    "id": "pina_26",
+    "id": "pina_25",
     "title": "Ipswich Town - Newcastle United",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1513,7 +1503,7 @@
     ]
   },
   {
-    "id": "pina_27",
+    "id": "pina_26",
     "title": "Turia - CR Sant Cugat",
     "sport": "RUGBY",
     "competition": "LIGA IBERDROLA",
@@ -1535,7 +1525,7 @@
     ]
   },
   {
-    "id": "pina_47",
+    "id": "pina_46",
     "title": "RCD Espanyol - Sevilla FC",
     "sport": "FUTBOL",
     "competition": "LIGA F",
@@ -1557,7 +1547,7 @@
     ]
   },
   {
-    "id": "pina_48",
+    "id": "pina_47",
     "title": "Barcelona (Finales)",
     "sport": "PADEL",
     "competition": "PREMIER PADEL",
@@ -1579,7 +1569,7 @@
     ]
   },
   {
-    "id": "pina_28",
+    "id": "pina_27",
     "title": "Villarreal - Rayo Vallecano",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1607,7 +1597,7 @@
     ]
   },
   {
-    "id": "pina_29",
+    "id": "pina_28",
     "title": "Cádiz CF - CE Sabadell",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1623,7 +1613,7 @@
     ]
   },
   {
-    "id": "pina_49",
+    "id": "pina_48",
     "title": "RC Deportivo - Athletic Club",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1657,7 +1647,7 @@
     ]
   },
   {
-    "id": "pina_50",
+    "id": "pina_49",
     "title": "Granada CF - Girona FC",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1673,7 +1663,7 @@
     ]
   },
   {
-    "id": "pina_51",
+    "id": "pina_50",
     "title": "Bordeaux-Begles - Stromers",
     "sport": "RUGBY",
     "competition": "CHAMPIONS CUP",
@@ -1695,7 +1685,7 @@
     ]
   },
   {
-    "id": "pina_52",
+    "id": "pina_51",
     "title": "España - Italia",
     "sport": "FUTBOL",
     "competition": "MUNDIAL SUB-17",
@@ -1723,7 +1713,7 @@
     ]
   },
   {
-    "id": "pina_30",
+    "id": "pina_29",
     "title": "Málaga - Barcelona",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1835,7 +1825,7 @@
     ]
   },
   {
-    "id": "pina_31",
+    "id": "pina_30",
     "title": "Real Oviedo - Real Sociedad B",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1851,7 +1841,7 @@
     ]
   },
   {
-    "id": "pina_32",
+    "id": "pina_31",
     "title": "Manchester City - Chelsea",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1885,7 +1875,7 @@
     ]
   },
   {
-    "id": "pina_33",
+    "id": "pina_32",
     "title": "Al Nasser - Al Shabab",
     "sport": "FUTBOL",
     "competition": "LIGA SAUDÍ",
@@ -1907,7 +1897,7 @@
     ]
   },
   {
-    "id": "pina_34",
+    "id": "pina_33",
     "title": "Leinster - Sale Sharks",
     "sport": "RUGBY",
     "competition": "CHAMPIONS CUP",
@@ -1929,7 +1919,7 @@
     ]
   },
   {
-    "id": "pina_53",
+    "id": "pina_52",
     "title": "Real Sociedad - Getafe",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1963,7 +1953,7 @@
     ]
   },
   {
-    "id": "pina_54",
+    "id": "pina_53",
     "title": "Córdoba CF - CD Castellón",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -1979,7 +1969,7 @@
     ]
   },
   {
-    "id": "pina_55",
+    "id": "pina_54",
     "title": "San Pablo Burgos - Barcelona",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -2013,7 +2003,7 @@
     ]
   },
   {
-    "id": "pina_56",
+    "id": "pina_55",
     "title": "Kansas City Chiefs - Cincinnati Bengals",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 14",
@@ -2035,7 +2025,7 @@
     ]
   },
   {
-    "id": "pina_57",
+    "id": "pina_56",
     "title": "Tennessee Titans - Detroit Lions",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 14",
@@ -2057,7 +2047,7 @@
     ]
   },
   {
-    "id": "pina_35",
+    "id": "pina_34",
     "title": "La Rioja - Torrelavega",
     "sport": "BALONMANO",
     "competition": "LIGA ASOBAL",
@@ -2097,7 +2087,7 @@
     ]
   },
   {
-    "id": "pina_36",
+    "id": "pina_35",
     "title": "George Liddard vs Michel Soro",
     "sport": "BOXEO",
     "competition": "PESO MEDIO",
@@ -2125,7 +2115,7 @@
     ]
   },
   {
-    "id": "pina_37",
+    "id": "pina_36",
     "title": "Como - Bolonia",
     "sport": "FUTBOL",
     "competition": "SERIE A",
@@ -2159,7 +2149,7 @@
     ]
   },
   {
-    "id": "pina_38",
+    "id": "pina_37",
     "title": "Betis - Racing",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2205,7 +2195,7 @@
     ]
   },
   {
-    "id": "pina_58",
+    "id": "pina_57",
     "title": "Real Madrid - Osasuna",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2251,7 +2241,7 @@
     ]
   },
   {
-    "id": "pina_59",
+    "id": "pina_58",
     "title": "Real Valladolid CF - CD Tenerife",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2267,7 +2257,7 @@
     ]
   },
   {
-    "id": "pina_39",
+    "id": "pina_38",
     "title": "Rosario Central - River Plate",
     "sport": "FUTBOL",
     "competition": "TROFEO DE CAMPEONES",
@@ -2289,7 +2279,7 @@
     ]
   },
   {
-    "id": "77",
+    "id": "76",
     "title": "M+ LaLiga",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2401,7 +2391,7 @@
     ]
   },
   {
-    "id": "78",
+    "id": "77",
     "title": "M+ LaLiga 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2429,7 +2419,7 @@
     ]
   },
   {
-    "id": "79",
+    "id": "78",
     "title": "M+ LaLiga 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2451,7 +2441,7 @@
     ]
   },
   {
-    "id": "80",
+    "id": "79",
     "title": "M+ LaLiga 4",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2473,7 +2463,7 @@
     ]
   },
   {
-    "id": "81",
+    "id": "80",
     "title": "DAZN LaLiga",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2519,7 +2509,7 @@
     ]
   },
   {
-    "id": "82",
+    "id": "81",
     "title": "DAZN liga",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2535,7 +2525,7 @@
     ]
   },
   {
-    "id": "83",
+    "id": "82",
     "title": "LaLiga TV Hypermotion",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2551,7 +2541,7 @@
     ]
   },
   {
-    "id": "84",
+    "id": "83",
     "title": "M+ Vamos",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2573,7 +2563,7 @@
     ]
   },
   {
-    "id": "85",
+    "id": "84",
     "title": "M+ Deportes",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2607,7 +2597,7 @@
     ]
   },
   {
-    "id": "86",
+    "id": "85",
     "title": "M+ Deportes 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2629,7 +2619,7 @@
     ]
   },
   {
-    "id": "87",
+    "id": "86",
     "title": "M+ Deportes 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2651,7 +2641,7 @@
     ]
   },
   {
-    "id": "88",
+    "id": "87",
     "title": "M+ Deportes 4",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2673,7 +2663,7 @@
     ]
   },
   {
-    "id": "89",
+    "id": "88",
     "title": "M+ Deportes 5",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2695,7 +2685,7 @@
     ]
   },
   {
-    "id": "90",
+    "id": "89",
     "title": "M+ Deportes 6",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2717,7 +2707,7 @@
     ]
   },
   {
-    "id": "91",
+    "id": "90",
     "title": "M+ Liga de Campeones",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2751,7 +2741,7 @@
     ]
   },
   {
-    "id": "92",
+    "id": "91",
     "title": "M+ Liga de Campeones 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2779,7 +2769,7 @@
     ]
   },
   {
-    "id": "93",
+    "id": "92",
     "title": "M+ Liga de Campeones 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2807,7 +2797,7 @@
     ]
   },
   {
-    "id": "94",
+    "id": "93",
     "title": "M+ Liga de Campeones 4",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2829,7 +2819,7 @@
     ]
   },
   {
-    "id": "95",
+    "id": "94",
     "title": "M+ Liga de Campeones 5",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2851,7 +2841,7 @@
     ]
   },
   {
-    "id": "96",
+    "id": "95",
     "title": "M+ Liga de Campeones 6",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2873,7 +2863,7 @@
     ]
   },
   {
-    "id": "97",
+    "id": "96",
     "title": "M+ Liga de Campeones 7",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2895,7 +2885,7 @@
     ]
   },
   {
-    "id": "98",
+    "id": "97",
     "title": "M+ Liga de Campeones 8",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2917,7 +2907,7 @@
     ]
   },
   {
-    "id": "99",
+    "id": "98",
     "title": "DAZN 1",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2945,7 +2935,7 @@
     ]
   },
   {
-    "id": "100",
+    "id": "99",
     "title": "DAZN 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2973,7 +2963,7 @@
     ]
   },
   {
-    "id": "101",
+    "id": "100",
     "title": "DAZN 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -2995,7 +2985,7 @@
     ]
   },
   {
-    "id": "102",
+    "id": "101",
     "title": "DAZN 4",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3017,7 +3007,7 @@
     ]
   },
   {
-    "id": "103",
+    "id": "102",
     "title": "DAZN MotoGP",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3039,7 +3029,7 @@
     ]
   },
   {
-    "id": "104",
+    "id": "103",
     "title": "DAZN F1",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3091,7 +3081,7 @@
     ]
   },
   {
-    "id": "105",
+    "id": "104",
     "title": "Eurosport 1",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3131,7 +3121,7 @@
     ]
   },
   {
-    "id": "106",
+    "id": "105",
     "title": "Eurosport 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3171,7 +3161,7 @@
     ]
   },
   {
-    "id": "107",
+    "id": "106",
     "title": "M+ Golf 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3187,7 +3177,7 @@
     ]
   },
   {
-    "id": "108",
+    "id": "107",
     "title": "M+ Golf",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3209,7 +3199,7 @@
     ]
   },
   {
-    "id": "109",
+    "id": "108",
     "title": "Teledeporte",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3237,7 +3227,7 @@
     ]
   },
   {
-    "id": "110",
+    "id": "109",
     "title": "DAZN 1 DE ...229",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3253,7 +3243,7 @@
     ]
   },
   {
-    "id": "111",
+    "id": "110",
     "title": "DAZN 2 DE ...865",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3269,7 +3259,7 @@
     ]
   },
   {
-    "id": "112",
+    "id": "111",
     "title": "Sky Sport F1 ...076",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3285,7 +3275,7 @@
     ]
   },
   {
-    "id": "113",
+    "id": "112",
     "title": "Eurosport 360",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3343,7 +3333,7 @@
     ]
   },
   {
-    "id": "114",
+    "id": "113",
     "title": "Golf Channel 350 ...689",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3359,7 +3349,7 @@
     ]
   },
   {
-    "id": "115",
+    "id": "114",
     "title": "Eleven Sport 3 fce ...f1e",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3375,7 +3365,7 @@
     ]
   },
   {
-    "id": "116",
+    "id": "115",
     "title": "Eleven Sport 4 f1e ...b98",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3391,7 +3381,7 @@
     ]
   },
   {
-    "id": "117",
+    "id": "116",
     "title": "DAZN 1 ...229",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3407,7 +3397,7 @@
     ]
   },
   {
-    "id": "118",
+    "id": "117",
     "title": "DAZN 2 ...865",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3423,7 +3413,7 @@
     ]
   },
   {
-    "id": "119",
+    "id": "118",
     "title": "Golf Channel ...689",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3439,7 +3429,7 @@
     ]
   },
   {
-    "id": "120",
+    "id": "119",
     "title": "DAZN 1 ...51b",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3455,7 +3445,7 @@
     ]
   },
   {
-    "id": "121",
+    "id": "120",
     "title": "DAZN 2 ...fce",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3471,7 +3461,7 @@
     ]
   },
   {
-    "id": "122",
+    "id": "121",
     "title": "DAZN 5 ...08a",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3487,7 +3477,7 @@
     ]
   },
   {
-    "id": "123",
+    "id": "122",
     "title": "Avto24 ...780",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3503,7 +3493,7 @@
     ]
   },
   {
-    "id": "124",
+    "id": "123",
     "title": "LaLiga Tv Bar",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3525,7 +3515,7 @@
     ]
   },
   {
-    "id": "125",
+    "id": "124",
     "title": "M+ LaLiga 5",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3541,7 +3531,7 @@
     ]
   },
   {
-    "id": "126",
+    "id": "125",
     "title": "M+ LaLiga 6",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3557,7 +3547,7 @@
     ]
   },
   {
-    "id": "127",
+    "id": "126",
     "title": "M+ LaLiga 7",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3573,7 +3563,7 @@
     ]
   },
   {
-    "id": "128",
+    "id": "127",
     "title": "DAZN LaLiga 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3607,7 +3597,7 @@
     ]
   },
   {
-    "id": "129",
+    "id": "128",
     "title": "LaLiga SmartBank",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3629,7 +3619,7 @@
     ]
   },
   {
-    "id": "130",
+    "id": "129",
     "title": "LaLiga SmartBank 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3651,7 +3641,7 @@
     ]
   },
   {
-    "id": "131",
+    "id": "130",
     "title": "LaLiga SmartBank 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3667,7 +3657,7 @@
     ]
   },
   {
-    "id": "132",
+    "id": "131",
     "title": "#Vamos 720",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3683,7 +3673,7 @@
     ]
   },
   {
-    "id": "133",
+    "id": "132",
     "title": "#Vamos 1080",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3705,7 +3695,7 @@
     ]
   },
   {
-    "id": "134",
+    "id": "133",
     "title": "M+ Deportes 7",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3721,7 +3711,7 @@
     ]
   },
   {
-    "id": "135",
+    "id": "134",
     "title": "M+ Deportes 8",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3737,7 +3727,7 @@
     ]
   },
   {
-    "id": "136",
+    "id": "135",
     "title": "GOL TV",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3753,7 +3743,7 @@
     ]
   },
   {
-    "id": "137",
+    "id": "136",
     "title": "Gol Mundial",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3769,7 +3759,7 @@
     ]
   },
   {
-    "id": "138",
+    "id": "137",
     "title": "M+ Liga de Campeones 9",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3785,7 +3775,7 @@
     ]
   },
   {
-    "id": "139",
+    "id": "138",
     "title": "M+ Liga de Campeones 10",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3801,7 +3791,7 @@
     ]
   },
   {
-    "id": "140",
+    "id": "139",
     "title": "M+ Liga de Campeones 11",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3817,7 +3807,7 @@
     ]
   },
   {
-    "id": "141",
+    "id": "140",
     "title": "M+ Liga de Campeones 12",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3833,7 +3823,7 @@
     ]
   },
   {
-    "id": "142",
+    "id": "141",
     "title": "Barça TV",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3849,7 +3839,7 @@
     ]
   },
   {
-    "id": "143",
+    "id": "142",
     "title": "ArenaVision 1",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3865,7 +3855,7 @@
     ]
   },
   {
-    "id": "144",
+    "id": "143",
     "title": "ArenaVision 2",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3881,7 +3871,7 @@
     ]
   },
   {
-    "id": "145",
+    "id": "144",
     "title": "ArenaVision 3",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3897,7 +3887,7 @@
     ]
   },
   {
-    "id": "146",
+    "id": "145",
     "title": "ArenaVision 4",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3913,7 +3903,7 @@
     ]
   },
   {
-    "id": "147",
+    "id": "146",
     "title": "ArenaVision 5",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3929,7 +3919,7 @@
     ]
   },
   {
-    "id": "148",
+    "id": "147",
     "title": "ArenaVision 6",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3945,7 +3935,7 @@
     ]
   },
   {
-    "id": "149",
+    "id": "148",
     "title": "ArenaVision 7",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3961,7 +3951,7 @@
     ]
   },
   {
-    "id": "150",
+    "id": "149",
     "title": "ArenaVision 8",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3977,7 +3967,7 @@
     ]
   },
   {
-    "id": "151",
+    "id": "150",
     "title": "ArenaVision 9",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -3993,7 +3983,7 @@
     ]
   },
   {
-    "id": "152",
+    "id": "151",
     "title": "ArenaVision 10",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4009,7 +3999,7 @@
     ]
   },
   {
-    "id": "153",
+    "id": "152",
     "title": "ArenaVision 11",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4025,7 +4015,7 @@
     ]
   },
   {
-    "id": "154",
+    "id": "153",
     "title": "ArenaVision 12",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4041,7 +4031,7 @@
     ]
   },
   {
-    "id": "155",
+    "id": "154",
     "title": "ArenaVision 13",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4057,7 +4047,7 @@
     ]
   },
   {
-    "id": "156",
+    "id": "155",
     "title": "ArenaVision 14",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4073,7 +4063,7 @@
     ]
   },
   {
-    "id": "157",
+    "id": "156",
     "title": "ArenaVision 15",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4089,7 +4079,7 @@
     ]
   },
   {
-    "id": "158",
+    "id": "157",
     "title": "ArenaVision 16",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4105,7 +4095,7 @@
     ]
   },
   {
-    "id": "159",
+    "id": "158",
     "title": "ArenaVision 17",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4121,7 +4111,7 @@
     ]
   },
   {
-    "id": "160",
+    "id": "159",
     "title": "ArenaVision 18",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4137,7 +4127,7 @@
     ]
   },
   {
-    "id": "161",
+    "id": "160",
     "title": "ArenaVision 19",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4153,7 +4143,7 @@
     ]
   },
   {
-    "id": "162",
+    "id": "161",
     "title": "ArenaVision 20",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4169,7 +4159,7 @@
     ]
   },
   {
-    "id": "163",
+    "id": "162",
     "title": "ArenaVision 21",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4185,7 +4175,7 @@
     ]
   },
   {
-    "id": "164",
+    "id": "163",
     "title": "ArenaVision 22",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4201,7 +4191,7 @@
     ]
   },
   {
-    "id": "165",
+    "id": "164",
     "title": "ArenaVision 23",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4217,7 +4207,7 @@
     ]
   },
   {
-    "id": "166",
+    "id": "165",
     "title": "ArenaVision 24",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4233,7 +4223,7 @@
     ]
   },
   {
-    "id": "167",
+    "id": "166",
     "title": "ArenaVision 25",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4249,7 +4239,7 @@
     ]
   },
   {
-    "id": "168",
+    "id": "167",
     "title": "ArenaVision 26",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4265,7 +4255,7 @@
     ]
   },
   {
-    "id": "169",
+    "id": "168",
     "title": "ArenaVision 27",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4281,7 +4271,7 @@
     ]
   },
   {
-    "id": "170",
+    "id": "169",
     "title": "ArenaVision 28",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4297,7 +4287,7 @@
     ]
   },
   {
-    "id": "171",
+    "id": "170",
     "title": "ArenaVision 29",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4313,7 +4303,7 @@
     ]
   },
   {
-    "id": "172",
+    "id": "171",
     "title": "ArenaVision 30",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4329,7 +4319,7 @@
     ]
   },
   {
-    "id": "173",
+    "id": "172",
     "title": "ArenaVision 31",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4345,7 +4335,7 @@
     ]
   },
   {
-    "id": "174",
+    "id": "173",
     "title": "ArenaVision 32",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4361,7 +4351,7 @@
     ]
   },
   {
-    "id": "175",
+    "id": "174",
     "title": "ArenaVision 33",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4377,7 +4367,7 @@
     ]
   },
   {
-    "id": "176",
+    "id": "175",
     "title": "ArenaVision 34",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4393,7 +4383,7 @@
     ]
   },
   {
-    "id": "177",
+    "id": "176",
     "title": "ArenaVision 35",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4409,7 +4399,7 @@
     ]
   },
   {
-    "id": "178",
+    "id": "177",
     "title": "ArenaVision 36",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4425,7 +4415,7 @@
     ]
   },
   {
-    "id": "179",
+    "id": "178",
     "title": "ArenaVision 37",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4441,7 +4431,7 @@
     ]
   },
   {
-    "id": "180",
+    "id": "179",
     "title": "ArenaVision 38",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4457,7 +4447,7 @@
     ]
   },
   {
-    "id": "181",
+    "id": "180",
     "title": "ArenaVision 39",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4473,7 +4463,7 @@
     ]
   },
   {
-    "id": "182",
+    "id": "181",
     "title": "ArenaVision 40",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4489,7 +4479,7 @@
     ]
   },
   {
-    "id": "183",
+    "id": "182",
     "title": "ArenaVision 41",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4505,7 +4495,7 @@
     ]
   },
   {
-    "id": "184",
+    "id": "183",
     "title": "ArenaVision 42",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4521,7 +4511,7 @@
     ]
   },
   {
-    "id": "185",
+    "id": "184",
     "title": "ArenaVision 43",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4537,7 +4527,7 @@
     ]
   },
   {
-    "id": "186",
+    "id": "185",
     "title": "ArenaVision 44",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4553,7 +4543,7 @@
     ]
   },
   {
-    "id": "187",
+    "id": "186",
     "title": "ArenaVision 45",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4569,7 +4559,7 @@
     ]
   },
   {
-    "id": "188",
+    "id": "187",
     "title": "ArenaVision 46",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4585,7 +4575,7 @@
     ]
   },
   {
-    "id": "189",
+    "id": "188",
     "title": "ArenaVision 47",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4601,7 +4591,7 @@
     ]
   },
   {
-    "id": "190",
+    "id": "189",
     "title": "ArenaVision 48",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4617,7 +4607,7 @@
     ]
   },
   {
-    "id": "191",
+    "id": "190",
     "title": "ArenaVision 49",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4633,7 +4623,7 @@
     ]
   },
   {
-    "id": "192",
+    "id": "191",
     "title": "ArenaVision 50",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4649,7 +4639,7 @@
     ]
   },
   {
-    "id": "193",
+    "id": "192",
     "title": "ArenaVision 51",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4665,7 +4655,7 @@
     ]
   },
   {
-    "id": "194",
+    "id": "193",
     "title": "ArenaVision 52",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4681,7 +4671,7 @@
     ]
   },
   {
-    "id": "195",
+    "id": "194",
     "title": "ArenaVision 53",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4697,7 +4687,7 @@
     ]
   },
   {
-    "id": "196",
+    "id": "195",
     "title": "ArenaVision 54",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4713,7 +4703,7 @@
     ]
   },
   {
-    "id": "197",
+    "id": "196",
     "title": "ArenaVision 55",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4729,7 +4719,7 @@
     ]
   },
   {
-    "id": "198",
+    "id": "197",
     "title": "ArenaVision 56",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4745,7 +4735,7 @@
     ]
   },
   {
-    "id": "199",
+    "id": "198",
     "title": "ArenaVision 57",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4761,7 +4751,7 @@
     ]
   },
   {
-    "id": "200",
+    "id": "199",
     "title": "ArenaVision 58",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4777,7 +4767,7 @@
     ]
   },
   {
-    "id": "201",
+    "id": "200",
     "title": "ArenaVision 59",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4793,7 +4783,7 @@
     ]
   },
   {
-    "id": "202",
+    "id": "201",
     "title": "ArenaVision 60",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4809,7 +4799,7 @@
     ]
   },
   {
-    "id": "203",
+    "id": "202",
     "title": "ArenaVision 61",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4825,7 +4815,7 @@
     ]
   },
   {
-    "id": "204",
+    "id": "203",
     "title": "ArenaVision 62",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4841,7 +4831,7 @@
     ]
   },
   {
-    "id": "205",
+    "id": "204",
     "title": "ArenaVision 63",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4857,7 +4847,7 @@
     ]
   },
   {
-    "id": "206",
+    "id": "205",
     "title": "ArenaVision 64",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4873,7 +4863,7 @@
     ]
   },
   {
-    "id": "207",
+    "id": "206",
     "title": "ArenaVision 65",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4889,7 +4879,7 @@
     ]
   },
   {
-    "id": "208",
+    "id": "207",
     "title": "ArenaVision 66",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4905,7 +4895,7 @@
     ]
   },
   {
-    "id": "209",
+    "id": "208",
     "title": "ArenaVision 67",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4921,7 +4911,7 @@
     ]
   },
   {
-    "id": "210",
+    "id": "209",
     "title": "ArenaVision 68",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4937,7 +4927,7 @@
     ]
   },
   {
-    "id": "211",
+    "id": "210",
     "title": "ArenaVision 69",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4953,7 +4943,7 @@
     ]
   },
   {
-    "id": "212",
+    "id": "211",
     "title": "ArenaVision 70",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4969,7 +4959,7 @@
     ]
   },
   {
-    "id": "213",
+    "id": "212",
     "title": "ArenaVision 71",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -4985,7 +4975,7 @@
     ]
   },
   {
-    "id": "214",
+    "id": "213",
     "title": "ArenaVision 72",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5001,7 +4991,7 @@
     ]
   },
   {
-    "id": "215",
+    "id": "214",
     "title": "ArenaVision 73",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5017,7 +5007,7 @@
     ]
   },
   {
-    "id": "216",
+    "id": "215",
     "title": "ArenaVision 74",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5033,7 +5023,7 @@
     ]
   },
   {
-    "id": "217",
+    "id": "216",
     "title": "ArenaVision 75",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5049,7 +5039,7 @@
     ]
   },
   {
-    "id": "218",
+    "id": "217",
     "title": "ArenaVision 76",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5065,7 +5055,7 @@
     ]
   },
   {
-    "id": "219",
+    "id": "218",
     "title": "ArenaVision 77",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5081,7 +5071,7 @@
     ]
   },
   {
-    "id": "220",
+    "id": "219",
     "title": "ArenaVision 78",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5097,7 +5087,7 @@
     ]
   },
   {
-    "id": "221",
+    "id": "220",
     "title": "ArenaVision 79",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5113,7 +5103,7 @@
     ]
   },
   {
-    "id": "222",
+    "id": "221",
     "title": "ArenaVision 80",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5129,7 +5119,7 @@
     ]
   },
   {
-    "id": "223",
+    "id": "222",
     "title": "ArenaVision 81",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5145,7 +5135,7 @@
     ]
   },
   {
-    "id": "224",
+    "id": "223",
     "title": "ArenaVision 82",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5161,7 +5151,7 @@
     ]
   },
   {
-    "id": "225",
+    "id": "224",
     "title": "ArenaVision 83",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5177,7 +5167,7 @@
     ]
   },
   {
-    "id": "226",
+    "id": "225",
     "title": "ArenaVision 84",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5193,7 +5183,7 @@
     ]
   },
   {
-    "id": "227",
+    "id": "226",
     "title": "ArenaVision 85",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5209,7 +5199,7 @@
     ]
   },
   {
-    "id": "228",
+    "id": "227",
     "title": "ArenaVision 86",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5225,7 +5215,7 @@
     ]
   },
   {
-    "id": "229",
+    "id": "228",
     "title": "ArenaVision 87",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5241,7 +5231,7 @@
     ]
   },
   {
-    "id": "230",
+    "id": "229",
     "title": "ArenaVision 88",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5257,7 +5247,7 @@
     ]
   },
   {
-    "id": "231",
+    "id": "230",
     "title": "ArenaVision 89",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5273,7 +5263,7 @@
     ]
   },
   {
-    "id": "232",
+    "id": "231",
     "title": "ArenaVision 90",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5289,7 +5279,7 @@
     ]
   },
   {
-    "id": "233",
+    "id": "232",
     "title": "ArenaVision 91",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5305,7 +5295,7 @@
     ]
   },
   {
-    "id": "234",
+    "id": "233",
     "title": "ArenaVision 92",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5321,7 +5311,7 @@
     ]
   },
   {
-    "id": "235",
+    "id": "234",
     "title": "ArenaVision 93",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5337,7 +5327,7 @@
     ]
   },
   {
-    "id": "236",
+    "id": "235",
     "title": "ArenaVision 94",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5353,7 +5343,7 @@
     ]
   },
   {
-    "id": "237",
+    "id": "236",
     "title": "ArenaVision 95",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5369,7 +5359,7 @@
     ]
   },
   {
-    "id": "238",
+    "id": "237",
     "title": "ArenaVision 96",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5385,7 +5375,7 @@
     ]
   },
   {
-    "id": "239",
+    "id": "238",
     "title": "ArenaVision 97",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5401,7 +5391,7 @@
     ]
   },
   {
-    "id": "240",
+    "id": "239",
     "title": "ArenaVision 98",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5417,7 +5407,7 @@
     ]
   },
   {
-    "id": "241",
+    "id": "240",
     "title": "ArenaVision 99",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5433,7 +5423,7 @@
     ]
   },
   {
-    "id": "242",
+    "id": "241",
     "title": "ArenaVision 100",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5449,7 +5439,7 @@
     ]
   },
   {
-    "id": "243",
+    "id": "242",
     "title": "ArenaVision 101",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5465,7 +5455,7 @@
     ]
   },
   {
-    "id": "244",
+    "id": "243",
     "title": "ArenaVision 102",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5481,7 +5471,7 @@
     ]
   },
   {
-    "id": "245",
+    "id": "244",
     "title": "ArenaVision 110",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5497,7 +5487,7 @@
     ]
   },
   {
-    "id": "246",
+    "id": "245",
     "title": "ArenaVision 111",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5513,7 +5503,7 @@
     ]
   },
   {
-    "id": "247",
+    "id": "246",
     "title": "ArenaVision 112",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5529,7 +5519,7 @@
     ]
   },
   {
-    "id": "248",
+    "id": "247",
     "title": "ArenaVision 113",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5545,7 +5535,7 @@
     ]
   },
   {
-    "id": "249",
+    "id": "248",
     "title": "ArenaVision 114",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5561,7 +5551,7 @@
     ]
   },
   {
-    "id": "250",
+    "id": "249",
     "title": "ArenaVision 115",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5577,7 +5567,7 @@
     ]
   },
   {
-    "id": "251",
+    "id": "250",
     "title": "ArenaVision 116",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5593,7 +5583,7 @@
     ]
   },
   {
-    "id": "252",
+    "id": "251",
     "title": "ArenaVision 117",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5609,7 +5599,7 @@
     ]
   },
   {
-    "id": "253",
+    "id": "252",
     "title": "ArenaVision 118",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5625,7 +5615,7 @@
     ]
   },
   {
-    "id": "254",
+    "id": "253",
     "title": "ArenaVision 119",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5641,7 +5631,7 @@
     ]
   },
   {
-    "id": "255",
+    "id": "254",
     "title": "ArenaVision 120",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5657,7 +5647,7 @@
     ]
   },
   {
-    "id": "256",
+    "id": "255",
     "title": "ArenaVision 121",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5673,7 +5663,7 @@
     ]
   },
   {
-    "id": "257",
+    "id": "256",
     "title": "ArenaVision 122",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5689,7 +5679,7 @@
     ]
   },
   {
-    "id": "258",
+    "id": "257",
     "title": "ArenaVision 123",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5705,7 +5695,7 @@
     ]
   },
   {
-    "id": "259",
+    "id": "258",
     "title": "ArenaVision 124",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5721,7 +5711,7 @@
     ]
   },
   {
-    "id": "260",
+    "id": "259",
     "title": "ArenaVision 125",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5737,7 +5727,7 @@
     ]
   },
   {
-    "id": "261",
+    "id": "260",
     "title": "ArenaVision 126",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5753,7 +5743,7 @@
     ]
   },
   {
-    "id": "262",
+    "id": "261",
     "title": "ArenaVision 127",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5769,7 +5759,7 @@
     ]
   },
   {
-    "id": "263",
+    "id": "262",
     "title": "ArenaVision 128",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5785,7 +5775,7 @@
     ]
   },
   {
-    "id": "264",
+    "id": "263",
     "title": "ArenaVision 129",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5801,7 +5791,7 @@
     ]
   },
   {
-    "id": "265",
+    "id": "264",
     "title": "ArenaVision 130",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5817,7 +5807,7 @@
     ]
   },
   {
-    "id": "266",
+    "id": "265",
     "title": "ArenaVision 131",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5833,7 +5823,7 @@
     ]
   },
   {
-    "id": "267",
+    "id": "266",
     "title": "ArenaVision 140",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5849,7 +5839,7 @@
     ]
   },
   {
-    "id": "268",
+    "id": "267",
     "title": "ArenaVision 141",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5865,7 +5855,7 @@
     ]
   },
   {
-    "id": "269",
+    "id": "268",
     "title": "ArenaVision 103",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5881,7 +5871,7 @@
     ]
   },
   {
-    "id": "270",
+    "id": "269",
     "title": "ArenaVision 105",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5897,7 +5887,7 @@
     ]
   },
   {
-    "id": "271",
+    "id": "270",
     "title": "ArenaVision 106",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5913,7 +5903,7 @@
     ]
   },
   {
-    "id": "272",
+    "id": "271",
     "title": "ArenaVision 108",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5929,7 +5919,7 @@
     ]
   },
   {
-    "id": "273",
+    "id": "272",
     "title": "ArenaVision 109",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5945,7 +5935,7 @@
     ]
   },
   {
-    "id": "274",
+    "id": "273",
     "title": "ArenaVision 107",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5961,7 +5951,7 @@
     ]
   },
   {
-    "id": "275",
+    "id": "274",
     "title": "ArenaVision 155",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5977,7 +5967,7 @@
     ]
   },
   {
-    "id": "276",
+    "id": "275",
     "title": "ArenaVision 154",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -5993,7 +5983,7 @@
     ]
   },
   {
-    "id": "277",
+    "id": "276",
     "title": "ArenaVision 153",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6009,7 +5999,7 @@
     ]
   },
   {
-    "id": "278",
+    "id": "277",
     "title": "ArenaVision 152",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6025,7 +6015,7 @@
     ]
   },
   {
-    "id": "279",
+    "id": "278",
     "title": "ArenaVision 151",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6041,7 +6031,7 @@
     ]
   },
   {
-    "id": "280",
+    "id": "279",
     "title": "ArenaVision 150",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6057,7 +6047,7 @@
     ]
   },
   {
-    "id": "281",
+    "id": "280",
     "title": "ArenaVision 160",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6073,7 +6063,7 @@
     ]
   },
   {
-    "id": "282",
+    "id": "281",
     "title": "ArenaVision 161",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6089,7 +6079,7 @@
     ]
   },
   {
-    "id": "283",
+    "id": "282",
     "title": "ArenaVision 162",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6105,7 +6095,7 @@
     ]
   },
   {
-    "id": "284",
+    "id": "283",
     "title": "ArenaVision 163",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6121,7 +6111,7 @@
     ]
   },
   {
-    "id": "285",
+    "id": "284",
     "title": "ArenaVision 156",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6137,7 +6127,7 @@
     ]
   },
   {
-    "id": "286",
+    "id": "285",
     "title": "Real Madrid TV",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
@@ -6153,7 +6143,7 @@
     ]
   },
   {
-    "id": "287",
+    "id": "286",
     "title": "Real Madrid TV EN",
     "sport": "DIRECTO 24/7",
     "competition": "CANALES DEPORTIVOS",
