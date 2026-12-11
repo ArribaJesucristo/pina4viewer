@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "11/12/2026 20:02",
+    "updatedAt": "11/12/2026 20:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -33,22 +33,6 @@
     ]
   },
   {
-    "title": "Magdeburg vs Nuremberg",
-    "sport": "FUTBOL",
-    "competition": "Germany. 2 Bundesliga",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_60"
-  },
-  {
     "title": "Arminia vs Kaiserslautern",
     "sport": "FUTBOL",
     "competition": "Germany. 2 Bundesliga",
@@ -58,6 +42,22 @@
       {
         "name": "[LiveTV] Polish 8000kbps",
         "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_60"
+  },
+  {
+    "title": "Magdeburg vs Nuremberg",
+    "sport": "FUTBOL",
+    "competition": "Germany. 2 Bundesliga",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -303,38 +303,6 @@
     "id": "pina_59"
   },
   {
-    "title": "Twarde Pierniki vs Czarni Slupsk",
-    "sport": "POLAND. PLK",
-    "competition": "Poland. PLK",
-    "time": "20:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_74"
-  },
-  {
-    "title": "Panathinaikos vs Olympiacos",
-    "sport": "EUROLEAGUE",
-    "competition": "Euroleague",
-    "time": "20:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_75"
-  },
-  {
     "title": "World Championships",
     "sport": "PDC",
     "competition": "PDC",
@@ -366,7 +334,39 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
+    "id": "pina_75"
+  },
+  {
+    "title": "Panathinaikos vs Olympiacos",
+    "sport": "EUROLEAGUE",
+    "competition": "Euroleague",
+    "time": "20:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_77"
+  },
+  {
+    "title": "Twarde Pierniki vs Czarni Slupsk",
+    "sport": "POLAND. PLK",
+    "competition": "Poland. PLK",
+    "time": "20:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_78"
   },
   {
     "id": "pina_4",
@@ -466,7 +466,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_76"
   },
   {
     "title": "Virtus Bologna vs Maccabi T-A",
@@ -482,7 +482,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_79"
   },
   {
     "id": "pina_6",
@@ -739,20 +739,20 @@
     "id": "pina_72"
   },
   {
-    "title": "Tenerife vs Manresa",
-    "sport": "BALONCESTO",
-    "competition": "Spain. ACB League",
+    "title": "Glasgow Warriors vs Section Paloise",
+    "sport": "FUTBOL",
+    "competition": "European Champions Cup",
     "time": "21:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_73"
   },
   {
     "title": "Stade Francais vs Northampton Saints",
@@ -774,23 +774,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_74"
   },
   {
-    "title": "Glasgow Warriors vs Section Paloise",
-    "sport": "FUTBOL",
-    "competition": "European Champions Cup",
+    "title": "Tenerife vs Manresa",
+    "sport": "BALONCESTO",
+    "competition": "Spain. ACB League",
     "time": "21:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_80"
   },
   {
     "id": "pina_8",
