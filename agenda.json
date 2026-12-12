@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "12/12/2026 08:51",
+    "updatedAt": "12/12/2026 09:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -21,15 +21,15 @@
     "id": "pina_53"
   },
   {
-    "title": "Central Coast Mariners vs Brisbane Roar",
-    "sport": "FUTBOL",
-    "competition": "Australia. A-League",
-    "time": "07:00",
+    "title": "Grand Prix, Chongqing",
+    "sport": "OTROS",
+    "competition": "Figure Skating",
+    "time": "09:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -59,15 +59,15 @@
     "id": "pina_55"
   },
   {
-    "title": "Grand Prix, Chongqing",
-    "sport": "FIGURE SKATING",
-    "competition": "Figure Skating",
+    "title": "South Africa (W) vs India (W)",
+    "sport": "CRICKET. WOMEN. TEST",
+    "competition": "Women. Test",
     "time": "09:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -94,23 +94,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
-  },
-  {
-    "title": "South Africa (W) vs India (W)",
-    "sport": "WOMEN. TEST",
-    "competition": "Women. Test",
-    "time": "09:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_59"
+    "id": "pina_57"
   },
   {
     "title": "Mauritius Open",
@@ -132,7 +116,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_58"
   },
   {
     "id": "pina_1",
@@ -224,7 +208,35 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_59"
+  },
+  {
+    "title": "World Cup, Titisee-Neustadt",
+    "sport": "SKI JUMPING",
+    "competition": "Ski Jumping",
+    "time": "10:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_60"
   },
   {
     "id": "pina_2",
