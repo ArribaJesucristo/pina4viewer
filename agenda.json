@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "12/12/2026 10:31",
+    "updatedAt": "12/12/2026 10:41",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Grand Prix, Chongqing",
-    "sport": "OTROS",
-    "competition": "Figure Skating",
-    "time": "09:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
   },
   {
     "title": "Stalnye Lisy vs Dinamo Szynnik",
@@ -36,6 +20,22 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_53"
+  },
+  {
+    "title": "Grand Prix, Chongqing",
+    "sport": "OTROS",
+    "competition": "Figure Skating",
+    "time": "09:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
