@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "12/12/2026 08:31",
+    "updatedAt": "12/12/2026 08:41",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Central Coast Mariners vs Brisbane Roar",
-    "sport": "FUTBOL",
-    "competition": "Australia. A-League",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
   },
   {
     "title": "Canberra United (W) vs Wellington Phoenix (W)",
@@ -30,6 +14,22 @@
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "5f966c123759de46dff29c379266b7a403452033",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_53"
+  },
+  {
+    "title": "Central Coast Mariners vs Brisbane Roar",
+    "sport": "FUTBOL",
+    "competition": "Australia. A-League",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
