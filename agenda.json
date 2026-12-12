@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "12/12/2026 11:51",
+    "updatedAt": "12/12/2026 12:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "South Africa (W) vs India (W)",
-    "sport": "CRICKET. WOMEN. TEST",
-    "competition": "Women. Test",
-    "time": "09:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
   },
   {
     "title": "Mauritius Open",
@@ -40,7 +24,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_53"
   },
   {
     "id": "pina_1",
@@ -109,6 +93,18 @@
         "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -126,7 +122,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_55"
   },
   {
     "title": "Grand Prix, Chongqing",
@@ -244,7 +240,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_54"
   },
   {
     "title": "VitEn vs Okhrana-Dinamo",
@@ -260,7 +256,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_57"
   },
   {
     "title": "Bandirma Bordo vs Fenerbahce",
@@ -292,6 +288,28 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_58"
+  },
+  {
+    "title": "Krylia Sovetov vs Sakhalinskie Akuly",
+    "sport": "HOCKEY",
+    "competition": "Russia. MHL",
+    "time": "11:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_59"
   },
   {
@@ -317,21 +335,15 @@
     "id": "pina_60"
   },
   {
-    "title": "Krylia Sovetov vs Sakhalinskie Akuly",
-    "sport": "HOCKEY",
-    "competition": "Russia. MHL",
-    "time": "11:30",
+    "title": "Rzeszow (W) vs Budowlani Lodz (W)",
+    "sport": "OTROS",
+    "competition": "Poland. Women. MP",
+    "time": "12:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -339,61 +351,15 @@
     "id": "pina_61"
   },
   {
-    "title": "Krylia Sovetov vs Sakhalinskie Akuly",
-    "sport": "RUSSIA. MHL",
-    "competition": "Russia. MHL",
-    "time": "11:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_64"
-  },
-  {
-    "title": "World Cup, Le Grand Bornand",
-    "sport": "BIATHLON",
-    "competition": "Biathlon",
+    "title": "Werder Bremen (W) vs Eintracht (W)",
+    "sport": "FUTBOL",
+    "competition": "Germany. Women. Bundesliga",
     "time": "12:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 3",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 4",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 5",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -455,6 +421,40 @@
         "source": "TDTChannels"
       }
     ]
+  },
+  {
+    "title": "World Cup, Val-d'Isere",
+    "sport": "ALPINE SKIING",
+    "competition": "Alpine Skiing",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_64"
   },
   {
     "id": "pina_5",
