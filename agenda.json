@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "13/12/2026 12:31",
+    "updatedAt": "13/12/2026 12:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -166,7 +166,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_37"
   },
   {
     "title": "Turk Telekom vs Trabzonspor",
@@ -437,34 +437,6 @@
     "id": "pina_36"
   },
   {
-    "title": "World Cup, Innsbruck",
-    "sport": "BOBSLEIGH",
-    "competition": "Bobsleigh",
-    "time": "13:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
     "title": "World Cup, Val-d'Isere",
     "sport": "ALPINE SKIING",
     "competition": "Alpine Skiing",
@@ -497,6 +469,34 @@
       }
     ],
     "id": "pina_38"
+  },
+  {
+    "title": "World Cup, Innsbruck",
+    "sport": "BOBSLEIGH",
+    "competition": "Bobsleigh",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_39"
   },
   {
     "id": "pina_5",
