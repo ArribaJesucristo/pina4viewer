@@ -1,8 +1,24 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "13/12/2026 07:21",
+    "updatedAt": "13/12/2026 07:31",
     "timezone": "Madrid,Paris,Bruselas"
+  },
+  {
+    "title": "Central Coast Mariners (W) vs Brisbane Roar (W)",
+    "sport": "FUTBOL",
+    "competition": "Australia. Women. A-League",
+    "time": "07:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_28"
   },
   {
     "title": "Sibirskie Snaypery vs Omskiye Yastreby",
@@ -20,22 +36,6 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_28"
-  },
-  {
-    "title": "Central Coast Mariners (W) vs Brisbane Roar (W)",
-    "sport": "FUTBOL",
-    "competition": "Australia. Women. A-League",
-    "time": "07:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
