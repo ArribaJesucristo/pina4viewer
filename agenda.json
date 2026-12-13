@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "14/12/2026 00:21",
+    "updatedAt": "14/12/2026 00:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -199,6 +199,22 @@
     ]
   },
   {
+    "title": "Seattle Seahawks vs New York Giants",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "USA. NFL",
+    "time": "22:25",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_8"
+  },
+  {
     "title": "San Francisco 49ers vs Los Angeles Rams",
     "sport": "FUTBOL AMERICANO",
     "competition": "USA. NFL",
@@ -214,22 +230,6 @@
       {
         "name": "[LiveTV] French 8000kbps",
         "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_8"
-  },
-  {
-    "title": "Seattle Seahawks vs New York Giants",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "USA. NFL",
-    "time": "22:25",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
