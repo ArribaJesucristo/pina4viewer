@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "13/12/2026 19:22",
+    "updatedAt": "13/12/2026 19:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -109,34 +109,6 @@
     ]
   },
   {
-    "title": "Hoffenheim vs Bayern Munich",
-    "sport": "FUTBOL",
-    "competition": "Germany. Bundesliga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese 8000kbps",
-        "streamId": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_20"
-  },
-  {
     "title": "GKS Katowice vs Wisla Krakow",
     "sport": "FUTBOL",
     "competition": "Poland. Ekstraklasa",
@@ -150,23 +122,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_23"
-  },
-  {
-    "title": "UDG Tenerife (W) vs Eibar (W)",
-    "sport": "FUTBOL",
-    "competition": "Spain. Women. Primera Division",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Spanish 8000kbps",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_24"
+    "id": "pina_22"
   },
   {
     "title": "Parma vs Fiorentina",
@@ -228,7 +184,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_21"
+    "id": "pina_20"
   },
   {
     "title": "Trefl Gdansk vs Kedzierzyn-Kozle",
@@ -244,7 +200,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_25"
+    "id": "pina_23"
   },
   {
     "title": "Consolini Volley (W) vs Vallefoglia (W)",
@@ -260,7 +216,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_26"
+    "id": "pina_24"
   },
   {
     "id": "pina_3",
@@ -362,7 +318,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_28"
+    "id": "pina_25"
   },
   {
     "title": "Stuttgart (W) vs RB Leipzig (W)",
@@ -378,7 +334,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_29"
+    "id": "pina_27"
   },
   {
     "title": "Racing 92 vs Gloucester",
@@ -434,7 +390,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_27"
+    "id": "pina_26"
   },
   {
     "id": "pina_5",
@@ -540,7 +496,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_30"
+    "id": "pina_28"
   },
   {
     "title": "Grant Thornton Invitational",
@@ -586,7 +542,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_29"
   },
   {
     "title": "Augsburg vs Iserlohn Roosters",
@@ -602,7 +558,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
+    "id": "pina_30"
   },
   {
     "title": "Augsburg vs Iserlohn Roosters",
@@ -618,7 +574,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_33"
   },
   {
     "title": "Werder Bremen vs Leverkusen",
@@ -640,7 +596,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_22"
+    "id": "pina_21"
   },
   {
     "id": "pina_8",
@@ -742,7 +698,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_33"
+    "id": "pina_31"
   },
   {
     "title": "World Championships",
@@ -760,6 +716,44 @@
       {
         "name": "[LiveTV] Polish Opción 2",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_34"
+  },
+  {
+    "title": "Netherlands (W) vs Sweden (W)",
+    "sport": "OTROS",
+    "competition": "Women. European Championship",
+    "time": "20:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] French Opción 1",
+        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_32"
+  },
+  {
+    "title": "Norwid Czestochowa vs LKPS Lublin",
+    "sport": "POLAND. PLUSLIGA",
+    "competition": "Poland. PlusLiga",
+    "time": "20:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
