@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "13/12/2026 13:41",
+    "updatedAt": "13/12/2026 13:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -76,7 +76,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_28"
+    "id": "pina_27"
   },
   {
     "title": "Lokomotiv Kuban vs Uralmash",
@@ -148,7 +148,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_30"
   },
   {
     "id": "pina_2",
@@ -222,7 +222,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_27"
+    "id": "pina_28"
   },
   {
     "title": "Zielona Gora vs Arka Gdynia",
@@ -238,15 +238,33 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_30"
+    "id": "pina_31"
   },
   {
-    "title": "World Cup, Val-d'Isere",
+    "title": "World Cup, Innsbruck",
     "sport": "OTROS",
-    "competition": "Alpine Skiing",
+    "competition": "Bobsleigh",
     "time": "13:00",
     "date": "Hoy",
     "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
@@ -272,24 +290,6 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
         "name": "[LiveTV] English Opción 1",
         "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
         "type": "ACESTREAM",
@@ -308,12 +308,6 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
         "name": "[LiveTV] German Opción 1",
         "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
         "type": "ACESTREAM",
@@ -322,6 +316,12 @@
       {
         "name": "[LiveTV] Polish Opción 2",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -559,7 +559,7 @@
     "id": "pina_37"
   },
   {
-    "title": "Eisbaeren Berlin vs Krefeld Pinguine",
+    "title": "Fischtown Pinguins vs Koelner Haie",
     "sport": "GERMANY. DEL",
     "competition": "Germany. DEL",
     "time": "14:00",
@@ -567,13 +567,13 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
         "type": "ACESTREAM",
         "source": "LiveTV"
       },
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
