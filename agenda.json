@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "15/12/2026 22:41",
+    "updatedAt": "15/12/2026 22:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -42,7 +42,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_68"
   },
   {
     "title": "World Championships",
@@ -82,7 +82,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_69"
   },
   {
     "title": "Paris vs Olympiacos",
@@ -110,7 +110,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_70"
   },
   {
     "title": "Real Madrid vs Bayern Munich",
@@ -126,7 +126,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_71"
   },
   {
     "title": "Paris vs Olympiacos",
@@ -171,6 +171,52 @@
       }
     ],
     "id": "pina_80"
+  },
+  {
+    "title": "Real Zaragoza vs Barcelona",
+    "sport": "FUTBOL",
+    "competition": "Spain. Copa del Rey",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "8442b5c7c99e5af57c2c40c1e28153072968988a",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 6",
+        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_72"
   },
   {
     "title": "Bologna vs Palermo",
@@ -228,7 +274,47 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_73"
+  },
+  {
+    "title": "Cartagena vs Sevilla",
+    "sport": "FUTBOL",
+    "competition": "Spain. Copa del Rey",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "Cartagena vs Sevilla - Opción Directa 1 [Comunidad]",
+        "streamId": "cc9b7f5fe416069a2110da0909b0f915043c468b",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Cartagena vs Sevilla - Opción Directa 2 [Comunidad]",
+        "streamId": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Cartagena vs Sevilla - Opción Directa 3 [Comunidad]",
+        "streamId": "7108ad98920a87cc7dc857748e69a5d725890b98",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Cartagena vs Sevilla - Opción Directa 4 [Comunidad]",
+        "streamId": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      }
+    ],
+    "id": "pina_74"
   },
   {
     "title": "Manchester City vs Bradford City",
@@ -272,92 +358,6 @@
         "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      }
-    ],
-    "id": "pina_71"
-  },
-  {
-    "title": "Real Zaragoza vs Barcelona",
-    "sport": "FUTBOL",
-    "competition": "Spain. Copa del Rey",
-    "time": "21:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "8442b5c7c99e5af57c2c40c1e28153072968988a",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "ffbf8c687c788d9a1a7c651e24802ee773ff3f04",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch Opción 6",
-        "streamId": "fcd7621df513f600652b4813d5d8fd1daed60058",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_74"
-  },
-  {
-    "title": "Cartagena vs Sevilla",
-    "sport": "FUTBOL",
-    "competition": "Spain. Copa del Rey",
-    "time": "21:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "54a4a28882d3cae1ca19de5d4b022ebea40351f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Cartagena vs Sevilla - Opción Directa 1 [Comunidad]",
-        "streamId": "cc9b7f5fe416069a2110da0909b0f915043c468b",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Cartagena vs Sevilla - Opción Directa 2 [Comunidad]",
-        "streamId": "31c19ffb3472c289c5bbbbc174449c8ed0d19e38",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Cartagena vs Sevilla - Opción Directa 3 [Comunidad]",
-        "streamId": "7108ad98920a87cc7dc857748e69a5d725890b98",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Cartagena vs Sevilla - Opción Directa 4 [Comunidad]",
-        "streamId": "0b5f802f2de6488b4023d0f05195486e19d81ed7",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
       }
     ],
     "id": "pina_75"
