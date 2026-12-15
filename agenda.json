@@ -1,30 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "15/12/2026 20:41",
+    "updatedAt": "15/12/2026 20:51",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Anadolu Efes vs Partizan",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
-    "time": "18:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_83"
   },
   {
     "id": "pina_1",
@@ -142,23 +120,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
-  },
-  {
-    "title": "Warta Zawiercie vs Foolad Sirjan",
-    "sport": "OTROS",
-    "competition": "Club World Championship",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_85"
+    "id": "pina_76"
   },
   {
     "title": "Koelner Haie vs Frolunda",
@@ -170,6 +132,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_85"
+  },
+  {
+    "title": "Warta Zawiercie vs Foolad Sirjan",
+    "sport": "OTROS",
+    "competition": "Club World Championship",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -240,7 +218,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_77"
   },
   {
     "title": "Rostock vs Le Mans",
@@ -312,7 +290,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_88"
+    "id": "pina_89"
   },
   {
     "title": "Reggiana vs Malaga",
@@ -360,7 +338,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_78"
   },
   {
     "title": "World Championships",
@@ -400,7 +378,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_89"
+    "id": "pina_88"
   },
   {
     "title": "Fenerbahce vs Hapoel T-A",
@@ -514,7 +492,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_101"
+    "id": "pina_99"
+  },
+  {
+    "title": "Real Madrid vs Bayern Munich",
+    "sport": "BALONCESTO",
+    "competition": "Euroleague",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_80"
   },
   {
     "title": "Paris vs Olympiacos",
@@ -542,26 +536,10 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
-  },
-  {
-    "title": "Real Madrid vs Bayern Munich",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_82"
   },
   {
-    "title": "Greece vs Spain",
+    "title": "Greece (W) vs Spain (W)",
     "sport": "OTROS",
     "competition": "Women. World Championship",
     "time": "20:45",
@@ -574,23 +552,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_93"
-  },
-  {
-    "title": "Real Madrid vs Bayern Munich",
-    "sport": "EUROLEAGUE",
-    "competition": "Euroleague",
-    "time": "20:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_99"
+    "id": "pina_91"
   },
   {
     "title": "Paris vs Olympiacos",
@@ -619,6 +581,22 @@
       }
     ],
     "id": "pina_100"
+  },
+  {
+    "title": "Real Madrid vs Bayern Munich",
+    "sport": "EUROLEAGUE",
+    "competition": "Euroleague",
+    "time": "20:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "11c5823d4196a90b509f03df1fe78e13cfbbb175",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_101"
   },
   {
     "id": "pina_5",
@@ -866,7 +844,7 @@
   },
   {
     "title": "Manchester City vs Bradford City",
-    "sport": "ENGLAND. LEAGUE CUP",
+    "sport": "FUTBOL",
     "competition": "England. League Cup",
     "time": "21:00",
     "date": "Hoy",
@@ -896,7 +874,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_91"
+    "id": "pina_83"
   },
   {
     "title": "Bologna vs Palermo",
@@ -937,6 +915,40 @@
       }
     ],
     "id": "pina_92"
+  },
+  {
+    "title": "Manchester City vs Bradford City",
+    "sport": "ENGLAND. LEAGUE CUP",
+    "competition": "England. League Cup",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_93"
   },
   {
     "id": "pina_9",
