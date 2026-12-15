@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "15/12/2026 11:11",
+    "updatedAt": "15/12/2026 11:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -52,7 +52,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_77"
   },
   {
     "title": "Adelaide United vs Brisbane Roar",
@@ -68,23 +68,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
-  },
-  {
-    "title": "Adelaide United vs Brisbane Roar",
-    "sport": "AUSTRALIA. A-LEAGUE",
-    "competition": "Australia. A-League",
-    "time": "09:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_79"
+    "id": "pina_78"
   },
   {
     "title": "Admiral vs Amur",
@@ -118,7 +102,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_79"
   },
   {
     "title": "Admiral vs Amur",
@@ -2218,6 +2202,34 @@
   },
   {
     "id": "pina_71",
+    "title": "Logroño United - Barcelona",
+    "sport": "FUTBOL",
+    "competition": "COPA DE LA REINA",
+    "time": "20:00",
+    "date": "20/12/2026",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_72",
     "title": "Tony Yoka vs Jarrell Miller",
     "sport": "BOXEO",
     "competition": "PESO PESADO",
@@ -2529,7 +2541,7 @@
     ]
   },
   {
-    "id": "pina_72",
+    "id": "pina_73",
     "title": "Deportivo - Real Madrid",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -2575,7 +2587,7 @@
     ]
   },
   {
-    "id": "pina_73",
+    "id": "pina_74",
     "title": "CD Castellón - Granada CF",
     "sport": "FUTBOL",
     "competition": "LALIGA HYPERMOTION",
@@ -2591,7 +2603,7 @@
     ]
   },
   {
-    "id": "pina_74",
+    "id": "pina_75",
     "title": "Bordeaux-Bègles - Section Paloise",
     "sport": "RUGBY",
     "competition": "TOP 14",
@@ -2625,7 +2637,7 @@
     ]
   },
   {
-    "id": "pina_75",
+    "id": "pina_76",
     "title": "Las Vegas Raiders - Denver Broncos",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 15",
