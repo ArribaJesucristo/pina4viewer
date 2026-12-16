@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "16/12/2026 15:41",
+    "updatedAt": "16/12/2026 15:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -36,29 +36,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
-  },
-  {
-    "title": "Olympic Qualifying Tournaments",
-    "sport": "OTROS",
-    "competition": "Olympic Games",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "title": "Scottish Open",
@@ -92,18 +70,24 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
-    "title": "Dynamo Ural vs Yenisey",
+    "title": "Olympic Qualifying Tournaments",
     "sport": "OTROS",
-    "competition": "Russia. Super League",
-    "time": "15:00",
+    "competition": "Olympic Games",
+    "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -137,6 +121,22 @@
       }
     ],
     "id": "pina_74"
+  },
+  {
+    "title": "Dynamo Ural vs Yenisey",
+    "sport": "OTROS",
+    "competition": "Russia. Super League",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_75"
   },
   {
     "title": "Avtomobilist vs Neftekhimik",
@@ -202,7 +202,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_76"
   },
   {
     "title": "Renata vs Foolad Sirjan",
@@ -218,7 +218,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_70"
   },
   {
     "id": "pina_1",
