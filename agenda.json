@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "16/12/2026 16:01",
+    "updatedAt": "16/12/2026 16:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -73,44 +73,6 @@
     "id": "pina_72"
   },
   {
-    "title": "Olympic Qualifying Tournaments",
-    "sport": "OTROS",
-    "competition": "Olympic Games",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_73"
-  },
-  {
-    "title": "Dynamo Ural vs Yenisey",
-    "sport": "OTROS",
-    "competition": "Russia. Super League",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_74"
-  },
-  {
     "title": "Avtomobilist vs Neftekhimik",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -136,7 +98,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_73"
+  },
+  {
+    "title": "Dynamo Ural vs Yenisey",
+    "sport": "OTROS",
+    "competition": "Russia. Super League",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_74"
   },
   {
     "title": "Avtomobilist vs Neftekhimik",
@@ -164,7 +142,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_76"
   },
   {
     "title": "Croatia (W) vs France (W)",
@@ -186,7 +164,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_70"
   },
   {
     "title": "Abu Dhabi Knight Riders vs Gulf Giants",
@@ -202,7 +180,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_75"
   },
   {
     "title": "Renata vs Foolad Sirjan",
@@ -218,7 +196,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "id": "pina_1",
@@ -247,6 +225,28 @@
         "source": "TDTChannels"
       }
     ]
+  },
+  {
+    "title": "Dinamo Mn vs Severstal",
+    "sport": "KHL",
+    "competition": "KHL",
+    "time": "17:10",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_77"
   },
   {
     "id": "pina_2",
@@ -4006,7 +4006,7 @@
     "channels": [
       {
         "name": "ArenaVision 4 (AV4)",
-        "streamId": "2f16a6b197c10774a8b518f3c62dbe562c52d2d8",
+        "streamId": "8022aea582b70f26965f9f4f1dc362d97e7abe53",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4022,7 +4022,7 @@
     "channels": [
       {
         "name": "ArenaVision 5 (AV5)",
-        "streamId": "590a76f5956024c75d3c0b0d8897723677845726",
+        "streamId": "9ec7ccfb7542d805ea385d4a910c405040c095ad",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4102,7 +4102,7 @@
     "channels": [
       {
         "name": "ArenaVision 10 (AV10)",
-        "streamId": "1e5d8d31adec1ec4483d549ed0d082a3bab91499",
+        "streamId": "2e487067be226a8e299c16882fd95fdc49b963b8",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4294,7 +4294,7 @@
     "channels": [
       {
         "name": "ArenaVision 22 (AV22)",
-        "streamId": "469d921f4452a279b76dc4df1d3146dfba900a35",
+        "streamId": "1bd14fe1492e8d1db705c044f10393a926a754ff",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4310,7 +4310,7 @@
     "channels": [
       {
         "name": "ArenaVision 23 (AV23)",
-        "streamId": "4d05f479161dfc47c7fa99156ad35d6f255ce4ab",
+        "streamId": "27ab90018da1de108489b2bf9f8d32910de2d797",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4326,7 +4326,7 @@
     "channels": [
       {
         "name": "ArenaVision 24 (AV24)",
-        "streamId": "03ca98771e5977e4e2336a446755b78bc758fd95",
+        "streamId": "37545fd6ba19ad3886f10ce4dfd80c3cd352cecc",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4358,7 +4358,7 @@
     "channels": [
       {
         "name": "ArenaVision 26 (AV26)",
-        "streamId": "898687650f0735e2cb74669f6fb499cd4b8b25b6",
+        "streamId": "20ab7c1e51902e50549255d12db06ebd87ece587",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4614,7 +4614,7 @@
     "channels": [
       {
         "name": "ArenaVision 42 (AV42)",
-        "streamId": "fc3d482dd17e5652d64bac025b0050dcb15f1dac",
+        "streamId": "d3fb8576889bd7740279d4df2b25ad07a6a40d73",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4646,7 +4646,7 @@
     "channels": [
       {
         "name": "ArenaVision 44 (AV44)",
-        "streamId": "6630f03a4f6dac7ec64fcf70e16fb7710f5f29de",
+        "streamId": "3c227be414f842fa42b2df6b1f604a9afe43bcf5",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4838,7 +4838,7 @@
     "channels": [
       {
         "name": "ArenaVision 56 (AV56)",
-        "streamId": "46466f060e934d2424dfd98097ef5edc8c4d0228",
+        "streamId": "8f2c083e288044e276092520c3bf30c9ed51d006",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4902,7 +4902,7 @@
     "channels": [
       {
         "name": "ArenaVision 60 (AV60)",
-        "streamId": "c4393902069d6995e7f4e4afeb115a0998c28182",
+        "streamId": "09a86f6ae7fd85ebc3b1fb5952959297ffea1c0c",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4918,7 +4918,7 @@
     "channels": [
       {
         "name": "ArenaVision 61 (AV61)",
-        "streamId": "83ecdb4034be5ef94508a2251324b78533dace47",
+        "streamId": "9c3338aa952f86de1be66a2e8f862c250a8283a8",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4934,7 +4934,7 @@
     "channels": [
       {
         "name": "ArenaVision 62 (AV62)",
-        "streamId": "e3daf2d8478bfee25f912be0d28d4a8c10100381",
+        "streamId": "a9c74cf2e0c00730c693e9b528cda85b934cad8c",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -4950,7 +4950,7 @@
     "channels": [
       {
         "name": "ArenaVision 63 (AV63)",
-        "streamId": "bd674c726c4bbf5e8a3c319a8e67d517b7b85cb2",
+        "streamId": "7edc2edb3978e08f7c3f0c838b5aaa0bdb7e4ca2",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -5030,7 +5030,7 @@
     "channels": [
       {
         "name": "ArenaVision 68 (AV68)",
-        "streamId": "01ada161cd6de464fd42c2e8d87444c78c2905ed",
+        "streamId": "d47e42a3e9b00086d92e1da103594e77b7a4d098",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -5094,7 +5094,7 @@
     "channels": [
       {
         "name": "ArenaVision 72 (AV72)",
-        "streamId": "50670fd16f98f4ba1f261e39a3bd33874e9a77db",
+        "streamId": "1792a194cea01aa30130fc7f2273bcd7b3cb028a",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -5254,7 +5254,7 @@
     "channels": [
       {
         "name": "ArenaVision 82 (AV82)",
-        "streamId": "fc421153588ae71badc1a42f5ec9d7f0a86ace95",
+        "streamId": "e548a0a080afc9cfe8cda616bdc33d11d2ec3941",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -5270,7 +5270,7 @@
     "channels": [
       {
         "name": "ArenaVision 83 (AV83)",
-        "streamId": "173578a13c94732e3ab2860cb1d4d31fef357882",
+        "streamId": "2fa11516a9bc385069a1ba4fe508ef5968ad4c0c",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -6022,7 +6022,7 @@
     "channels": [
       {
         "name": "ArenaVision 108 (AV108)",
-        "streamId": "70fbac0b3e001b856a82904e7a4076428f1d098a",
+        "streamId": "de27d8a54ab55c54265ede7cdf99879ce1052f6c",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
@@ -6054,7 +6054,7 @@
     "channels": [
       {
         "name": "ArenaVision 107 (AV107)",
-        "streamId": "4c4f19964c7886db1e74f016582eb421dff3976f",
+        "streamId": "55e195d5016d723150c56be5d159012eeb30de07",
         "type": "ACESTREAM",
         "source": "ArenaVision"
       }
