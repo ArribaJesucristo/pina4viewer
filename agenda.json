@@ -1,12 +1,12 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "16/12/2026 13:41",
+    "updatedAt": "16/12/2026 13:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
     "title": "World Championships",
-    "sport": "PDC",
+    "sport": "DARTS. PDC",
     "competition": "PDC",
     "time": "13:45",
     "date": "Hoy",
@@ -32,28 +32,6 @@
       {
         "name": "[LiveTV] Polish Opción 4",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_69"
-  },
-  {
-    "title": "Olympic Qualifying Tournaments",
-    "sport": "OLYMPIC GAMES",
-    "competition": "Olympic Games",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -88,6 +66,28 @@
       {
         "name": "[LiveTV] German Opción 4",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_69"
+  },
+  {
+    "title": "Olympic Qualifying Tournaments",
+    "sport": "OLYMPIC GAMES",
+    "competition": "Olympic Games",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
