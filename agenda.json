@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "16/12/2026 15:11",
+    "updatedAt": "16/12/2026 15:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -32,28 +32,6 @@
       {
         "name": "[LiveTV] Polish Opción 4",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_69"
-  },
-  {
-    "title": "Olympic Qualifying Tournaments",
-    "sport": "OTROS",
-    "competition": "Olympic Games",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -95,6 +73,28 @@
     "id": "pina_71"
   },
   {
+    "title": "Olympic Qualifying Tournaments",
+    "sport": "OTROS",
+    "competition": "Olympic Games",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_72"
+  },
+  {
     "title": "Avtomobilist vs Neftekhimik",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -120,7 +120,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_73"
   },
   {
     "title": "Dynamo Ural vs Yenisey",
@@ -136,7 +136,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_74"
   },
   {
     "title": "Avtomobilist vs Neftekhimik",
@@ -164,11 +164,11 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_76"
   },
   {
-    "title": "Croatia vs France",
-    "sport": "OTROS",
+    "title": "Croatia (W) vs France (W)",
+    "sport": "BALONMANO",
     "competition": "Women. European Championship",
     "time": "15:30",
     "date": "Hoy",
@@ -186,7 +186,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_69"
   },
   {
     "title": "Abu Dhabi Knight Riders vs Gulf Giants",
@@ -218,7 +218,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_75"
   },
   {
     "id": "pina_1",
