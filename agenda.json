@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "16/12/2026 18:51",
+    "updatedAt": "16/12/2026 19:02",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -33,50 +33,6 @@
     ]
   },
   {
-    "title": "Al-Fayha vs Al Nassr",
-    "sport": "FUTBOL",
-    "competition": "Saudi Arabia. Pro League",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "cba8d369eac629b577750edb90370cd1c5fb03b7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Al-Fayha vs Al Nassr - Opción Directa 1 [Comunidad]",
-        "streamId": "90f7941c6bf7ca4b18084a1dca7bc15b9b179373",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      }
-    ],
-    "id": "pina_72"
-  },
-  {
-    "title": "PSG vs Mamelodi",
-    "sport": "FUTBOL",
-    "competition": "Intercontinental Cup",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] French 8000kbps",
-        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_73"
-  },
-  {
     "title": "Dinamo Mn vs Severstal",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -96,7 +52,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_72"
   },
   {
     "title": "Dinamo Mn vs Severstal",
@@ -140,7 +96,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_73"
   },
   {
     "title": "Rostov-Don (W) vs Astrakhanochka (W)",
@@ -156,7 +112,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_74"
   },
   {
     "title": "Ak Bars vs Salavat Yulaev",
@@ -250,7 +206,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_75"
   },
   {
     "title": "Netherlands (W) vs Germany (W)",
@@ -278,7 +234,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_76"
   },
   {
     "title": "GVVV vs Feyenoord",
@@ -306,7 +262,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_77"
   },
   {
     "id": "pina_3",
@@ -411,6 +367,22 @@
     ]
   },
   {
+    "title": "Pioneers Vorarlberg vs Vienna",
+    "sport": "HOCKEY",
+    "competition": "Austria. Eishockey-Liga",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "0dfa37340ca0300a41f7a78bd3a0f024c3296974",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_78"
+  },
+  {
     "title": "Spain (W) vs Russia (W)",
     "sport": "OTROS",
     "competition": "Women. World Championship",
@@ -430,7 +402,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_84"
+    "id": "pina_79"
   },
   {
     "id": "pina_6",
@@ -490,7 +462,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_84"
   },
   {
     "id": "pina_7",
@@ -519,6 +491,46 @@
         "source": "RCP"
       }
     ]
+  },
+  {
+    "title": "Scottish Open",
+    "sport": "SNOOKER",
+    "competition": "Snooker",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 2",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 3",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 4",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 5",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_83"
   },
   {
     "id": "pina_8",
