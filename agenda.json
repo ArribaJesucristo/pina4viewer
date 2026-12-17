@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 17:46",
+    "updatedAt": "17/12/2026 17:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -103,22 +103,6 @@
     "id": "pina_71"
   },
   {
-    "title": "Korabelka (W) vs Tulitsa (W)",
-    "sport": "OTROS",
-    "competition": "Russia. Women. Super League",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_72"
-  },
-  {
     "title": "Dinamo-Molodechno vs Neman Grodno",
     "sport": "HOCKEY",
     "competition": "Belarus. Extraleague",
@@ -134,6 +118,22 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_72"
+  },
+  {
+    "title": "Korabelka (W) vs Tulitsa (W)",
+    "sport": "OTROS",
+    "competition": "Russia. Women. Super League",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
