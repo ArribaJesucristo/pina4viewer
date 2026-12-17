@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 17:11",
+    "updatedAt": "17/12/2026 17:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -69,28 +69,6 @@
     "id": "pina_70"
   },
   {
-    "title": "Dinamo-Molodechno vs Neman Grodno",
-    "sport": "HOCKEY",
-    "competition": "Belarus. Extraleague",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_71"
-  },
-  {
     "title": "HG Cross",
     "sport": "CICLISMO",
     "competition": "Cyclo-Cross",
@@ -118,6 +96,28 @@
       {
         "name": "[LiveTV] Polish Opción 4",
         "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_71"
+  },
+  {
+    "title": "Dinamo-Molodechno vs Neman Grodno",
+    "sport": "HOCKEY",
+    "competition": "Belarus. Extraleague",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -223,7 +223,7 @@
     ]
   },
   {
-    "title": "Eczacibasi vs Scandicci",
+    "title": "Turan vs Tent Obrenovac",
     "sport": "FUTBOL",
     "competition": "Women. Champions League",
     "time": "18:00",
@@ -239,7 +239,7 @@
     "id": "pina_77"
   },
   {
-    "title": "Turan vs Tent Obrenovac",
+    "title": "Eczacibasi vs Scandicci",
     "sport": "FUTBOL",
     "competition": "Women. Champions League",
     "time": "18:00",
