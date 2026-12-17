@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 14:51",
+    "updatedAt": "17/12/2026 15:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Iskra (W) vs Pribuzhe (Zh)",
-    "sport": "OTROS",
-    "competition": "Belarus. Women. Cup",
-    "time": "12:50",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_59"
   },
   {
     "title": "Sibir vs Amur",
@@ -34,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_59"
   },
   {
     "title": "World Championships",
@@ -138,7 +122,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_61"
   },
   {
     "title": "ACA Young Eagles",
@@ -154,7 +138,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_62"
   },
   {
     "title": "Avangard vs SKA",
@@ -170,7 +154,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_63"
   },
   {
     "title": "Dubai Capitals vs MI Emirates",
@@ -182,6 +166,22 @@
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_64"
+  },
+  {
+    "title": "Ziraat Bankasy vs Foolad Sirjan",
+    "sport": "OTROS",
+    "competition": "Club World Championship",
+    "time": "16:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
