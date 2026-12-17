@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 01:51",
+    "updatedAt": "17/12/2026 02:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -34,7 +34,7 @@
   },
   {
     "title": "Atl Bucaramanga vs Santa Fe",
-    "sport": "COLOMBIA. PRIMERA A",
+    "sport": "FUTBOL",
     "competition": "Colombia. Primera A",
     "time": "01:30",
     "date": "Hoy",
@@ -49,22 +49,6 @@
     "id": "pina_60"
   },
   {
-    "title": "Atl Bucaramanga vs Santa Fe",
-    "sport": "FUTBOL",
-    "competition": "Colombia. Primera A",
-    "time": "01:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_61"
-  },
-  {
     "title": "Australia vs New Zealand",
     "sport": "CRICKET. TEST",
     "competition": "Test",
@@ -74,6 +58,22 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_61"
+  },
+  {
+    "title": "Atl Bucaramanga vs Santa Fe",
+    "sport": "COLOMBIA. PRIMERA A",
+    "competition": "Colombia. Primera A",
+    "time": "01:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
