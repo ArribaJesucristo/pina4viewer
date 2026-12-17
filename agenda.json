@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 17:31",
+    "updatedAt": "17/12/2026 17:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -163,7 +163,7 @@
     "id": "pina_74"
   },
   {
-    "title": "Dynamo Msk vs Metallurg Mg",
+    "title": "Shanghai Dragons vs Spartak M",
     "sport": "HOCKEY",
     "competition": "KHL",
     "time": "17:30",
@@ -171,7 +171,7 @@
     "channels": [
       {
         "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -179,7 +179,7 @@
     "id": "pina_75"
   },
   {
-    "title": "Shanghai Dragons vs Spartak M",
+    "title": "Dynamo Msk vs Metallurg Mg",
     "sport": "HOCKEY",
     "competition": "KHL",
     "time": "17:30",
@@ -187,28 +187,12 @@
     "channels": [
       {
         "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
     "id": "pina_76"
-  },
-  {
-    "title": "Shanghai Dragons vs Spartak M",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_77"
   },
   {
     "title": "Dynamo Msk vs Metallurg Mg",
@@ -220,6 +204,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_77"
+  },
+  {
+    "title": "Shanghai Dragons vs Spartak M",
+    "sport": "KHL",
+    "competition": "KHL",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
