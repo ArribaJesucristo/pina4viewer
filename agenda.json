@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "17/12/2026 18:31",
+    "updatedAt": "17/12/2026 18:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -43,22 +43,6 @@
     "id": "pina_69"
   },
   {
-    "title": "Korabelka (W) vs Tulitsa (W)",
-    "sport": "OTROS",
-    "competition": "Russia. Women. Super League",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_70"
-  },
-  {
     "title": "Vakifbank (W) vs UNI Opole (W)",
     "sport": "FUTBOL",
     "competition": "Women. Champions League",
@@ -74,6 +58,22 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_70"
+  },
+  {
+    "title": "Korabelka (W) vs Tulitsa (W)",
+    "sport": "OTROS",
+    "competition": "Russia. Women. Super League",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "ef9c77bd94783448b8edb552109f5f15b2bd82d1",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
