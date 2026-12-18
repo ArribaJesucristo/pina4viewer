@@ -1,54 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "18/12/2026 19:51",
+    "updatedAt": "18/12/2026 20:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "World Cup, Cortina d'Ampezzo",
-    "sport": "OTROS",
-    "competition": "Skeleton",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 3",
-        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 4",
-        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 5",
-        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_59"
   },
   {
     "id": "pina_1",
@@ -77,22 +31,6 @@
         "source": "TDTChannels"
       }
     ]
-  },
-  {
-    "title": "Kasimpasa vs Fenerbahce",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Super League",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "b6baa046075d82da300fc1b16de96067a8b9540e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_60"
   },
   {
     "title": "Frosinone vs Lazio",
@@ -142,7 +80,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_59"
   },
   {
     "id": "pina_2",
@@ -204,7 +142,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_60"
   },
   {
     "title": "Olympiacos vs Partizan",
@@ -237,6 +175,46 @@
       }
     ],
     "id": "pina_66"
+  },
+  {
+    "title": "Scottish Open",
+    "sport": "SNOOKER",
+    "competition": "Snooker",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 2",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 3",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 4",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 5",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_61"
   },
   {
     "title": "World Championships",
@@ -348,7 +326,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_62"
   },
   {
     "id": "pina_5",
@@ -439,6 +417,28 @@
       }
     ],
     "id": "pina_64"
+  },
+  {
+    "title": "West Bromwich Albion vs Sheffield Utd",
+    "sport": "OTROS",
+    "competition": "England. Championship",
+    "time": "21:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "8dbe2d515e9131fa311353537736f8c94be9b26d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_63"
   },
   {
     "id": "pina_7",
