@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "18/12/2026 19:11",
+    "updatedAt": "18/12/2026 19:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -73,28 +73,6 @@
     "id": "pina_60"
   },
   {
-    "title": "Ak Bars vs Neftekhimik",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_65"
-  },
-  {
     "id": "pina_1",
     "title": "Hungría - Alemania",
     "sport": "BALONMANO",
@@ -152,7 +130,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_62"
   },
   {
     "title": "Frosinone vs Lazio",
@@ -202,7 +180,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_63"
   },
   {
     "id": "pina_2",
@@ -264,7 +242,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_64"
   },
   {
     "title": "Olympiacos vs Partizan",
@@ -280,7 +258,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_61"
   },
   {
     "title": "Olympiacos vs Partizan",
@@ -297,6 +275,28 @@
       }
     ],
     "id": "pina_66"
+  },
+  {
+    "title": "World Championships",
+    "sport": "PDC",
+    "competition": "PDC",
+    "time": "20:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "d317a003e8047da2c36a2a2bb2289578c9a3b79c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 2",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_65"
   },
   {
     "id": "pina_3",
