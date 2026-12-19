@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "19/12/2026 19:22",
+    "updatedAt": "19/12/2026 19:32",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -125,22 +125,6 @@
     "id": "pina_52"
   },
   {
-    "title": "Dynamo Kazan (W) vs Lokomotiv K (W)",
-    "sport": ".",
-    "competition": ".",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_53"
-  },
-  {
     "title": "MTV Stuttgart (W) vs Schwerin (W)",
     "sport": "FUTBOL",
     "competition": "Germany. Women. Bundesliga",
@@ -160,7 +144,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_53"
   },
   {
     "id": "pina_3",
@@ -294,7 +278,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_54"
   },
   {
     "title": "ETV Hamburg (W) vs Dresden (W)",
@@ -310,7 +294,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_55"
   },
   {
     "title": "Lannion vs Le Mans",
@@ -332,7 +316,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_57"
   },
   {
     "title": "Cosne vs Auxerre",
@@ -348,7 +332,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_59"
+    "id": "pina_58"
   },
   {
     "id": "pina_4",
@@ -553,22 +537,6 @@
     ]
   },
   {
-    "title": "Northampton Saints vs Exeter Chiefs",
-    "sport": "RUGBY",
-    "competition": "England. Premiership",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_49"
-  },
-  {
     "title": "Leinster vs Glasgow Warriors",
     "sport": "RUGBY",
     "competition": "URC",
@@ -578,6 +546,22 @@
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_49"
+  },
+  {
+    "title": "Northampton Saints vs Exeter Chiefs",
+    "sport": "RUGBY",
+    "competition": "England. Premiership",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -638,7 +622,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_63"
   },
   {
     "title": "Leinster vs Glasgow Warriors",
@@ -654,7 +638,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_64"
   },
   {
     "title": "Fortuna Sittard vs Sparta Rotterdam",
@@ -670,7 +654,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_56"
   },
   {
     "id": "pina_8",
@@ -782,7 +766,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_61"
   },
   {
     "title": "Wuerzburg vs Mitteldeutscher",
@@ -798,7 +782,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_62"
   },
   {
     "title": "World Championships",
@@ -826,7 +810,23 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_59"
+  },
+  {
+    "title": "Katowice vs Kedzierzyn-Kozle",
+    "sport": "POLAND. PLUSLIGA",
+    "competition": "Poland. PlusLiga",
+    "time": "20:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_60"
   },
   {
     "id": "pina_11",
