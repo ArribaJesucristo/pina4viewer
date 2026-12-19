@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "19/12/2026 18:42",
+    "updatedAt": "19/12/2026 18:52",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -399,6 +399,52 @@
     ]
   },
   {
+    "title": "World Cup, Cortina d'Ampezzo",
+    "sport": "OTROS",
+    "competition": "Skeleton",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_58"
+  },
+  {
     "title": "Galatasaray vs Alanyaspor",
     "sport": "FUTBOL",
     "competition": "Turkey. Super League",
@@ -427,22 +473,6 @@
     "id": "pina_59"
   },
   {
-    "title": "Zamalek vs Yanga",
-    "sport": "FUTBOL",
-    "competition": "CAF Champions League",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Spanish Opción 1",
-        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_60"
-  },
-  {
     "title": "Fatih Karagumruk vs Bodrumspor",
     "sport": "FUTBOL",
     "competition": "Turkey. 1 Lig",
@@ -452,6 +482,22 @@
       {
         "name": "[LiveTV] Turkish Opción 1",
         "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_60"
+  },
+  {
+    "title": "Zamalek vs Yanga",
+    "sport": "FUTBOL",
+    "competition": "CAF Champions League",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Spanish Opción 1",
+        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -475,34 +521,6 @@
     "id": "pina_62"
   },
   {
-    "title": "World Cup, Davos",
-    "sport": "OTROS",
-    "competition": "Snowboarding",
-    "time": "17:45",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_63"
-  },
-  {
     "title": "MTV Stuttgart (W) vs Schwerin (W)",
     "sport": "FUTBOL",
     "competition": "Germany. Women. Bundesliga",
@@ -522,7 +540,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_64"
+    "id": "pina_63"
   },
   {
     "id": "pina_8",
@@ -656,7 +674,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_65"
+    "id": "pina_64"
   },
   {
     "title": "ETV Hamburg (W) vs Dresden (W)",
@@ -672,7 +690,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_66"
+    "id": "pina_65"
   },
   {
     "title": "Lannion vs Le Mans",
@@ -694,7 +712,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_67"
+    "id": "pina_66"
   },
   {
     "title": "Cosne vs Auxerre",
@@ -710,7 +728,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_67"
   },
   {
     "id": "pina_9",
@@ -915,15 +933,15 @@
     ]
   },
   {
-    "title": "Northampton Saints vs Exeter Chiefs",
+    "title": "Leinster vs Glasgow Warriors",
     "sport": "RUGBY",
-    "competition": "England. Premiership",
+    "competition": "URC",
     "time": "18:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -968,51 +986,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_55"
   },
   {
-    "title": "Perugia vs Foolad Sirjan",
-    "sport": "OTROS",
-    "competition": "Club World Championship",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_57"
-  },
-  {
-    "title": "Leinster vs Glasgow Warriors",
+    "title": "Northampton Saints vs Exeter Chiefs",
     "sport": "RUGBY",
-    "competition": "URC",
+    "competition": "England. Premiership",
     "time": "18:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_56"
   },
   {
     "title": "Northampton Saints vs Exeter Chiefs",
@@ -1060,7 +1050,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_57"
   },
   {
     "id": "pina_13",
@@ -1111,6 +1101,22 @@
         "source": "New Era"
       }
     ]
+  },
+  {
+    "title": "Geneva vs Fribourg",
+    "sport": "OTROS",
+    "competition": "Switzerland. National League",
+    "time": "19:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_68"
   },
   {
     "id": "pina_15",
