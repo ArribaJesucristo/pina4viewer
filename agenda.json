@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "19/12/2026 19:32",
+    "updatedAt": "19/12/2026 19:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -181,21 +181,15 @@
     ]
   },
   {
-    "title": "Lannion vs Le Mans",
+    "title": "Cosne vs Auxerre",
     "sport": "FUTBOL",
     "competition": "France. Cup",
     "time": "18:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Turkish Opción 2",
-        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -249,15 +243,21 @@
     "id": "pina_47"
   },
   {
-    "title": "Cosne vs Auxerre",
+    "title": "Lannion vs Le Mans",
     "sport": "FUTBOL",
     "competition": "France. Cup",
     "time": "18:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] French 8000kbps",
-        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 2",
+        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -553,22 +553,6 @@
     "id": "pina_49"
   },
   {
-    "title": "Northampton Saints vs Exeter Chiefs",
-    "sport": "RUGBY",
-    "competition": "England. Premiership",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_50"
-  },
-  {
     "title": "RB Leipzig vs Dortmund",
     "sport": "FUTBOL",
     "competition": "Germany. Bundesliga",
@@ -602,6 +586,22 @@
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_50"
+  },
+  {
+    "title": "Northampton Saints vs Exeter Chiefs",
+    "sport": "RUGBY",
+    "competition": "England. Premiership",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
