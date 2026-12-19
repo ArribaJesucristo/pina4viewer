@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "19/12/2026 14:32",
+    "updatedAt": "19/12/2026 14:42",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -134,7 +134,7 @@
   },
   {
     "title": "Avangard vs Traktor",
-    "sport": "KHL",
+    "sport": "HOCKEY",
     "competition": "KHL",
     "time": "12:00",
     "date": "Hoy",
@@ -146,7 +146,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_83"
+    "id": "pina_54"
   },
   {
     "title": "Salavat Yulaev vs Admiral",
@@ -162,7 +162,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_55"
   },
   {
     "title": "Salavat Yulaev vs Admiral",
@@ -178,7 +178,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_81"
+    "id": "pina_83"
   },
   {
     "title": "Wolfsburg vs Arminia",
@@ -194,7 +194,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_55"
+    "id": "pina_56"
   },
   {
     "title": "St Pauli vs Hertha Berlin",
@@ -216,7 +216,7 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_56"
+    "id": "pina_57"
   },
   {
     "title": "Karlsruhe vs Dynamo Dresden",
@@ -232,7 +232,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_57"
+    "id": "pina_58"
   },
   {
     "title": "South Africa (W) vs India (W)",
@@ -248,7 +248,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_58"
+    "id": "pina_59"
   },
   {
     "id": "pina_3",
@@ -366,7 +366,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_59"
+    "id": "pina_60"
   },
   {
     "title": "Aston Villa (W) vs London City Lionesses (W)",
@@ -382,7 +382,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_60"
+    "id": "pina_61"
   },
   {
     "title": "Brighton (W) vs Chelsea (W)",
@@ -398,7 +398,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_61"
+    "id": "pina_62"
   },
   {
     "id": "pina_4",
@@ -521,20 +521,20 @@
     ]
   },
   {
-    "title": "Wuerzburg vs Grossaspach",
+    "title": "Basaksehir vs BB Erzurumspor",
     "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
+    "competition": "Turkey. Super League",
     "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_63"
   },
   {
     "title": "Hansa Rostock vs Preussen Muenster",
@@ -546,22 +546,6 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_63"
-  },
-  {
-    "title": "Basaksehir vs BB Erzurumspor",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Super League",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -585,22 +569,6 @@
     "id": "pina_65"
   },
   {
-    "title": "Simulcast",
-    "sport": "FUTBOL",
-    "competition": "Germany. 3 Bundesliga",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_66"
-  },
-  {
     "title": "Regensburg vs Fortuna Cologne",
     "sport": "FUTBOL",
     "competition": "Germany. 3 Bundesliga",
@@ -610,6 +578,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_66"
+  },
+  {
+    "title": "Wuerzburg vs Grossaspach",
+    "sport": "FUTBOL",
+    "competition": "Germany. 3 Bundesliga",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -633,6 +617,22 @@
     "id": "pina_68"
   },
   {
+    "title": "Simulcast",
+    "sport": "FUTBOL",
+    "competition": "Germany. 3 Bundesliga",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "501141c649a2b78c4965cbf3257224181cc55072",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_69"
+  },
+  {
     "title": "Esenler Erokspor vs Bandirmaspor",
     "sport": "FUTBOL",
     "competition": "Turkey. 1 Lig",
@@ -646,7 +646,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_70"
   },
   {
     "title": "Kayserispor vs Boluspor",
@@ -662,7 +662,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "title": "Scottish Open",
@@ -696,7 +696,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
     "title": "Chekhovskie Medvedi vs Zenit",
@@ -712,7 +712,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_73"
   },
   {
     "title": "Den Haag (W) vs PEC Zwolle (W)",
@@ -728,7 +728,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_74"
   },
   {
     "title": "Nuremberg (W) vs Werder Bremen (W)",
@@ -750,7 +750,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_75"
   },
   {
     "title": "Zarechye Odintsovo (W) vs Dinamo M (W)",
@@ -766,7 +766,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_76"
   },
   {
     "title": "German Championship",
@@ -782,7 +782,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_77"
   },
   {
     "title": "Greece (W) vs Australia (W)",
@@ -798,7 +798,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_87"
+    "id": "pina_82"
   },
   {
     "title": "Sassuolo vs Parma",
@@ -848,7 +848,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
+    "id": "pina_81"
   },
   {
     "title": "Torpedo NN vs Lokomotiv",
@@ -880,7 +880,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_85"
+    "id": "pina_86"
   },
   {
     "title": "Dinamo Mn vs CSKA",
@@ -896,7 +896,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_86"
+    "id": "pina_85"
   },
   {
     "title": "Mainz 05 vs Cologne",
@@ -912,41 +912,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_79"
   },
   {
-    "title": "Leverkusen vs Eintracht",
+    "title": "Simulcast",
     "sport": "FUTBOL",
     "competition": "Germany. Bundesliga",
     "time": "15:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "14407b00d454cb7dc0d70aa26e8bbc554f457f00",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese 8000kbps",
-        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] French 8000kbps",
-        "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "Leverkusen vs Eintracht - Opción Directa 1 [Comunidad]",
+        "name": "[LiveTV] English Opción 1",
         "streamId": "897e73c9d578848f596585314ecb9ae067c0e229",
         "type": "ACESTREAM",
-        "source": "Comunidad"
+        "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_80"
   },
   {
     "title": "World Cup, Ramsau",
@@ -974,7 +956,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_82"
+    "id": "pina_87"
   },
   {
     "id": "pina_7",
