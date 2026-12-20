@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "20/12/2026 15:41",
+    "updatedAt": "20/12/2026 15:51",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Hanover 96 vs Kaiserslautern",
-    "sport": "FUTBOL",
-    "competition": "Germany. 2 Bundesliga",
-    "time": "13:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "458a0ddd7d193f6d2750cd14d03a47f47a808e09",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_34"
   },
   {
     "title": "World Cup, Cortina d'Ampezzo",
@@ -183,22 +167,6 @@
     ]
   },
   {
-    "title": "Samsunspor vs Gaziantep",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Super League",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_36"
-  },
-  {
     "title": "Chicago vs Ottawa",
     "sport": "HOCKEY",
     "competition": "NHL",
@@ -212,23 +180,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_36"
   },
   {
-    "title": "Koelner Haie vs Adler Mannheim",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
+    "title": "Samsunspor vs Gaziantep",
+    "sport": "FUTBOL",
+    "competition": "Turkey. Super League",
     "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "name": "[LiveTV] Turkish Opción 1",
+        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
   },
   {
     "title": "Igdir vs Vanspor",
@@ -244,7 +212,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_38"
   },
   {
     "title": "Eisbaeren Berlin vs Ingolstadt",
@@ -256,6 +224,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_39"
+  },
+  {
+    "title": "Koelner Haie vs Adler Mannheim",
+    "sport": "HOCKEY",
+    "competition": "Germany. DEL",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -349,40 +333,6 @@
     "id": "pina_54"
   },
   {
-    "title": "Feyenoord vs Twente",
-    "sport": "FUTBOL",
-    "competition": "Netherlands. Eredivisie",
-    "time": "14:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "3147c586346aee00c005d1caa55204d38678c95f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 3",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch Opción 4",
-        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_43"
-  },
-  {
     "title": "Scottish Open",
     "sport": "SNOOKER",
     "competition": "Snooker",
@@ -414,23 +364,41 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_43"
   },
   {
-    "title": "Valenciennes vs Lille",
+    "title": "Feyenoord vs Twente",
     "sport": "FUTBOL",
-    "competition": "France. Cup",
-    "time": "14:45",
+    "competition": "Netherlands. Eredivisie",
+    "time": "14:30",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] Spanish Opción 1",
-        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "3147c586346aee00c005d1caa55204d38678c95f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 3",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 4",
+        "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_28"
+    "id": "pina_44"
   },
   {
     "title": "Castanet vs Marseille",
@@ -446,7 +414,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_29"
+    "id": "pina_28"
   },
   {
     "title": "Lyon vs Nancy",
@@ -458,6 +426,22 @@
       {
         "name": "[LiveTV] French 8000kbps",
         "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_29"
+  },
+  {
+    "title": "Valenciennes vs Lille",
+    "sport": "FUTBOL",
+    "competition": "France. Cup",
+    "time": "14:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Spanish Opción 1",
+        "streamId": "e8e459656f964f601ad4bcda8b81a43ba41c68f9",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -845,6 +829,22 @@
       }
     ],
     "id": "pina_50"
+  },
+  {
+    "title": "Bristol Bears vs Harlequins",
+    "sport": "RUGBY",
+    "competition": "England. Premiership",
+    "time": "16:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_34"
   },
   {
     "title": "Bristol Bears vs Harlequins",
