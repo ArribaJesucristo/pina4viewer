@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "20/12/2026 12:01",
+    "updatedAt": "20/12/2026 12:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -201,28 +201,6 @@
     "id": "pina_36"
   },
   {
-    "title": "Uralmash vs UNICS",
-    "sport": "BALONCESTO",
-    "competition": "VTB United League",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
     "title": "World Cup, Yanqing",
     "sport": "WINTER SPORT. LUGE",
     "competition": "Luge",
@@ -244,6 +222,28 @@
       {
         "name": "[LiveTV] Polish Opción 3",
         "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_37"
+  },
+  {
+    "title": "Uralmash vs UNICS",
+    "sport": "BALONCESTO",
+    "competition": "VTB United League",
+    "time": "12:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
