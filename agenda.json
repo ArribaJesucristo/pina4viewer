@@ -1,52 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "20/12/2026 11:51",
+    "updatedAt": "20/12/2026 12:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "South Africa vs England",
-    "sport": "CRICKET. ODI",
-    "competition": "ODI",
-    "time": "09:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_31"
-  },
-  {
-    "title": "South Africa vs England",
-    "sport": "ODI",
-    "competition": "ODI",
-    "time": "09:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_42"
   },
   {
     "title": "Perth Scorchers vs Hobart Hurricanes",
@@ -204,7 +160,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_36"
+    "id": "pina_35"
   },
   {
     "id": "pina_2",
@@ -229,30 +185,8 @@
     ]
   },
   {
-    "title": "World Championships",
-    "sport": "POWERBOATING",
-    "competition": "Powerboating",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a1d67cb505881b2b5bc58ce2af367e5e6d26cab5",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
     "title": "Lada Tl vs Neftekhimik",
-    "sport": "KHL",
+    "sport": "HOCKEY",
     "competition": "KHL",
     "time": "12:00",
     "date": "Hoy",
@@ -264,11 +198,33 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_36"
+  },
+  {
+    "title": "Uralmash vs UNICS",
+    "sport": "BALONCESTO",
+    "competition": "VTB United League",
+    "time": "12:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_37"
   },
   {
     "title": "World Cup, Yanqing",
-    "sport": "LUGE",
+    "sport": "WINTER SPORT. LUGE",
     "competition": "Luge",
     "time": "12:00",
     "date": "Hoy",
@@ -292,7 +248,39 @@
         "source": "LiveTV"
       }
     ],
+    "id": "pina_38"
+  },
+  {
+    "title": "Lada Tl vs Neftekhimik",
+    "sport": "KHL",
+    "competition": "KHL",
+    "time": "12:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
     "id": "pina_40"
+  },
+  {
+    "title": "NEC vs Den Haag",
+    "sport": "FUTBOL",
+    "competition": "Netherlands. Eredivisie",
+    "time": "12:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Dutch 8000kbps",
+        "streamId": "3e0ba6867173f345d482d80c771f1a5dc3b37e63",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_31"
   },
   {
     "title": "World Cup, St. Moritz",
@@ -326,7 +314,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_42"
   },
   {
     "id": "pina_3",
@@ -412,7 +400,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_35"
+    "id": "pina_39"
   },
   {
     "title": "Metallurg Mg vs Avtomobilist",
@@ -428,7 +416,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_41"
   },
   {
     "id": "pina_4",
