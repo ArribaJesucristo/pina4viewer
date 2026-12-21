@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "21/12/2026 01:11",
+    "updatedAt": "21/12/2026 01:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -18,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_6"
+    "id": "pina_7"
   },
   {
     "title": "Australia vs New Zealand",
@@ -61,6 +61,18 @@
         "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
@@ -78,7 +90,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_7"
+    "id": "pina_8"
   },
   {
     "id": "pina_2",
@@ -187,22 +199,6 @@
     ]
   },
   {
-    "title": "New Zealand (W) vs Bangladesh (W)",
-    "sport": "CRICKET. WOMEN. ODI",
-    "competition": "Women. ODI",
-    "time": "23:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "5f966c123759de46dff29c379266b7a403452033",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_8"
-  },
-  {
     "title": "Detroit vs Tampa Bay",
     "sport": "HOCKEY",
     "competition": "NHL",
@@ -212,6 +208,22 @@
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_6"
+  },
+  {
+    "title": "New Zealand (W) vs Bangladesh (W)",
+    "sport": "CRICKET. WOMEN. ODI",
+    "competition": "Women. ODI",
+    "time": "23:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
