@@ -1,52 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "21/12/2026 16:51",
+    "updatedAt": "21/12/2026 17:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "World Championships",
-    "sport": "DARTS. PDC",
-    "competition": "PDC",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 3",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_15"
-  },
-  {
-    "title": "Mardin 1969 vs Pendikspor",
-    "sport": "FUTBOL",
-    "competition": "Turkey. 1 Lig",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Turkish Opción 1",
-        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_16"
   },
   {
     "title": "Snezhnye Barsy vs Reaktor",
@@ -62,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_17"
+    "id": "pina_16"
   },
   {
     "id": "pina_1",
@@ -100,7 +56,7 @@
   },
   {
     "title": "Ocelari Trinec vs Plzen",
-    "sport": "OTROS",
+    "sport": "HOCKEY",
     "competition": "Czech Republic. Extraliga",
     "time": "17:00",
     "date": "Hoy",
@@ -112,7 +68,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_18"
+    "id": "pina_17"
   },
   {
     "title": "Dinamo Mn vs Salavat Yulaev",
@@ -213,6 +169,28 @@
       }
     ],
     "id": "pina_22"
+  },
+  {
+    "title": "Trabzonspor vs Kocaelispor",
+    "sport": "TURKEY. SUPER LEAGUE",
+    "competition": "Turkey. Super League",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 2",
+        "streamId": "118416583faa3fb4f03800173429b6b844b43a52",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_18"
   },
   {
     "id": "pina_2",
@@ -606,6 +584,46 @@
   },
   {
     "id": "pina_14",
+    "title": "Bidasoa - Atlético Valladolid",
+    "sport": "BALONMANO",
+    "competition": "LIGA ASOBAL",
+    "time": "19:00",
+    "date": "23/12/2026",
+    "channels": [
+      {
+        "name": "Eurosport 2 - Opción 1 [New Era]",
+        "streamId": "32fcf8e1513049ef9f90d08ba9040fe34b01d9fd",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Eurosport 2 - Opción 2 [Comunidad]",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 3 [Comunidad]",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 4 [Comunidad]",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 2 - Opción 5 [RCP]",
+        "streamId": "d6622ca93e54e493a6910248f8fe1f03aa85bf01",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_15",
     "title": "Estrella Roja - Baskonia",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
