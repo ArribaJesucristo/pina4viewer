@@ -1,36 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "21/12/2026 22:01",
+    "updatedAt": "21/12/2026 22:11",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Toronto vs Washington",
-    "sport": "HOCKEY",
-    "competition": "NHL",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Dutch 8000kbps",
-        "streamId": "3e0ba6867173f345d482d80c771f1a5dc3b37e63",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] French Opción 3",
-        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_38"
   },
   {
     "title": "World Championships",
@@ -54,6 +26,34 @@
       {
         "name": "[LiveTV] German Opción 3",
         "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_38"
+  },
+  {
+    "title": "Toronto vs Washington",
+    "sport": "HOCKEY",
+    "competition": "NHL",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch 8000kbps",
+        "streamId": "3e0ba6867173f345d482d80c771f1a5dc3b37e63",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French Opción 3",
+        "streamId": "731bd3336ec0986ff9100efe40dbaf1473a22cf8",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
