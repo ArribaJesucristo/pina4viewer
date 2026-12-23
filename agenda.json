@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 15:21",
+    "updatedAt": "23/12/2026 15:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -79,22 +79,6 @@
     "id": "pina_29"
   },
   {
-    "title": "Sultanbeyli vs Ziraat Bankasy",
-    "sport": "OTROS",
-    "competition": "Turkey. Efeler Ligi",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_30"
-  },
-  {
     "title": "World Championships",
     "sport": "DARTS. PDC",
     "competition": "PDC",
@@ -126,23 +110,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_30"
   },
   {
-    "title": "Metallurg Mg vs Traktor",
-    "sport": "HOCKEY",
-    "competition": "KHL",
-    "time": "15:00",
+    "title": "Sultanbeyli vs Ziraat Bankasy",
+    "sport": "OTROS",
+    "competition": "Turkey. Efeler Ligi",
+    "time": "14:00",
     "date": "Hoy",
     "channels": [
       {
         "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
+    "id": "pina_31"
   },
   {
     "title": "Barys vs Ak Bars",
@@ -154,6 +138,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_32"
+  },
+  {
+    "title": "Metallurg Mg vs Traktor",
+    "sport": "HOCKEY",
+    "competition": "KHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
