@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 17:31",
+    "updatedAt": "23/12/2026 17:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -118,7 +118,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_34"
+    "id": "pina_32"
   },
   {
     "title": "Dinamo Mn vs Sochi",
@@ -146,7 +146,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_38"
   },
   {
     "title": "World Cup, Madonna di Campiglio",
@@ -186,7 +186,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_32"
+    "id": "pina_33"
+  },
+  {
+    "title": "Czarni Slupsk vs Start Lublin",
+    "sport": "BALONCESTO",
+    "competition": "Poland. PLK",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_34"
   },
   {
     "title": "Neftekhimik vs Salavat Yulaev",
@@ -204,22 +220,6 @@
       {
         "name": "[LiveTV] Russian Opción 2",
         "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_33"
-  },
-  {
-    "title": "Czarni Slupsk vs Start Lublin",
-    "sport": "BALONCESTO",
-    "competition": "Poland. PLK",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish Opción 1",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -246,7 +246,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
   },
   {
     "id": "pina_1",
