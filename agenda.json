@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 13:21",
+    "updatedAt": "23/12/2026 13:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -22,7 +22,7 @@
   },
   {
     "title": "Sibir vs Admiral",
-    "sport": "KHL",
+    "sport": "HOCKEY",
     "competition": "KHL",
     "time": "13:30",
     "date": "Hoy",
@@ -92,22 +92,6 @@
         "source": "Comunidad"
       }
     ],
-    "id": "pina_31"
-  },
-  {
-    "title": "Sultanbeyli vs Ziraat Bankasy",
-    "sport": "TURKEY. EFELER LIGI",
-    "competition": "Turkey. Efeler Ligi",
-    "time": "14:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
     "id": "pina_30"
   },
   {
@@ -138,6 +122,22 @@
       {
         "name": "[LiveTV] Polish Opción 4",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_31"
+  },
+  {
+    "title": "Sultanbeyli vs Ziraat Bankasy",
+    "sport": "TURKEY. EFELER LIGI",
+    "competition": "Turkey. Efeler Ligi",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
