@@ -1,40 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 12:51",
+    "updatedAt": "23/12/2026 13:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Bandirmaspor vs Genclerbirligi",
-    "sport": "FUTBOL",
-    "competition": "Turkey. Cup",
-    "time": "11:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_28"
-  },
-  {
-    "title": "Bandirmaspor vs Genclerbirligi",
-    "sport": "TURKEY. CUP",
-    "competition": "Turkey. Cup",
-    "time": "11:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_30"
   },
   {
     "title": "Sivasspor vs Samsunspor",
@@ -50,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_29"
+    "id": "pina_28"
   },
   {
     "title": "Sibir vs Admiral",
@@ -78,7 +46,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_31"
+    "id": "pina_29"
   },
   {
     "title": "X2O Badkamers Trophy",
@@ -122,6 +90,56 @@
         "streamId": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      }
+    ],
+    "id": "pina_31"
+  },
+  {
+    "title": "Sultanbeyli vs Ziraat Bankasy",
+    "sport": "TURKEY. EFELER LIGI",
+    "competition": "Turkey. Efeler Ligi",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_30"
+  },
+  {
+    "title": "World Championships",
+    "sport": "PDC",
+    "competition": "PDC",
+    "time": "14:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 2",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 3",
+        "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 4",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ],
     "id": "pina_32"
