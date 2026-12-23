@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 20:51",
+    "updatedAt": "23/12/2026 21:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -80,7 +80,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_29"
+    "id": "pina_28"
   },
   {
     "title": "Zalgiris vs Valencia",
@@ -121,22 +121,6 @@
     "id": "pina_32"
   },
   {
-    "title": "RB Munich vs Schwenninger",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_33"
-  },
-  {
     "title": "Krefeld Pinguine vs Grizzlys Wolfsburg",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
@@ -152,6 +136,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "14317c55fadc80ef2b7fb42b3d53e8ccb3b52cd8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_33"
+  },
+  {
+    "title": "RB Munich vs Schwenninger",
+    "sport": "HOCKEY",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -293,22 +293,6 @@
     "id": "pina_45"
   },
   {
-    "title": "Adler Mannheim vs Straubing Tigers",
-    "sport": "GERMANY. DEL",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_46"
-  },
-  {
     "title": "Iserlohn Roosters vs Eisbaeren Berlin",
     "sport": "GERMANY. DEL",
     "competition": "Germany. DEL",
@@ -318,6 +302,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "d0ca51f6145514ee605c2ef5d5a137e2a08c95b8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_46"
+  },
+  {
+    "title": "Adler Mannheim vs Straubing Tigers",
+    "sport": "GERMANY. DEL",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -394,7 +394,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_28"
+    "id": "pina_29"
   },
   {
     "title": "Rasta Vechta vs Spartak Subotica",
