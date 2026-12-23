@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 20:31",
+    "updatedAt": "23/12/2026 20:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -191,22 +191,6 @@
     "id": "pina_36"
   },
   {
-    "title": "Koelner Haie vs Augsburg",
-    "sport": "HOCKEY",
-    "competition": "Germany. DEL",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_37"
-  },
-  {
     "title": "Krefeld Pinguine vs Grizzlys Wolfsburg",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
@@ -226,10 +210,10 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_38"
+    "id": "pina_37"
   },
   {
-    "title": "Adler Mannheim vs Straubing Tigers",
+    "title": "Koelner Haie vs Augsburg",
     "sport": "HOCKEY",
     "competition": "Germany. DEL",
     "time": "19:30",
@@ -237,12 +221,12 @@
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
+        "streamId": "ac839cda9709255c21a98af455731f037e77a9e4",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_39"
+    "id": "pina_38"
   },
   {
     "title": "Iserlohn Roosters vs Eisbaeren Berlin",
@@ -258,23 +242,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_40"
+    "id": "pina_39"
   },
   {
-    "title": "RB Munich vs Schwenninger",
-    "sport": "GERMANY. DEL",
+    "title": "Adler Mannheim vs Straubing Tigers",
+    "sport": "HOCKEY",
     "competition": "Germany. DEL",
     "time": "19:30",
     "date": "Hoy",
     "channels": [
       {
         "name": "[LiveTV] German Opción 1",
-        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
+        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_40"
   },
   {
     "title": "Nuernberg vs Loeven Frankfurt",
@@ -286,6 +270,22 @@
       {
         "name": "[LiveTV] German Opción 1",
         "streamId": "1fb794b1503c5955b75ea0106ee6360b80d78849",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_43"
+  },
+  {
+    "title": "RB Munich vs Schwenninger",
+    "sport": "GERMANY. DEL",
+    "competition": "Germany. DEL",
+    "time": "19:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "ab0d54995bdcea2d8f9f588ef631ebbfb3f5a9ab",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
