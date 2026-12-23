@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "23/12/2026 23:51",
+    "updatedAt": "24/12/2026 00:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -19,6 +19,112 @@
       }
     ],
     "id": "pina_24"
+  },
+  {
+    "id": "pina_1",
+    "title": "Houston Texans - Philadelphia Eagles",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "02:15",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_2",
+    "title": "New York Knicks - San Antonio Spurs",
+    "sport": "BALONCESTO",
+    "competition": "LIGA REGULAR",
+    "time": "18:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Movistar Plus+ - Opción 1 [New Era]",
+        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 2 [RCP]",
+        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 3 [RCP]",
+        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Movistar Plus+ - Opción 4 [RCP]",
+        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_3",
+    "title": "Boston Celtics - Miami Heat",
+    "sport": "BALONCESTO",
+    "competition": "LIGA REGULAR",
+    "time": "20:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_4",
+    "title": "Los Angeles Lakers - Philadelphia 76ers",
+    "sport": "BALONCESTO",
+    "competition": "LIGA REGULAR",
+    "time": "23:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
   },
   {
     "id": "pina_5",
@@ -39,34 +145,6 @@
         "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
         "type": "ACESTREAM",
         "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_1",
-    "title": "Houston Texans - Philadelphia Eagles",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "02:15",
-    "date": "25/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
       }
     ]
   },
@@ -327,40 +405,6 @@
     ]
   },
   {
-    "id": "pina_2",
-    "title": "New York Knicks - San Antonio Spurs",
-    "sport": "BALONCESTO",
-    "competition": "LIGA REGULAR",
-    "time": "18:00",
-    "date": "25/12/2026",
-    "channels": [
-      {
-        "name": "Movistar Plus+ - Opción 1 [New Era]",
-        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 2 [RCP]",
-        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 3 [RCP]",
-        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 4 [RCP]",
-        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
     "id": "pina_18",
     "title": "Barça - Inter JP Financial",
     "sport": "FUTBOL",
@@ -517,28 +561,6 @@
     ]
   },
   {
-    "id": "pina_3",
-    "title": "Boston Celtics - Miami Heat",
-    "sport": "BALONCESTO",
-    "competition": "LIGA REGULAR",
-    "time": "20:30",
-    "date": "25/12/2026",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
     "id": "pina_14",
     "title": "Newcastle - Manchester City",
     "sport": "FUTBOL",
@@ -603,28 +625,6 @@
         "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
         "type": "ACESTREAM",
         "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_4",
-    "title": "Los Angeles Lakers - Philadelphia 76ers",
-    "sport": "BALONCESTO",
-    "competition": "LIGA REGULAR",
-    "time": "23:00",
-    "date": "25/12/2026",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
       }
     ]
   },
