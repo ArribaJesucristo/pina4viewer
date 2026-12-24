@@ -1,11 +1,11 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "24/12/2026 16:31",
+    "updatedAt": "24/12/2026 16:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
-    "title": "Krasnaya Armiya vs Krylia Sovetov",
+    "title": "Snezhnye Barsy vs Irbis",
     "sport": "HOCKEY",
     "competition": "Russia. MHL",
     "time": "15:00",
@@ -13,7 +13,7 @@
     "channels": [
       {
         "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -21,7 +21,7 @@
     "id": "pina_24"
   },
   {
-    "title": "Snezhnye Barsy vs Irbis",
+    "title": "Krasnaya Armiya vs Krylia Sovetov",
     "sport": "HOCKEY",
     "competition": "Russia. MHL",
     "time": "15:00",
@@ -29,28 +29,12 @@
     "channels": [
       {
         "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
     ],
     "id": "pina_25"
-  },
-  {
-    "title": "Snezhnye Barsy vs Irbis",
-    "sport": "RUSSIA. MHL",
-    "competition": "Russia. MHL",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_28"
   },
   {
     "title": "Krasnaya Armiya vs Krylia Sovetov",
@@ -62,6 +46,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_28"
+  },
+  {
+    "title": "Snezhnye Barsy vs Irbis",
+    "sport": "RUSSIA. MHL",
+    "competition": "Russia. MHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -129,6 +129,28 @@
     "id": "pina_27"
   },
   {
+    "title": "Shanghai Dragons vs Dynamo Msk",
+    "sport": "KHL",
+    "competition": "KHL",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_31"
+  },
+  {
     "title": "Lokomotiv vs CSKA",
     "sport": "KHL",
     "competition": "KHL",
@@ -150,28 +172,6 @@
       {
         "name": "[LiveTV] Russian Opción 3",
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_31"
-  },
-  {
-    "title": "Shanghai Dragons vs Dynamo Msk",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
