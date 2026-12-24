@@ -1,11 +1,11 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "24/12/2026 15:11",
+    "updatedAt": "24/12/2026 15:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
-    "title": "Krasnaya Armiya vs Krylia Sovetov",
+    "title": "Snezhnye Barsy vs Irbis",
     "sport": "HOCKEY",
     "competition": "Russia. MHL",
     "time": "15:00",
@@ -13,7 +13,7 @@
     "channels": [
       {
         "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -21,24 +21,8 @@
     "id": "pina_24"
   },
   {
-    "title": "Snezhnye Barsy vs Irbis",
-    "sport": "HOCKEY",
-    "competition": "Russia. MHL",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_25"
-  },
-  {
     "title": "Krasnaya Armiya vs Krylia Sovetov",
-    "sport": "RUSSIA. MHL",
+    "sport": "HOCKEY",
     "competition": "Russia. MHL",
     "time": "15:00",
     "date": "Hoy",
@@ -50,7 +34,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_26"
+    "id": "pina_25"
   },
   {
     "title": "Snezhnye Barsy vs Irbis",
@@ -62,6 +46,22 @@
       {
         "name": "[LiveTV] Russian Opción 1",
         "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_26"
+  },
+  {
+    "title": "Krasnaya Armiya vs Krylia Sovetov",
+    "sport": "RUSSIA. MHL",
+    "competition": "Russia. MHL",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
