@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "25/12/2026 14:41",
+    "updatedAt": "25/12/2026 14:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -51,22 +51,6 @@
     "id": "pina_29"
   },
   {
-    "title": "Sinara vs Surgut",
-    "sport": "RUSSIA. SUPER LEAGUE",
-    "competition": "Russia. Super League",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_30"
-  },
-  {
     "title": "Metallurg Mg vs Avangard",
     "sport": "KHL",
     "competition": "KHL",
@@ -88,6 +72,22 @@
       {
         "name": "[LiveTV] Russian Opción 3",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_30"
+  },
+  {
+    "title": "Sinara vs Surgut",
+    "sport": "RUSSIA. SUPER LEAGUE",
+    "competition": "Russia. Super League",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
