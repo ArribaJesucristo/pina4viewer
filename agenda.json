@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "25/12/2026 17:52",
+    "updatedAt": "25/12/2026 18:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -49,22 +49,6 @@
     "id": "pina_32"
   },
   {
-    "title": "Bahcesehir Koleji vs Trabzonspor",
-    "sport": "TURKEY. BSL",
-    "competition": "Turkey. BSL",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_33"
-  },
-  {
     "title": "Neftekhimik vs Ak Bars",
     "sport": "KHL",
     "competition": "KHL",
@@ -86,6 +70,22 @@
       {
         "name": "[LiveTV] Russian Opción 3",
         "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_33"
+  },
+  {
+    "title": "Bahcesehir Koleji vs Trabzonspor",
+    "sport": "TURKEY. BSL",
+    "competition": "Turkey. BSL",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
