@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "25/12/2026 22:42",
+    "updatedAt": "25/12/2026 22:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -103,6 +103,12 @@
       {
         "name": "[LiveTV] Dutch Opción 5",
         "streamId": "79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
