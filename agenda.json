@@ -1,40 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 16:51",
+    "updatedAt": "26/12/2026 17:02",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Lokomotiv vs Spartak M",
-    "sport": "HOCKEY",
-    "competition": "KHL",
-    "time": "14:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_44"
-  },
-  {
-    "title": "Lokomotiv vs Spartak M",
-    "sport": "KHL",
-    "competition": "KHL",
-    "time": "14:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_51"
   },
   {
     "title": "Severstal vs CSKA",
@@ -68,7 +36,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_44"
   },
   {
     "title": "Trefl Gdansk vs Olsztyn",
@@ -84,7 +52,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_45"
   },
   {
     "title": "Severstal vs CSKA",
@@ -118,7 +86,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_51"
   },
   {
     "title": "Langnau vs Adler Mannheim",
@@ -140,7 +108,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_46"
   },
   {
     "id": "pina_1",
@@ -348,7 +316,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_47"
   },
   {
     "title": "Dragons vs Cardiff",
@@ -400,7 +368,7 @@
   },
   {
     "title": "South Africa (W) vs India (W)",
-    "sport": "WOMEN. TWENTY20",
+    "sport": "OTROS",
     "competition": "Women. Twenty20",
     "time": "17:00",
     "date": "Hoy",
@@ -408,6 +376,38 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_48"
+  },
+  {
+    "title": "LKPS Lublin vs Warta Zawiercie",
+    "sport": "POLAND. PLUSLIGA",
+    "competition": "Poland. PlusLiga",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_52"
+  },
+  {
+    "title": "Novara vs Vero Volley Milan",
+    "sport": "FUTBOL",
+    "competition": "Italy. Women. Serie A",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "4b129146077c1e357e4ab341448b9fb629f939dc",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
