@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 10:01",
+    "updatedAt": "26/12/2026 10:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -40,7 +40,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_45"
   },
   {
     "title": "South Africa vs England",
@@ -100,7 +100,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_44"
   },
   {
     "title": "Dynamo Vladivostok vs Yenisey",
@@ -116,7 +116,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_48"
   },
   {
     "title": "Dynamo Vladivostok vs Yenisey",
@@ -148,7 +148,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_47"
   },
   {
     "id": "pina_1",
@@ -175,6 +175,24 @@
         "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
         "type": "DIRECT",
         "source": "TDTChannels"
+      },
+      {
+        "name": "Gavere (Bélgica) - Opción Directa 1 [Comunidad]",
+        "streamId": "62a5750be4d2218b1064f83afaac4770fd92350d",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Gavere (Bélgica) - Opción Directa 2 [Comunidad]",
+        "streamId": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Gavere (Bélgica) - Opción Directa 3 [Comunidad]",
+        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -203,6 +221,30 @@
         "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Aston Villa - Leeds - Opción Directa 1 [Comunidad]",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Aston Villa - Leeds - Opción Directa 2 [Comunidad]",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Aston Villa - Leeds - Opción Directa 3 [Comunidad]",
+        "streamId": "ed81c333815247536edfcdb2755147e8c4144d62",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Aston Villa - Leeds - Opción Directa 4 [Comunidad]",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -231,6 +273,24 @@
         "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Fulham - Brighton & Hove Albion - Opción Directa 1 [Comunidad]",
+        "streamId": "d08013df6e437a1fdf1e0c34f573fdf6a40c7fce",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Fulham - Brighton & Hove Albion - Opción Directa 2 [Comunidad]",
+        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Fulham - Brighton & Hove Albion - Opción Directa 3 [Comunidad]",
+        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -259,6 +319,18 @@
         "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Tottenham - Bournemouth - Opción Directa 1 [Comunidad]",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Tottenham - Bournemouth - Opción Directa 2 [Comunidad]",
+        "streamId": "48bee10b883f17c7186d60f1e8022dca0ba41a05",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -303,6 +375,12 @@
         "streamId": "149a38e333de920753f1388c43247283bdb05f5b",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Everton - Sunderland - Opción Directa 1 [Comunidad]",
+        "streamId": "dae7d1251f069516cc0a9c8f15f6639d2a17df1e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -331,6 +409,18 @@
         "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Hull City - Liverpool - Opción Directa 1 [Comunidad]",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Hull City - Liverpool - Opción Directa 2 [Comunidad]",
+        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
@@ -365,6 +455,18 @@
         "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
         "type": "ACESTREAM",
         "source": "RCP"
+      },
+      {
+        "name": "Newcastle - Manchester City - Opción Directa 1 [Comunidad]",
+        "streamId": "fa931cbc87dc9d66fdd30a9644e054b403960056",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Newcastle - Manchester City - Opción Directa 2 [Comunidad]",
+        "streamId": "e572a5178ff72eed7d1d751a18b4b3419699f370",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ]
   },
