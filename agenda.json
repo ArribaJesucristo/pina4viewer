@@ -1,30 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 17:41",
+    "updatedAt": "26/12/2026 17:51",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Langnau vs Adler Mannheim",
-    "sport": "HOCKEY",
-    "competition": "Spengler Cup",
-    "time": "15:10",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 2",
-        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_44"
   },
   {
     "id": "pina_1",
@@ -210,7 +188,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_43"
+    "id": "pina_42"
   },
   {
     "title": "Dynamo Moscow vs Zenit",
@@ -232,7 +210,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_44"
   },
   {
     "title": "Dragons vs Cardiff",
@@ -248,7 +226,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_49"
+    "id": "pina_51"
   },
   {
     "title": "Bristol Bears vs Newcastle Red Bulls",
@@ -264,7 +242,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
+    "id": "pina_43"
   },
   {
     "title": "Bristol Bears vs Newcastle Red Bulls",
@@ -280,7 +258,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_50"
+    "id": "pina_52"
   },
   {
     "title": "South Africa (W) vs India (W)",
@@ -296,7 +274,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_45"
   },
   {
     "title": "Wiesbaden (W) vs Muenster (W)",
@@ -318,7 +296,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_47"
+    "id": "pina_46"
   },
   {
     "title": "Flyers Wels vs Swans Gmunden",
@@ -334,7 +312,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_48"
+    "id": "pina_47"
   },
   {
     "title": "Novara vs Vero Volley Milan",
@@ -350,7 +328,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_53"
+    "id": "pina_49"
   },
   {
     "title": "LKPS Lublin vs Warta Zawiercie",
@@ -366,7 +344,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_54"
+    "id": "pina_50"
   },
   {
     "id": "pina_5",
@@ -440,7 +418,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_51"
+    "id": "pina_53"
   },
   {
     "title": "Ospreys vs Scarlets",
@@ -456,7 +434,47 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_52"
+    "id": "pina_54"
+  },
+  {
+    "title": "Kilmarnock vs Rangers",
+    "sport": "OTROS",
+    "competition": "Scotland. Premiership",
+    "time": "18:45",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "4ce55db7e578ff52a6e526cf610e477464b8a99f",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 4",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 5",
+        "streamId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_48"
   },
   {
     "id": "pina_6",
