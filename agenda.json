@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 19:51",
+    "updatedAt": "26/12/2026 20:01",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "South Africa (W) vs India (W)",
-    "sport": "OTROS",
-    "competition": "Women. Twenty20",
-    "time": "17:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_40"
   },
   {
     "title": "LKPS Lublin vs Warta Zawiercie",
@@ -34,7 +18,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_37"
+    "id": "pina_39"
   },
   {
     "title": "Novara (W) vs Vero Volley Milan (W)",
@@ -50,7 +34,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_41"
+    "id": "pina_40"
   },
   {
     "id": "pina_1",
@@ -111,6 +95,22 @@
     ]
   },
   {
+    "title": "Sale Sharks vs Gloucester",
+    "sport": "RUGBY",
+    "competition": "England. Premiership",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_37"
+  },
+  {
     "title": "Ospreys vs Scarlets",
     "sport": "RUGBY",
     "competition": "URC",
@@ -125,22 +125,6 @@
       }
     ],
     "id": "pina_38"
-  },
-  {
-    "title": "Sale Sharks vs Gloucester",
-    "sport": "RUGBY",
-    "competition": "England. Premiership",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_39"
   },
   {
     "title": "Sale Sharks vs Gloucester",
@@ -208,6 +192,22 @@
       {
         "name": "[LiveTV] Russian Opción 5",
         "streamId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_41"
+  },
+  {
+    "title": "Slask Wroclaw vs Legia",
+    "sport": "BALONCESTO",
+    "competition": "Poland. PLK",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish Opción 1",
+        "streamId": "ef2cf11fc83f4f15a33c9a514a7afd2bce73122f",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -289,6 +289,42 @@
         "streamId": "e572a5178ff72eed7d1d751a18b4b3419699f370",
         "type": "ACESTREAM",
         "source": "Comunidad"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Turkish Opción 5",
+        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Spanish Opción 6",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
       }
     ]
   },
