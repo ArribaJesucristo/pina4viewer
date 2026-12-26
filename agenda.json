@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 18:21",
+    "updatedAt": "26/12/2026 18:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -329,22 +329,6 @@
     "id": "pina_43"
   },
   {
-    "title": "Ospreys vs Scarlets",
-    "sport": "URC",
-    "competition": "URC",
-    "time": "18:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_49"
-  },
-  {
     "title": "Sale Sharks vs Gloucester",
     "sport": "ENGLAND. PREMIERSHIP",
     "competition": "England. Premiership",
@@ -354,6 +338,22 @@
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_49"
+  },
+  {
+    "title": "Ospreys vs Scarlets",
+    "sport": "URC",
+    "competition": "URC",
+    "time": "18:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
