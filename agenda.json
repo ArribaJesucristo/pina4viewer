@@ -1,14 +1,314 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 23:51",
+    "updatedAt": "27/12/2026 00:01",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
+    "title": "Florida vs Tampa Bay",
+    "sport": "HOCKEY",
+    "competition": "NHL",
+    "time": "00:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Dutch 8000kbps",
+        "streamId": "3e0ba6867173f345d482d80c771f1a5dc3b37e63",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_42"
+  },
+  {
     "id": "pina_1",
-    "title": "Newcastle - Manchester City",
+    "title": "Las Palmas de Gran Canaria",
+    "sport": "FUTBOL",
+    "competition": "TORNEO INTERNACIONAL LALIGA FUTURES",
+    "time": "10:25",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_2",
+    "title": "La Laguna Tenerife - Bilbao Basket",
+    "sport": "BALONCESTO",
+    "competition": "LIGA ENDESA",
+    "time": "13:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_3",
+    "title": "Namur (Bélgica)",
+    "sport": "CICLOCROSS",
+    "competition": "COPA DEL MUNDO",
+    "time": "13:25",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_4",
+    "title": "Coventry City - Chelsea",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "title": "South Africa (W) vs India (W)",
+    "sport": "OTROS",
+    "competition": "Women. Twenty20",
+    "time": "17:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "6d95e4b0893e155cc674b84e0763150c445d3ddd",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_41"
+  },
+  {
+    "id": "pina_5",
+    "title": "Manchester United - Nottingham Forest",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_6",
+    "title": "Barça - Inter JP Financial",
+    "sport": "FUTBOL",
+    "competition": "LIGA PRIME FUTSAL",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_7",
+    "title": "Racing 92 - Stade Français",
+    "sport": "RUGBY",
+    "competition": "TOP 14",
+    "time": "18:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_8",
+    "title": "Carolina Panthers - Pittsburgh Steelers",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_9",
+    "title": "New England Patriots - New York Jets",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "DAZN 3 - Opción 1 [New Loop]",
+        "streamId": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 3 - Opción 2 [RCP]",
+        "streamId": "bbbbc306280b2161e6c3cfa83cc9aef18f046c4a",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_10",
+    "title": "Crystal Palace - Arsenal",
+    "sport": "FUTBOL",
+    "competition": "PREMIER LEAGUE",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_11",
+    "title": "Barcelona - Real Madrid",
+    "sport": "BALONCESTO",
+    "competition": "LIGA ENDESA",
     "time": "21:00",
     "date": "Hoy",
     "channels": [
@@ -35,78 +335,36 @@
         "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
         "type": "ACESTREAM",
         "source": "RCP"
-      },
-      {
-        "name": "Newcastle - Manchester City - Opción Directa 1 [Comunidad]",
-        "streamId": "fa931cbc87dc9d66fdd30a9644e054b403960056",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "Newcastle - Manchester City - Opción Directa 2 [Comunidad]",
-        "streamId": "e572a5178ff72eed7d1d751a18b4b3419699f370",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Portuguese 8000kbps",
-        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "42fe2ce3ef6b92653a74d85b6e98c2ba0abee707",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Turkish Opción 5",
-        "streamId": "7683cd0cbacf55fa8b39c363219ffba1bc47cf9d",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Spanish Opción 6",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
       }
     ]
   },
   {
-    "title": "Atlanta vs Charlotte",
-    "sport": "BALONCESTO",
-    "competition": "NBA",
-    "time": "21:30",
+    "id": "pina_12",
+    "title": "Las Vegas Raiders - Tennessee Titans",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "22:05",
     "date": "Hoy",
     "channels": [
       {
-        "name": "[LiveTV] French 8000kbps",
-        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "name": "DAZN 1 - Opción 1 [New Loop]",
+        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
         "type": "ACESTREAM",
-        "source": "LiveTV"
+        "source": "New Loop"
       },
       {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "f6d68cfa8694f814983f2a5757f4e0c4964b880c",
+        "name": "DAZN 1 - Opción 2 [RCP]",
+        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
         "type": "ACESTREAM",
-        "source": "LiveTV"
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 1 - Opción 3 [RCP]",
+        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
+        "type": "ACESTREAM",
+        "source": "RCP"
       }
-    ],
-    "id": "pina_43"
+    ]
   },
   {
     "title": "Indianapolis Colts vs Cincinnati Bengals",
@@ -134,339 +392,15 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_42"
-  },
-  {
-    "id": "pina_2",
-    "title": "Las Palmas de Gran Canaria",
-    "sport": "FUTBOL",
-    "competition": "TORNEO INTERNACIONAL LALIGA FUTURES",
-    "time": "10:25",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "id": "pina_3",
-    "title": "La Laguna Tenerife - Bilbao Basket",
-    "sport": "BALONCESTO",
-    "competition": "LIGA ENDESA",
-    "time": "13:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_4",
-    "title": "Namur (Bélgica)",
-    "sport": "CICLOCROSS",
-    "competition": "COPA DEL MUNDO",
-    "time": "13:25",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "id": "pina_5",
-    "title": "Coventry City - Chelsea",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "15:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_6",
-    "title": "Manchester United - Nottingham Forest",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "17:30",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_7",
-    "title": "Barça - Inter JP Financial",
-    "sport": "FUTBOL",
-    "competition": "LIGA PRIME FUTSAL",
-    "time": "18:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "id": "pina_8",
-    "title": "Racing 92 - Stade Français",
-    "sport": "RUGBY",
-    "competition": "TOP 14",
-    "time": "18:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_9",
-    "title": "Carolina Panthers - Pittsburgh Steelers",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "19:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_10",
-    "title": "New England Patriots - New York Jets",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "19:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 3 - Opción 1 [New Loop]",
-        "streamId": "d1d9ec2361a6ac8edc0b2841866383768cc28df9",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 3 - Opción 2 [RCP]",
-        "streamId": "bbbbc306280b2161e6c3cfa83cc9aef18f046c4a",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_11",
-    "title": "Crystal Palace - Arsenal",
-    "sport": "FUTBOL",
-    "competition": "PREMIER LEAGUE",
-    "time": "20:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_12",
-    "title": "Barcelona - Real Madrid",
-    "sport": "BALONCESTO",
-    "competition": "LIGA ENDESA",
-    "time": "21:00",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "Movistar Plus+ - Opción 1 [New Era]",
-        "streamId": "67121cbb722b88ce4489717e9a87a26f60184ec9",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 2 [RCP]",
-        "streamId": "f559b9fea692a86e1a1de41cd1aa667e3fa02775",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 3 [RCP]",
-        "streamId": "0e18315b703248bb01eab6b9d3f0cb2cd893601f",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Movistar Plus+ - Opción 4 [RCP]",
-        "streamId": "864fc1be34bdedc4bc2c7bb92098c61df8e9c7c2",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
+    "id": "pina_43"
   },
   {
     "id": "pina_13",
-    "title": "Las Vegas Raiders - Tennessee Titans",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "22:05",
-    "date": "Mañana",
-    "channels": [
-      {
-        "name": "DAZN 1 - Opción 1 [New Loop]",
-        "streamId": "d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 1 - Opción 2 [RCP]",
-        "streamId": "8b2e003ef51657196d2096aa84b9b21ae4bfb660",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 1 - Opción 3 [RCP]",
-        "streamId": "47c6e8dadfba2b3bd013feecf4194ecceec428cd",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_14",
     "title": "Dallas Cowboys - Jacksonville Jaguars",
     "sport": "FUTBOL AMERICANO",
     "competition": "JORNADA 16",
     "time": "02:15",
-    "date": "28/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "CUATRO - Opción 1 [RCP]",
@@ -477,68 +411,12 @@
     ]
   },
   {
-    "id": "pina_19",
-    "title": "Detroit Lions - New York Giants",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "02:15",
-    "date": "29/12/2026",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_37",
-    "title": "Baltimore Ravens - Cincinnati Bengals",
-    "sport": "FUTBOL AMERICANO",
-    "competition": "JORNADA 16",
-    "time": "02:15",
-    "date": "01/01/2027",
-    "channels": [
-      {
-        "name": "DAZN 2 - Opción 1 [New Loop]",
-        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "DAZN 2 - Opción 2 [RCP]",
-        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "DAZN 2 - Opción 3 [RCP]",
-        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      }
-    ]
-  },
-  {
-    "id": "pina_15",
+    "id": "pina_14",
     "title": "Bormio (Descenso)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
     "time": "11:15",
-    "date": "28/12/2026",
+    "date": "Mañana",
     "channels": [
       {
         "name": "Eurosport 1 - Opción 1 [New Era]",
@@ -573,7 +451,141 @@
     ]
   },
   {
-    "id": "pina_20",
+    "id": "pina_15",
+    "title": "Dubai",
+    "sport": "FUTBOL",
+    "competition": "GLOBE SOCCER AWARDS",
+    "time": "16:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "M+ Vamos - Opción 1 [New Loop]",
+        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "M+ Vamos - Opción 2 [New Era]",
+        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
+        "type": "ACESTREAM",
+        "source": "New Era"
+      }
+    ]
+  },
+  {
+    "id": "pina_16",
+    "title": "1/4 Final",
+    "sport": "FUTBOL",
+    "competition": "TORNEO INTERNACIONAL LALIGA FUTURES",
+    "time": "18:30",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_17",
+    "title": "CV Guaguas - Conectabalear CV Manacor",
+    "sport": "VOLEIBOL",
+    "competition": "SUPERCOPA MASCULINA",
+    "time": "19:00",
+    "date": "Mañana",
+    "channels": [
+      {
+        "name": "Teledeporte - Opción 1 [New Loop]",
+        "streamId": "4048be88f84250719e864868e537612f389df48e",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "Teledeporte - Opción 2 [RCP]",
+        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "Teledeporte [TDT Oficial]",
+        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
+        "type": "DIRECT",
+        "source": "TDTChannels"
+      }
+    ]
+  },
+  {
+    "id": "pina_18",
+    "title": "Detroit Lions - New York Giants",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "02:15",
+    "date": "29/12/2026",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_36",
+    "title": "Baltimore Ravens - Cincinnati Bengals",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "JORNADA 16",
+    "time": "02:15",
+    "date": "01/01/2027",
+    "channels": [
+      {
+        "name": "DAZN 2 - Opción 1 [New Loop]",
+        "streamId": "b0eabe0fdd02fdd165896236765a9b753a2ff516",
+        "type": "ACESTREAM",
+        "source": "New Loop"
+      },
+      {
+        "name": "DAZN 2 - Opción 2 [RCP]",
+        "streamId": "3f68c1aa02094e253fd8446c0c307089cecf2a1e",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      },
+      {
+        "name": "DAZN 2 - Opción 3 [RCP]",
+        "streamId": "704c3c92aafbcf3234c88a4be5fd98fcbd238d85",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_19",
     "title": "Bormio (Supergigante)",
     "sport": "ESQUÍ",
     "competition": "COPA DEL MUNDO",
@@ -613,29 +625,7 @@
     ]
   },
   {
-    "id": "pina_16",
-    "title": "Dubai",
-    "sport": "FUTBOL",
-    "competition": "GLOBE SOCCER AWARDS",
-    "time": "16:00",
-    "date": "28/12/2026",
-    "channels": [
-      {
-        "name": "M+ Vamos - Opción 1 [New Loop]",
-        "streamId": "f35418bcdbdf47c2d88adef411e9ed15cb2ccc38",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "M+ Vamos - Opción 2 [New Era]",
-        "streamId": "86262568aa72b956b06ac67b1c310a32248a0e98",
-        "type": "ACESTREAM",
-        "source": "New Era"
-      }
-    ]
-  },
-  {
-    "id": "pina_38",
+    "id": "pina_37",
     "title": "Al Nassr - Al Hilal",
     "sport": "FUTBOL",
     "competition": "LIGA SAUDÍ",
@@ -657,7 +647,7 @@
     ]
   },
   {
-    "id": "pina_36",
+    "id": "pina_35",
     "title": "Al Ittihad - Al Taawoun",
     "sport": "FUTBOL",
     "competition": "LIGA SAUDÍ",
@@ -679,7 +669,7 @@
     ]
   },
   {
-    "id": "pina_39",
+    "id": "pina_38",
     "title": "Iowa Hawkeyes - Notre",
     "sport": "NCAA",
     "competition": "CUARTOS DE FINAL",
@@ -713,35 +703,7 @@
     ]
   },
   {
-    "id": "pina_17",
-    "title": "1/4 Final",
-    "sport": "FUTBOL",
-    "competition": "TORNEO INTERNACIONAL LALIGA FUTURES",
-    "time": "18:30",
-    "date": "28/12/2026",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "id": "pina_31",
+    "id": "pina_30",
     "title": "Efes - FC Barcelona",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
@@ -763,35 +725,7 @@
     ]
   },
   {
-    "id": "pina_18",
-    "title": "CV Guaguas - Conectabalear CV Manacor",
-    "sport": "VOLEIBOL",
-    "competition": "SUPERCOPA MASCULINA",
-    "time": "19:00",
-    "date": "28/12/2026",
-    "channels": [
-      {
-        "name": "Teledeporte - Opción 1 [New Loop]",
-        "streamId": "4048be88f84250719e864868e537612f389df48e",
-        "type": "ACESTREAM",
-        "source": "New Loop"
-      },
-      {
-        "name": "Teledeporte - Opción 2 [RCP]",
-        "streamId": "5a272a468eaf25feb032e2c5d377c6276b2299c7",
-        "type": "ACESTREAM",
-        "source": "RCP"
-      },
-      {
-        "name": "Teledeporte [TDT Oficial]",
-        "streamId": "https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8",
-        "type": "DIRECT",
-        "source": "TDTChannels"
-      }
-    ]
-  },
-  {
-    "id": "pina_21",
+    "id": "pina_20",
     "title": "Azulmarino Mallorca Palma - Innova TSN Leganés",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -825,7 +759,7 @@
     ]
   },
   {
-    "id": "pina_22",
+    "id": "pina_21",
     "title": "Meins Avenida - Movistar Estudiantes",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -847,7 +781,7 @@
     ]
   },
   {
-    "id": "pina_23",
+    "id": "pina_22",
     "title": "Mirai Euskotren - Cadi la Seu",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -869,7 +803,7 @@
     ]
   },
   {
-    "id": "pina_24",
+    "id": "pina_23",
     "title": "Hozono Global Jairis - Inversus Gernika Bizkaia",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -891,7 +825,7 @@
     ]
   },
   {
-    "id": "pina_25",
+    "id": "pina_24",
     "title": "Impulso 360 Estepona - Kutxabank Araski",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -913,7 +847,7 @@
     ]
   },
   {
-    "id": "pina_26",
+    "id": "pina_25",
     "title": "Celta Femxa Zorka - Durán Maquinaria Ensino",
     "sport": "BALONCESTO",
     "competition": "LIGA FEMENINA ENDESA",
@@ -935,7 +869,7 @@
     ]
   },
   {
-    "id": "pina_27",
+    "id": "pina_26",
     "title": "Tottenham - Brighton & Hove Albion",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -963,7 +897,7 @@
     ]
   },
   {
-    "id": "pina_28",
+    "id": "pina_27",
     "title": "Hull - Leeds United",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -985,7 +919,7 @@
     ]
   },
   {
-    "id": "pina_29",
+    "id": "pina_28",
     "title": "Baskonia - Valencia Basket",
     "sport": "BALONCESTO",
     "competition": "EUROLIGA",
@@ -1019,7 +953,7 @@
     ]
   },
   {
-    "id": "pina_32",
+    "id": "pina_31",
     "title": "Fulham - Arsenal",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1053,7 +987,7 @@
     ]
   },
   {
-    "id": "pina_33",
+    "id": "pina_32",
     "title": "Manchester United - Sunderland",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1075,7 +1009,7 @@
     ]
   },
   {
-    "id": "pina_40",
+    "id": "pina_39",
     "title": "Leeds - Everton",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1103,7 +1037,7 @@
     ]
   },
   {
-    "id": "pina_30",
+    "id": "pina_29",
     "title": "Everton - Manchester City",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1131,7 +1065,7 @@
     ]
   },
   {
-    "id": "pina_34",
+    "id": "pina_33",
     "title": "Aston Villa - Liverpool",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1159,7 +1093,7 @@
     ]
   },
   {
-    "id": "pina_35",
+    "id": "pina_34",
     "title": "Ipswich Town - Chelsea",
     "sport": "FUTBOL",
     "competition": "PREMIER LEAGUE",
@@ -1181,7 +1115,7 @@
     ]
   },
   {
-    "id": "pina_41",
+    "id": "pina_40",
     "title": "BYU Cougars - Georgia Bulldogs",
     "sport": "NCAA",
     "competition": "CUARTOS DE FINAL",
