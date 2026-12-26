@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "26/12/2026 16:02",
+    "updatedAt": "26/12/2026 16:11",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -197,22 +197,6 @@
     "id": "pina_55"
   },
   {
-    "title": "Trefl Gdansk vs Olsztyn",
-    "sport": "OTROS",
-    "competition": "Poland. PlusLiga",
-    "time": "15:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_49"
-  },
-  {
     "title": "Severstal vs CSKA",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -240,6 +224,22 @@
       {
         "name": "[LiveTV] Russian Opción 4",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_49"
+  },
+  {
+    "title": "Trefl Gdansk vs Olsztyn",
+    "sport": "OTROS",
+    "competition": "Poland. PlusLiga",
+    "time": "15:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
