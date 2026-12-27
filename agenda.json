@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/12/2026 00:21",
+    "updatedAt": "28/12/2026 00:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -40,7 +40,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_65"
+    "id": "pina_68"
+  },
+  {
+    "title": "Australia vs New Zealand",
+    "sport": "CRICKET. ODI",
+    "competition": "ODI",
+    "time": "00:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English Opción 1",
+        "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_69"
   },
   {
     "title": "Australia vs New Zealand",
@@ -72,7 +88,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_70"
   },
   {
     "id": "pina_2",
@@ -129,38 +145,6 @@
         "source": "RCP"
       }
     ]
-  },
-  {
-    "title": "India vs Sri Lanka",
-    "sport": "CRICKET. ODI",
-    "competition": "ODI",
-    "time": "14:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_68"
-  },
-  {
-    "title": "India vs Sri Lanka",
-    "sport": "ODI",
-    "competition": "ODI",
-    "time": "14:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "d63d8a57cf471394bfa9f619bbd68b01ae27a801",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_70"
   },
   {
     "id": "pina_4",
@@ -782,6 +766,40 @@
   },
   {
     "id": "pina_60",
+    "title": "Kranjska Gora (Eslalon)",
+    "sport": "ESQUÍ",
+    "competition": "COPA DEL MUNDO",
+    "time": "09:45",
+    "date": "03/01/2027",
+    "channels": [
+      {
+        "name": "Eurosport 1 - Opción 1 [Comunidad]",
+        "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 2 [Comunidad]",
+        "streamId": "314eb626864faf52e01624361bd6906b5406127f",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 3 [Comunidad]",
+        "streamId": "1b0bc4d4dcd609d3c092712e721392b199f50a62",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
+      },
+      {
+        "name": "Eurosport 1 - Opción 4 [RCP]",
+        "streamId": "c9ee7c95e7a2e9cd0e848b1f70848453652bebc2",
+        "type": "ACESTREAM",
+        "source": "RCP"
+      }
+    ]
+  },
+  {
+    "id": "pina_61",
     "title": "Breogán - UCAM Murcia",
     "sport": "BALONCESTO",
     "competition": "LIGA ENDESA",
@@ -905,7 +923,7 @@
     ]
   },
   {
-    "id": "pina_61",
+    "id": "pina_62",
     "title": "Villarreal CF - Sevilla FC",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1447,7 +1465,7 @@
     ]
   },
   {
-    "id": "pina_62",
+    "id": "pina_63",
     "title": "Málaga - Elche",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1499,7 +1517,7 @@
     ]
   },
   {
-    "id": "pina_63",
+    "id": "pina_64",
     "title": "R. Racing Club - Athletic Club",
     "sport": "FUTBOL",
     "competition": "LALIGA EA SPORTS",
@@ -1643,7 +1661,7 @@
     ]
   },
   {
-    "id": "pina_64",
+    "id": "pina_65",
     "title": "Lens - PSG",
     "sport": "FUTBOL",
     "competition": "LIGUE 1",
