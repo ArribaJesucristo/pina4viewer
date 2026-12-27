@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "27/12/2026 12:31",
+    "updatedAt": "27/12/2026 12:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -49,22 +49,6 @@
     "id": "pina_41"
   },
   {
-    "title": "Ultimate Pool",
-    "sport": "SNOOKER",
-    "competition": "Pool",
-    "time": "12:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "5f966c123759de46dff29c379266b7a403452033",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_42"
-  },
-  {
     "title": "Avangard vs Dynamo Msk",
     "sport": "HOCKEY",
     "competition": "KHL",
@@ -86,6 +70,22 @@
       {
         "name": "[LiveTV] Russian Opción 3",
         "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_42"
+  },
+  {
+    "title": "Ultimate Pool",
+    "sport": "SNOOKER",
+    "competition": "Pool",
+    "time": "12:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "5f966c123759de46dff29c379266b7a403452033",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -134,7 +134,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_45"
+    "id": "pina_44"
   },
   {
     "title": "Snezhnye Barsy vs Chaika",
@@ -150,7 +150,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_46"
+    "id": "pina_45"
   },
   {
     "id": "pina_2",
@@ -212,7 +212,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_44"
+    "id": "pina_46"
   },
   {
     "id": "pina_3",
