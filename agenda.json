@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "27/12/2026 21:21",
+    "updatedAt": "27/12/2026 21:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -108,7 +108,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_69"
+    "id": "pina_66"
   },
   {
     "title": "Sampdoria vs Hellas Verona",
@@ -124,23 +124,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
-  },
-  {
-    "title": "Sampdoria vs Hellas Verona",
-    "sport": "ITALY. SERIE B",
-    "competition": "Italy. Serie B",
-    "time": "19:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "fce354f24fe26ca527e2c38b14eb7b0c81f756dd",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_74"
+    "id": "pina_72"
   },
   {
     "id": "pina_4",
@@ -220,7 +204,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_70"
   },
   {
     "title": "World Championships",
@@ -254,7 +238,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_71"
   },
   {
     "title": "Davos vs US Collegiate Selects",
@@ -292,7 +276,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_66"
+    "id": "pina_67"
   },
   {
     "title": "Munster vs Leinster",
@@ -308,7 +292,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_77"
+    "id": "pina_76"
   },
   {
     "id": "pina_5",
@@ -382,7 +366,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_67"
+    "id": "pina_68"
   },
   {
     "title": "Toulouse vs Toulon",
@@ -398,7 +382,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_74"
   },
   {
     "title": "Toulouse vs Toulon",
@@ -414,7 +398,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_76"
+    "id": "pina_75"
   },
   {
     "title": "Houston vs Oklahoma",
@@ -436,7 +420,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_68"
+    "id": "pina_69"
   },
   {
     "id": "pina_6",
@@ -477,6 +461,34 @@
         "source": "LiveTV"
       }
     ]
+  },
+  {
+    "title": "Kansas City Chiefs vs San Francisco 49ers",
+    "sport": "FUTBOL AMERICANO",
+    "competition": "USA. NFL",
+    "time": "22:25",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Portuguese 8000kbps",
+        "streamId": "36cad67fed5a739757a9db844a551aa845a8d51b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] French 8000kbps",
+        "streamId": "bba1905fcd1c4975aec544047bf8e4cd23ce3fe0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_77"
   },
   {
     "id": "pina_7",
