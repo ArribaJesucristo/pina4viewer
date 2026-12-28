@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/12/2026 18:11",
+    "updatedAt": "28/12/2026 18:21",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -81,22 +81,6 @@
     "id": "pina_87"
   },
   {
-    "title": "Plzen vs Mountfield",
-    "sport": "HOCKEY",
-    "competition": "Czech Republic. Extraliga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_88"
-  },
-  {
     "title": "World Cup, Oberstdorf",
     "sport": "OTROS",
     "competition": "Ski Jumping",
@@ -130,6 +114,22 @@
       {
         "name": "[LiveTV] German Opción 5",
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_88"
+  },
+  {
+    "title": "Plzen vs Mountfield",
+    "sport": "HOCKEY",
+    "competition": "Czech Republic. Extraliga",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
