@@ -1,42 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/12/2026 19:41",
+    "updatedAt": "28/12/2026 19:51",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Dinamo Mn vs Severstal",
-    "sport": "HOCKEY",
-    "competition": "KHL",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian 8000kbps",
-        "streamId": "a203f6b935a8ad8659c4c76c1d9c13afa6368ef2",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 3",
-        "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 4",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_84"
   },
   {
     "title": "Torpedo NN vs Ak Bars",
@@ -55,24 +21,8 @@
     "id": "pina_86"
   },
   {
-    "title": "Plzen vs Mountfield",
-    "sport": "HOCKEY",
-    "competition": "Czech Republic. Extraliga",
-    "time": "17:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_87"
-  },
-  {
     "title": "Dinamo Mn vs Severstal",
-    "sport": "KHL",
+    "sport": "HOCKEY",
     "competition": "KHL",
     "time": "17:30",
     "date": "Hoy",
@@ -102,7 +52,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_90"
+    "id": "pina_87"
+  },
+  {
+    "title": "Plzen vs Mountfield",
+    "sport": "HOCKEY",
+    "competition": "Czech Republic. Extraliga",
+    "time": "17:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "dec96c86080c26ddf667ea90adfb513a40007a0b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_88"
   },
   {
     "title": "Torpedo NN vs Ak Bars",
@@ -168,7 +134,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_88"
+    "id": "pina_89"
   },
   {
     "title": "Harlequins vs Northampton Saints",
@@ -290,7 +256,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_89"
+    "id": "pina_90"
+  },
+  {
+    "title": "Rogle vs Farjestad",
+    "sport": "SWEDEN. SHL",
+    "competition": "Sweden. SHL",
+    "time": "19:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "e61b6538df35e5016635dfa2b3073f5b82ee4c2b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_92"
   },
   {
     "title": "Minnesota vs Vegas",
@@ -318,7 +300,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_92"
+    "id": "pina_84"
   },
   {
     "title": "World Championships",
