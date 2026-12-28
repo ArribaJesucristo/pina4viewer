@@ -1,24 +1,8 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/12/2026 20:11",
+    "updatedAt": "28/12/2026 20:21",
     "timezone": "Madrid,Paris,Bruselas"
-  },
-  {
-    "title": "Tychy vs Zaglebie Sosnowiec",
-    "sport": "HOCKEY",
-    "competition": "Poland. Cup",
-    "time": "18:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] Polish 8000kbps",
-        "streamId": "d6f0a6377c31f68b1c1c071e0a8f9f105a455867",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_85"
   },
   {
     "id": "pina_1",
@@ -124,7 +108,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_86"
+    "id": "pina_85"
   },
   {
     "title": "Rogle vs Farjestad",
@@ -190,7 +174,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_87"
+    "id": "pina_86"
   },
   {
     "title": "World Championships",
@@ -220,6 +204,28 @@
       {
         "name": "[LiveTV] Polish Opción 4",
         "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_87"
+  },
+  {
+    "title": "Frolunda vs Davos",
+    "sport": "HOCKEY",
+    "competition": "Spengler Cup",
+    "time": "20:15",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "92b6ba09dae4bbb8a67a405125d08ca8d15380ee",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "762e1d11f7d07029f316c6f61b8ef73289c6673c",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
