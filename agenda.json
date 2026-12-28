@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "28/12/2026 14:31",
+    "updatedAt": "28/12/2026 14:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -21,12 +21,36 @@
     "id": "pina_76"
   },
   {
-    "title": "World Championships",
-    "sport": "DARTS. PDC",
-    "competition": "PDC",
+    "title": "World Cup, Oberstdorf",
+    "sport": "OTROS",
+    "competition": "Ski Jumping",
     "time": "13:30",
     "date": "Hoy",
     "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English Opción 2",
+        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 3",
+        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 4",
+        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "eab7aeef0218ce8b0752e596e4792b69eda4df5e",
@@ -52,28 +76,10 @@
         "source": "LiveTV"
       },
       {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "fc5089d8e1519872fdf951779ccbca913acc9bce",
+        "name": "World Cup, Oberstdorf - Opción Directa 1 [Comunidad]",
+        "streamId": "12a4595f177744ff0d7312c411db81893bc78727",
         "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] English Opción 2",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 3",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 4",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
+        "source": "Comunidad"
       }
     ],
     "id": "pina_77"
