@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "29/12/2026 18:41",
+    "updatedAt": "29/12/2026 18:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -52,15 +52,27 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_79"
   },
   {
-    "title": "CSKA vs Spartak M",
+    "title": "SKA vs Shanghai Dragons",
     "sport": "HOCKEY",
     "competition": "KHL",
     "time": "17:30",
     "date": "Hoy",
     "channels": [
+      {
+        "name": "[LiveTV] Russian Opción 1",
+        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian Opción 2",
+        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
       {
         "name": "[LiveTV] Russian 8000kbps",
         "streamId": "3e1f6de8444abb15efeadb97952d6324e5b6ed9f",
@@ -78,21 +90,9 @@
         "streamId": "9a2aad5b2b4294e07021bdd58b1ca5de3a2c4040",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 1",
-        "streamId": "aa6c193b9de1e6b6277e3075299fdeea925e2dc0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "dcda9de85f7d662c5c3c2efd74eca0fb5c6aab3b",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_80"
   },
   {
     "title": "Anioly Torun vs Projekt Warszawa",
@@ -114,7 +114,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_80"
+    "id": "pina_81"
   },
   {
     "title": "CSKA vs Spartak M",
@@ -230,7 +230,7 @@
   },
   {
     "title": "Wrexham vs Blackburn",
-    "sport": "OTROS",
+    "sport": "FUTBOL",
     "competition": "England. Championship",
     "time": "19:00",
     "date": "Hoy",
@@ -254,7 +254,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_81"
+    "id": "pina_78"
   },
   {
     "id": "pina_2",
