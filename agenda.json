@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "30/12/2026 20:41",
+    "updatedAt": "30/12/2026 20:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -100,7 +100,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_70"
+    "id": "pina_71"
   },
   {
     "title": "HV71 vs Oerebro",
@@ -154,7 +154,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_71"
+    "id": "pina_72"
   },
   {
     "title": "Ingolstadt vs Iserlohn Roosters",
@@ -176,7 +176,23 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_79"
+    "id": "pina_81"
+  },
+  {
+    "title": "Bayern Munich vs Besiktas",
+    "sport": "BALONCESTO",
+    "competition": "Euroleague",
+    "time": "20:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_67"
   },
   {
     "title": "ASVEL vs Olympiacos",
@@ -194,22 +210,6 @@
       {
         "name": "[LiveTV] French 8000kbps",
         "streamId": "edb507e38394d614c9ff55805c9d354ae13210bc",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_67"
-  },
-  {
-    "title": "Bayern Munich vs Besiktas",
-    "sport": "BALONCESTO",
-    "competition": "Euroleague",
-    "time": "20:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "428b92f3c71cd3cbf66ef6193808b39d16a52730",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
@@ -236,7 +236,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_72"
+    "id": "pina_73"
   },
   {
     "title": "Superprestige, Diegem",
@@ -270,7 +270,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_73"
+    "id": "pina_74"
   },
   {
     "title": "Dabrowa Gornicza vs Wilki Morskie",
@@ -286,7 +286,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_74"
+    "id": "pina_75"
   },
   {
     "title": "ASVEL vs Olympiacos",
@@ -308,7 +308,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_81"
+    "id": "pina_82"
   },
   {
     "title": "Bayern Munich vs Besiktas",
@@ -324,7 +324,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_82"
+    "id": "pina_84"
   },
   {
     "title": "World Championships",
@@ -352,7 +352,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_75"
+    "id": "pina_76"
   },
   {
     "id": "pina_5",
@@ -511,22 +511,6 @@
     ]
   },
   {
-    "title": "Glasgow Clan vs Belfast Giants",
-    "sport": "HOCKEY",
-    "competition": "United Kingdom. EIHL",
-    "time": "20:30",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_76"
-  },
-  {
     "title": "Warta Zawiercie vs Resovia Rzeszow",
     "sport": "OTROS",
     "competition": "Poland. Cup",
@@ -541,6 +525,22 @@
       }
     ],
     "id": "pina_77"
+  },
+  {
+    "title": "Glasgow Clan vs Belfast Giants",
+    "sport": "HOCKEY",
+    "competition": "United Kingdom. EIHL",
+    "time": "20:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_78"
   },
   {
     "title": "Paris vs Crvena Zvezda",
@@ -565,12 +565,18 @@
     "id": "pina_69"
   },
   {
-    "title": "Dundee United vs Celtic",
-    "sport": "OTROS",
+    "title": "Rangers vs Dundee",
+    "sport": "FUTBOL",
     "competition": "Scotland. Premiership",
     "time": "20:45",
     "date": "Hoy",
     "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "75a56863b6fe0407ad4305b4d7ee5643c3923565",
@@ -584,7 +590,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_78"
+    "id": "pina_79"
   },
   {
     "title": "Paris vs Crvena Zvezda",
@@ -644,7 +650,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_84"
+    "id": "pina_70"
   },
   {
     "id": "pina_9",
