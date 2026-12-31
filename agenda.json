@@ -1,14 +1,30 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "31/12/2026 15:41",
+    "updatedAt": "31/12/2026 15:47",
     "timezone": "Madrid,Paris,Bruselas"
+  },
+  {
+    "title": "Glasgow Clan vs Dundee Stars",
+    "sport": "HOCKEY",
+    "competition": "United Kingdom. EIHL",
+    "time": "16:00",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_56"
   },
   {
     "title": "World Cup, Garmisch-Partenkirchen",
     "sport": "OTROS",
     "competition": "Ski Jumping",
-    "time": "13:45",
+    "time": "16:15",
     "date": "Hoy",
     "channels": [
       {
@@ -34,31 +50,9 @@
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
         "type": "ACESTREAM",
         "source": "LiveTV"
-      },
-      {
-        "name": "World Cup, Garmisch-Partenkirchen - Opción Directa 1 [Comunidad]",
-        "streamId": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
-        "type": "ACESTREAM",
-        "source": "Comunidad"
       }
     ],
     "id": "pina_55"
-  },
-  {
-    "title": "Glasgow Clan vs Dundee Stars",
-    "sport": "HOCKEY",
-    "competition": "United Kingdom. EIHL",
-    "time": "16:00",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English 8000kbps",
-        "streamId": "4903ca695edb64bc72ae29eb85a5333ba0139537",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_56"
   },
   {
     "id": "pina_1",
