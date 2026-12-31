@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "31/12/2026 13:41",
+    "updatedAt": "31/12/2026 13:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -49,30 +49,12 @@
     "id": "pina_57"
   },
   {
-    "title": "World Championships",
+    "title": "World Cup, Garmisch-Partenkirchen",
     "sport": "OTROS",
-    "competition": "PDC World Championship",
+    "competition": "Ski Jumping",
     "time": "13:45",
     "date": "Hoy",
     "channels": [
-      {
-        "name": "[LiveTV] German Opción 1",
-        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] German Opción 2",
-        "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
       {
         "name": "[LiveTV] English Opción 1",
         "streamId": "efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b",
@@ -96,6 +78,30 @@
         "streamId": "b8cad4710b1c3b2b84a82c1ece40c08517b8f766",
         "type": "ACESTREAM",
         "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] German Opción 2",
+        "streamId": "1950633a3723cb52b17c764125decc04445bd5ff",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish Opción 3",
+        "streamId": "5f595b1bbade5e7c915d99f90645f4c30d4ba540",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "World Cup, Garmisch-Partenkirchen - Opción Directa 1 [Comunidad]",
+        "streamId": "05004eac5955c789c41c4799cfedcf3b4468cb4a",
+        "type": "ACESTREAM",
+        "source": "Comunidad"
       }
     ],
     "id": "pina_55"
