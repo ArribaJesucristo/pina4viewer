@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/01/2027 17:31",
+    "updatedAt": "01/01/2027 17:41",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -71,6 +71,12 @@
       {
         "name": "[LiveTV] German Opción 3",
         "streamId": "5e94200ae8b1d95cb559fb150e5993d92e15d4e7",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] English 8000kbps",
+        "streamId": "af3e4e9fcc5a69848b7f84d3fcf2c4de72bf1b4b",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
