@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "01/01/2027 20:41",
+    "updatedAt": "01/01/2027 20:51",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -125,6 +125,12 @@
       {
         "name": "[LiveTV] English 8000kbps",
         "streamId": "ec5eabe0144ccfffc337e1d6708e2afb81d0638e",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "350b2044f1c9e87e18d8fbda1bcc456c22cf9296",
         "type": "ACESTREAM",
         "source": "LiveTV"
       }
