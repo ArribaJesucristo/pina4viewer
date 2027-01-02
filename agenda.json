@@ -1,7 +1,7 @@
 [
   {
     "_metadata": true,
-    "updatedAt": "02/01/2027 11:21",
+    "updatedAt": "02/01/2027 11:31",
     "timezone": "Madrid,Paris,Bruselas"
   },
   {
@@ -95,34 +95,6 @@
     "id": "pina_60"
   },
   {
-    "title": "World Cup, Les Rousses",
-    "sport": "OTROS",
-    "competition": "Cross-Country Skiing",
-    "time": "10:15",
-    "date": "Hoy",
-    "channels": [
-      {
-        "name": "[LiveTV] English Opción 1",
-        "streamId": "ac675c82d6dfd4a201532c18b42e48dacb7c32c6",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Russian Opción 2",
-        "streamId": "6176281b9c46a5621a0e88524f8dc621f173b8e0",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      },
-      {
-        "name": "[LiveTV] Polish Opción 3",
-        "streamId": "7aa9cc819c6fa781dea6b4de3aa5393258b766d8",
-        "type": "ACESTREAM",
-        "source": "LiveTV"
-      }
-    ],
-    "id": "pina_61"
-  },
-  {
     "title": "Ben Shelton vs Alexander Shevchenko",
     "sport": "TENIS",
     "competition": "ATP. United Cup",
@@ -136,7 +108,7 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_63"
+    "id": "pina_62"
   },
   {
     "title": "Bydgoszcz vs Stal Mielec",
@@ -152,7 +124,41 @@
         "source": "LiveTV"
       }
     ],
-    "id": "pina_62"
+    "id": "pina_63"
+  },
+  {
+    "title": "Cagliari vs Genoa",
+    "sport": "FUTBOL",
+    "competition": "Italy. Serie A",
+    "time": "12:30",
+    "date": "Hoy",
+    "channels": [
+      {
+        "name": "[LiveTV] German Opción 1",
+        "streamId": "12ea555d431dbe51fc8e4ca745aec09fe22a4865",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Dutch Opción 2",
+        "streamId": "868a6187d6aeec65ded84bd777814c9f7b7a9027",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Polish 8000kbps",
+        "streamId": "b146ee4b6e16c9df58e27bd02ffd6cea840ff212",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      },
+      {
+        "name": "[LiveTV] Russian 8000kbps",
+        "streamId": "b28db77c5084da7993395d77df96c30bb134f0a9",
+        "type": "ACESTREAM",
+        "source": "LiveTV"
+      }
+    ],
+    "id": "pina_61"
   },
   {
     "id": "pina_2",
